@@ -1,11 +1,123 @@
 [
   {
+    "analysis": true,
+    "company": "WTW",
+    "title": "WTW warns tougher airline insurance renewals will persist into 2027",
+    "url": "https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/",
+    "date": 1798128032,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo-300x164.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Marsh",
+    "title": "Marsh Securities sees positive momentum across all ILS segments ahead of 2027: Anger",
+    "url": "https://www.artemis.bm/news/marsh-securities-sees-positive-momentum-across-all-ils-segments-ahead-of-2027-anger/",
+    "date": 1798120824,
+    "source": "Artemis",
+    "img": "https://www.artemis.bm/wp-content/uploads/2026/09/cory-anger-marsh-securities.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens",
+    "url": "https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/",
+    "date": 1798117238,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2025/09/citizens-bank-logo.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Swiss Re",
+    "title": "P&C insurers see strong profitability but slowing premium growth in 2026: Swiss Re",
+    "url": "https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/",
+    "date": 1798113615,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2022/12/swiss-re-logo.png",
+    "region": "global"
+  },
+  {
     "title": "Thêm kênh số mua bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới",
     "url": "https://taichinhbaohiem.vn/them-kenh-so-mua-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co-gioi-d3910.html",
     "source": "Tài chính Bảo hiểm",
     "date": 1798082100,
     "img": "https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/24/100138-3948.jpg",
     "region": "vn"
+  },
+  {
+    "title": "Hong Kong to launch gold, precious metals insurance pool",
+    "url": "https://www.businessinsurance.com/hong-kong-to-launch-gold-precious-metals-insurance-pool/",
+    "date": 1798035335,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "asia"
+  },
+  {
+    "analysis": true,
+    "title": "Costlier disasters to boost parametric demand: Morningstar DBRS",
+    "url": "https://www.businessinsurance.com/costlier-disasters-to-boost-parametric-demand-morningstar-dbrs/",
+    "date": 1798035255,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "AI, geopolitics to shape insurance industry in 2027: GlobalData",
+    "url": "https://www.businessinsurance.com/ai-geopolitics-to-shape-insurance-industry-in-2027-globaldata/",
+    "date": 1798035201,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "Viewpoint: Insurance Coverage Pressures Rise With Flood Risks",
+    "url": "https://www.carriermanagement.com/features/2026/12/23/294982.htm",
+    "date": 1798031005,
+    "source": "Carrier Management",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "Total of U.S. Property Claims in Q3 Increase Even Without Hurricanes",
+    "url": "https://www.carriermanagement.com/news/2026/12/23/294979.htm",
+    "date": 1798030837,
+    "source": "Carrier Management",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Gallagher Re",
+    "title": "Shifting risk, disciplined capacity and softening rates define 1.1 market: Gallagher Re’s Mowery",
+    "url": "https://www.reinsurancene.ws/shifting-risk-disciplined-capacity-and-softening-rates-define-1-1-market-gallagher-res-mowery/",
+    "date": 1798027222,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/08/lara-mowery-gallagher-re.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Aon",
+    "title": "Insurers double interest in structured reinsurance as capital management tool, Aon poll finds",
+    "url": "https://www.reinsurancene.ws/insurers-double-interest-in-structured-reinsurance-as-capital-management-tool-aon-poll-finds/",
+    "date": 1798023616,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo.png",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "Insurers Can Expect Harder-to-Predict Risks in 2027 Thanks to AI",
+    "url": "https://www.carriermanagement.com/news/2026/12/22/294959.htm",
+    "date": 1797952917,
+    "source": "Carrier Management",
+    "img": "",
+    "region": "global"
   },
   {
     "title": "Cấp thiết thành lập Hiệp hội Chuyên gia tính toán Việt Nam",
@@ -22,6 +134,15 @@
     "source": "Insurance Asia",
     "img": "https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/car-insurance_small-red-car-stack-increasing-coins_photo-from-freepik.jpg?VersionId=QyBWabSnz8QkYHQUFd8wHI6j_J19Qnkz&h=a0def058&itok=aDm6PTIf",
     "region": "asia"
+  },
+  {
+    "analysis": true,
+    "title": "AI Poses Harder-to-Predict Risks for Insurers in 2027",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/21/896628.htm",
+    "date": 1797853474,
+    "source": "Insurance Journal",
+    "img": "",
+    "region": "global"
   },
   {
     "title": "Bảo hiểm an ninh mạng: Từ bồi thường tổn thất đến quản trị rủi ro chủ động",
@@ -96,6 +217,16 @@
     "region": "asia"
   },
   {
+    "analysis": true,
+    "company": "Swiss Re",
+    "title": "Quiet Atlantic hurricane season drives global nat cat insured losses down to $90bn in 2026",
+    "url": "https://www.reinsurancene.ws/quiet-atlantic-hurricane-season-drives-global-nat-cat-insured-losses-down-to-90bn-in-2026/",
+    "date": 1797415782,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2023/06/swiss-re-institute-logo.png",
+    "region": "global"
+  },
+  {
     "title": "Bảo hiểm PVI công bố tổng doanh thu đạt 30.000 tỷ đồng",
     "url": "https://taichinhbaohiem.vn/bao-hiem-pvi-cong-bo-tong-doanh-thu-dat-30000-ty-dong-d3880.html",
     "source": "Tài chính Bảo hiểm",
@@ -134,5 +265,103 @@
     "source": "Insurance Asia",
     "img": "https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/allphoto-bangkok-gt3gk_wob2g-unsplash_cambodia.jpg?VersionId=ZHgaCDtTRrRgYfp.bwwdcDSZI534xBYx&h=63bcdab0&itok=UZYt25RQ",
     "region": "asia"
+  },
+  {
+    "analysis": true,
+    "company": "WTW",
+    "title": "UK pension risk transfer market to reach £80bn in 2027: WTW",
+    "url": "https://www.reinsurancene.ws/uk-pension-risk-transfer-market-to-reach-80bn-in-2027-wtw/",
+    "date": 1797352253,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/08/pension.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Aon",
+    "title": "Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon",
+    "url": "https://www.reinsurancene.ws/dec-severe-storm-outbreak-in-us-to-drive-insured-losses-in-single-digit-billions-aon/",
+    "date": 1796987709,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo.png",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "WTW",
+    "title": "US commercial insurance prices rise by 1.6% as property rate declines slow in Q3’26",
+    "url": "https://www.reinsurancene.ws/us-commercial-insurance-prices-rise-by-1-6-as-property-rate-declines-slow-in-q326/",
+    "date": 1796918457,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo-300x164.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Munich Re",
+    "title": "Munich Re sees broader renewal discussions on terms and conditions",
+    "url": "https://www.reinsurancene.ws/munich-re-sees-broader-renewal-discussions-on-terms-and-conditions/",
+    "date": 1796898618,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2026/12/andrew-buchanan-munich-re.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Swiss Re",
+    "title": "Swiss Re expects further competitive pressure at Jan 1, sees opportunities to grow nat cat exposure",
+    "url": "https://www.reinsurancene.ws/swiss-re-expects-further-competitive-pressure-at-jan-1-sees-opportunities-to-grow-nat-cat-exposure/",
+    "date": 1796385658,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/04/andreas-berger-swiss-re-ceo.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "SCOR",
+    "title": "SCOR sees stable January renewals amid pockets of rising demand",
+    "url": "https://www.reinsurancene.ws/scor-sees-stable-january-renewals-amid-pockets-of-rising-demand/",
+    "date": 1796295654,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2025/07/scor-ceo-thierry-leger.jpg",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Aon",
+    "title": "Aon’s Cortina could reshape the role of brokers in reinsurance capital: Jefferies",
+    "url": "https://www.reinsurancene.ws/aons-cortina-could-reshape-the-role-of-brokers-in-reinsurance-capital-jefferies/",
+    "date": 1796216418,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo-300x184.png",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "WTW",
+    "title": "Global health insurance costs expected to rise 10.2% in 2027: WTW",
+    "url": "https://www.reinsurancene.ws/global-health-insurance-costs-expected-to-rise-10-2-in-2027-wtw/",
+    "date": 1796040018,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo.jpg",
+    "region": "global"
+  },
+  {
+    "title": "SEADRIF combines parametric and modelled loss triggers in Philippine disaster insurance policies",
+    "url": "https://www.reinsurancene.ws/seadrif-combines-parametric-and-modelled-loss-triggers-in-philippine-disaster-insurance-policies/",
+    "date": 1796038256,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/09/seadrif_logo-300x188.jpg",
+    "region": "asia"
+  },
+  {
+    "analysis": true,
+    "company": "Hannover Re",
+    "title": "Property cat price reductions show no signs of easing at 1/1: Hannover Re’s Althoff",
+    "url": "https://www.reinsurancene.ws/property-cat-price-reductions-show-no-signs-of-easing-at-1-1-hannover-res-althoff/",
+    "date": 1795683621,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/07/hannover-re-logo-on-black.png",
+    "region": "global"
   }
 ]
