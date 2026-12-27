@@ -5378,23 +5378,6 @@ let scene,
   muted = false,
   audio
 const seconds = (n) => String(Math.max(0, Math.ceil(n))).padStart(2, '0')
-// Contacts follow animation time so pause/resume never queues a burst of sounds.
-function turfStep(strength){
-  if(!audio||!outputBus||muted)return
-  const now=audio.currentTime
-  const buffer=audio.createBuffer(1,Math.ceil(audio.sampleRate*.108),audio.sampleRate)
-  const samples=buffer.getChannelData(0)
-  for(let i=0;i<samples.length;i++){
-    const t=i/audio.sampleRate
-    samples[i]=strength*Math.min(1,t*350)*Math.exp(-48*t)*
-      (.085*Math.sin(6.283*t*(142-340*t))+.037*(Math.random()*2-1))
-  }
-  const source=audio.createBufferSource()
-  source.buffer=buffer
-  source.connect(outputBus)
-  source.start(now)
-}
-const strides=[-.74,-.42,-.13,.398]
 function noise(kind) {
   if (!audio || muted) return
   try {
@@ -6258,13 +6241,6 @@ function frame(t) {
         } else {
           const time=elapsed-shot.from
           let z = time / shot.dur
-          if(!keeper||duel){
-            const i=shot.step||0
-            if(i<strides.length && time>=strides[i]){
-              turfStep([.44,.59,.94,.5][i])
-              shot.step=i+1
-            }
-          }
           if(z>=0&&(!keeper||duel)&&!shot.sounded){shot.sounded=true;noise('kick');tip.textContent='Bóng đang bay'}
           if (z >= 1) {
             const carry=elapsed-shot.from-shot.dur
