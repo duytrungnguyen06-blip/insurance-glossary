@@ -462,9 +462,9 @@ const h=`@media (orientation: portrait) {
 #sheetBG .room select {
   width:100%; padding:0 12px; margin-top:10px; height:44px;
   border:1px solid #92dfc444; background:#103538; color:#e7fffa;
-  font-size:15px; border-radius:12px; color-scheme:dark
+  font-size:16px; border-radius:12px; color-scheme:dark
 }
-#sheetBG .counter #duration {flex:1;min-width:0;margin:0;font-size:13px;padding:0 5px}
+#sheetBG .counter #duration {flex:1;min-width:0;margin:0;font-size:16px;padding:0 5px}
 #sheetBG .preferences label {margin-bottom:0}
 .rivals,.stats{display:grid;align-items:center;gap:8px;margin:18px auto;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 .rivals div,.stats div{min-width:0;display:grid;justify-items:center;overflow-wrap:anywhere;gap:6px}
@@ -496,6 +496,14 @@ main.night[data-s=field] #shade,main.night[data-s=result] #shade{
 main.night:is([data-s=field],[data-s=result]):after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 18% 14% at 16% 3%,#efffffdd,#b4dcff44 40%,transparent),radial-gradient(ellipse 18% 14% at 84% 3%,#efffffdd,#b4dcff44 40%,transparent);mix-blend-mode:screen}
 main.low #world{filter:none}
 main.low #shade{backdrop-filter:none}
+
+/* Keep room controls at native iOS input size and let only the sheet scroll. */
+#sheetBG .room :is(input,select){font-size:max(16px,1em)}
+html,body,main{overflow:clip}
+main:not([data-s="home"]){width:100vw;height:100dvh}
+@media (orientation:portrait){
+  main:not([data-s="home"]){width:100dvh;height:100vw}
+}
 `,c=`// Room traffic is relayed by the authenticated app. No session token enters the game.
 let duel=null, requestNo=0
 const groups={all:'Tất cả thuật ngữ',life:'Nhân thọ',general:'Phi nhân thọ',re:'Tái bảo hiểm',management:'Quản trị',other:'Thuật ngữ khác',organizations:'Các tổ chức'}
@@ -5520,7 +5528,12 @@ function home() {
       btn('options',icon('adjust')+'Thiết lập trận đấu','tune')+'</div>',
   )
 }
+function releaseRoomFocus(){
+  const active=document.activeElement
+  if(active?.matches('#sheetBG input, #sheetBG select'))active.blur()
+}
 function modal(body) {
+  releaseRoomFocus()
   if(!shot && $("#power"))meter(0)
   if(pointer!==null && !keeper && tip) tip.textContent='Vuốt từ bóng để sút'
   paused = true
@@ -5532,6 +5545,7 @@ function modal(body) {
     '<div id="sheetBG"><div class="sheet">' + body + '</div></div>'
 }
 function resume() {
+  releaseRoomFocus()
   paused = false
   overlay.innerHTML = ''
   prev = performance.now()
