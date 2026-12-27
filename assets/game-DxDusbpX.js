@@ -4921,13 +4921,13 @@ let H = 820,
   Y,
   T
 // Keep the network and gesture coordinates anchored to the same goal.
-const matchCamera={distance:24.6,baseline:.655,spot:.768,side:.355}
+const matchCamera={distance:26.6,baseline:.625,spot:.76,side:.305}
 let W,rotated,screenTop=0
 function resize(){
  const w=game.clientWidth,h=game.clientHeight,ratio=Math.min(2,devicePixelRatio)
  rotated=matchMedia('(orientation:portrait)').matches
  const onPitch=['field','result'].includes(game.dataset.s)
- H=onPitch?Math.max(342,650*h/w):game.dataset.s==="home"?530:630
+ H=onPitch?Math.max(394,770*h/w):game.dataset.s==="home"?530:630
  W=H*w/h
  cv.width=w*ratio
  cv.height=h*ratio
@@ -5163,31 +5163,25 @@ function guide(g,s,finished){
  if(keeper&&pick){
    c.save()
    c.translate(pick.x,pick.y)
-   c.shadowColor='#031526';c.shadowBlur=6
-   c.fillStyle='#072c3e80';c.strokeStyle='#91ffda';c.lineWidth=3
-   c.beginPath();c.arc(0,0,38,0,pi*2);c.fill();c.stroke()
-   c.beginPath();c.arc(0,0,14,0,pi*2);c.fillStyle='#7affc960';c.fill()
-   for(let i=0;i<4;i++){line(0,13,0,22,2.5,'white');c.rotate(pi/2)}
-   c.beginPath();c.arc(0,0,4,0,pi*2);c.fillStyle='white';c.fill()
+   c.fillStyle='rgba(255,255,255,.16)'
+   c.strokeStyle='rgba(255,255,255,.82)'
+   c.lineWidth=1.8
+   c.beginPath();c.arc(0,0,20,0,pi*2);c.fill();c.stroke()
+   c.beginPath();c.arc(0,0,3,0,pi*2);c.fillStyle=c.strokeStyle;c.fill()
    c.restore()
    return
  }
  c.save()
- let x=keeper?g.x:200-W*matchCamera.side,y=keeper?T-19:screenTop+H*.26
+ let x=keeper?g.x:200-W*matchCamera.side,y=keeper?T-19:B-202+(B-Y)*.88
  y+=Math.sin(clock*.004)*2
  c.beginPath();c.moveTo(x,y);c.lineTo(x-6,y-9);c.lineTo(x+6,y-9);c.closePath()
  c.fillStyle='#00ef84';c.strokeStyle='#fff';c.lineWidth=1.25;c.shadowColor='#001932aa';c.shadowBlur=5;c.stroke();c.fill()
- if(!keeper){
-   const a=aim.length>1 ? readSwipe() : null
-   c.translate(200,B-19)
-   if(a)c.rotate(Math.atan2((a.x-200)*.66,B-a.y))
-   c.scale(.54,.7)
-   c.beginPath();c.moveTo(0,-7);c.lineTo(37,0);c.lineTo(25,4);c.lineTo(0,0);c.lineTo(-25,4);c.lineTo(-37,0);c.closePath()
-   c.fillStyle='#fff';c.fill();c.restore()
-   if(aim.length>1){c.save();c.setLineDash([4,6]);c.globalAlpha=.87;trail([[200,B],...aim.map(v=>v.slice(0,2))],3);c.restore()}
-   return
- }
  c.restore()
+ if(!keeper && stadium && aim.length>1){
+   c.save();c.setLineDash([4,6]);c.globalAlpha=.87
+   trail([[200,B],...aim.map(v=>v.slice(0,2))],3)
+   c.restore()
+ }
 }
 
 // Small independent supporter groups move behind the two goalposts.
@@ -5890,7 +5884,7 @@ function field(k) {
         ? ''
         : '<div class="meter row"><span>Lực sút</span><div class="track"><div style="width:0%" id="power"></div></div><b id="pct">0%</b></div>') +
       '<div class="hint">' +
-      icon(k ? 'hand' : 'up') +
+      (k ? icon('hand') : '') +
       '<span id="tip">' +
       (k
         ? 'Chạm vào khung thành để chọn điểm bắt'
