@@ -1,5 +1,42 @@
 [
   {
+    "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm",
+    "date": 1798474060,
+    "source": "Insurance Journal",
+    "img": "",
+    "region": "asia"
+  },
+  {
+    "analysis": true,
+    "company": "WTW",
+    "title": "Airline insurance pressures set to persist into 2027: WTW",
+    "url": "https://www.businessinsurance.com/airline-insurance-pressures-set-to-persist-into-2027-wtw/",
+    "date": 1798468852,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "title": "Property cat rates face 20% drop at renewals: Citizens",
+    "url": "https://www.businessinsurance.com/property-cat-rates-face-20-drop-at-renewals-citizens/",
+    "date": 1798468745,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Marsh",
+    "title": "Property catastrophe reinsurance pricing falls 15%: Marsh Re",
+    "url": "https://www.businessinsurance.com/property-catastrophe-reinsurance-pricing-falls-15-marsh-re/",
+    "date": 1798467051,
+    "source": "Business Insurance",
+    "img": "",
+    "region": "global"
+  },
+  {
     "analysis": true,
     "company": "Marsh",
     "title": "Reinsurance value proposition comes into focus at Jan 1 renewals: Paretchan, Marsh Re",
@@ -28,11 +65,37 @@
     "region": "global"
   },
   {
+    "title": "LiteX tuyển dụng Thực tập sinh Bảo hiểm",
+    "date": 1798390800,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/viec-lam-1797/litex-tuyen-dung-thuc-tap-sinh-bao-hiem",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/1dff7b7d-ff00-4183-a60e-86da8f01261c.png",
+    "job": true,
+    "expires": 1799600400,
+    "region": "vn"
+  },
+  {
     "title": "DBV hợp tác với Sóc Đỏ, ứng dụng công nghệ trong phân phối bảo hiểm",
     "url": "https://taichinhbaohiem.vn/dbv-hop-tac-voi-soc-do-ung-dung-cong-nghe-trong-phan-phoi-bao-hiem-d3915.html",
     "source": "Tài chính Bảo hiểm",
     "date": 1798165980,
     "img": "https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/25/092734-4115.jpg",
+    "region": "vn"
+  },
+  {
+    "title": "Những rủi ro từ AI trở thành thách thức mới với ngành bảo hiểm",
+    "date": 1798131600,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/nhung-rui-ro-tu-ai-tro-thanh-thach-thuc-moi-voi-nganh-bao-hiem",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/3bf1d559-b189-4738-baef-aab3578ea0bb.jpg",
+    "region": "vn"
+  },
+  {
+    "title": "Bảo hiểm phi nhân thọ bước vào cuộc đua mới",
+    "date": 1798131600,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-phi-nhan-tho-buoc-vao-cuoc-dua-moi",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/ba221718-417e-46b0-84d5-a42d9b0cf7bb.jpg",
     "region": "vn"
   },
   {
@@ -253,6 +316,22 @@
     "region": "asia"
   },
   {
+    "title": "Bảo hiểm nhúng tạo nguồn thu trong hệ sinh thái tài chính",
+    "date": 1797440400,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-nhung-tao-nguon-thu-trong-he-sinh-thai-tai-chinh",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/74d65426-5401-4078-8da9-08674e1ece90.jpg",
+    "region": "vn"
+  },
+  {
+    "title": "Nhà bảo hiểm trước yêu cầu quản trị vốn mới",
+    "date": 1797440400,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/nha-bao-hiem-truoc-yeu-cau-quan-tri-von-moi",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/9f94cfc6-2efb-4b79-b896-ff55a337a304.jpg",
+    "region": "vn"
+  },
+  {
     "analysis": true,
     "company": "Swiss Re",
     "title": "Quiet Atlantic hurricane season drives global nat cat insured losses down to $90bn in 2026",
@@ -313,6 +392,22 @@
     "region": "global"
   },
   {
+    "title": "Bảo hiểm nhân thọ định hình thế hệ đại lý mới",
+    "date": 1797094800,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-nhan-tho-dinh-hinh-the-he-dai-ly-moi",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/28a89980-8965-42d0-beaa-97ad88c95141.jpg",
+    "region": "vn"
+  },
+  {
+    "title": "Thị trường bảo hiểm 2027 sẽ tích cực hơn",
+    "date": 1797094800,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/thi-truong-bao-hiem-2027-se-tich-cuc-hon",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/2479b557-97ac-448a-ac16-9cbdc00c74dc.jpg",
+    "region": "vn"
+  },
+  {
     "analysis": true,
     "company": "Aon",
     "title": "Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon",
@@ -343,6 +438,22 @@
     "region": "global"
   },
   {
+    "title": "Bảo hiểm bây giờ “High-tech” đến đâu?",
+    "date": 1796662800,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-bay-gio-high-tech-den-dau",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/d1ced13e-fea3-47b0-9923-265998756fb7.png",
+    "region": "vn"
+  },
+  {
+    "title": "Tiếp tục sàng lọc đại lý bảo hiểm",
+    "date": 1796662800,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/tiep-tuc-sang-loc-dai-ly-bao-hiem",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/0e3252c9-29ec-4e5a-bdb7-6fa880a8a405.jpg",
+    "region": "vn"
+  },
+  {
     "analysis": true,
     "company": "Swiss Re",
     "title": "Swiss Re expects further competitive pressure at Jan 1, sees opportunities to grow nat cat exposure",
@@ -371,6 +482,22 @@
     "source": "Reinsurance News",
     "img": "https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo-300x184.png",
     "region": "global"
+  },
+  {
+    "title": "Từ nhà xưởng đến không gian số: Doanh nghiệp cần thêm lớp bảo vệ nào?",
+    "date": 1796144400,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/tu-nha-xuong-den-khong-gian-so-doanh-nghiep-can-them-lop-bao-ve-nao",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/4d00eb83-1670-4614-bb4e-cfdacf2f73f1.jpg",
+    "region": "vn"
+  },
+  {
+    "title": "18,08 triệu người tham gia bảo hiểm thất nghiệp",
+    "date": 1796144400,
+    "source": "Khoa Bảo hiểm NEU",
+    "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/18-08-trieu-nguoi-tham-gia-bao-hiem-that-nghiep",
+    "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/e93be3d1-90f4-4815-8675-b60743e77b10.jpeg",
+    "region": "vn"
   },
   {
     "analysis": true,
