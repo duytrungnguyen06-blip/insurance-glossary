@@ -142,7 +142,61 @@ def analysis_flags(title, summary):
     return flags
 
 
+NEU = "https://khoabaohiem.neu.edu.vn"
+FACULTY = "Khoa Bảo hiểm NEU"
+
+def neu_page(path):
+    url = NEU + path
+    data = download(url, 9)
+    cookie = re.search(rb'document.cookie="(D1N=[a-fA-F0-9]+)"', data[:500])
+    if cookie:
+        req = Request(url, headers={"Cookie": cookie[1].decode(), "User-Agent":"InsuranceMastery/1.0 RSS reader"})
+        with urlopen(req, timeout=9) as res:
+            data = res.read(3000000)
+    return data.decode("utf8", "replace")
+
+
+def neu_rows(page, jobs, now):
+    from datetime import timezone, timedelta
+    tz = timezone(timedelta(hours=7))
+    category = 'viec-lam-1797' if jobs else 'sinh-vien-1078'
+    for block in page.split('class="article-thumb"')[1:]:
+        link = re.search(r'<h3[^>]*>\s*<a href="(/vi/'+category+r'/[\w%-]+)">(.*?)</a>',block,re.S)
+        date = re.search(r'(\d+) tháng (\d+), (\d{4})',block)
+        if not link or not date:
+            continue
+        d,m,y = map(int,date.groups())
+        posted = int(datetime(y,m,d,tzinfo=tz).timestamp())
+        if not now-30*86400 <= posted <= now:
+            continue
+        title = unescape(re.sub('<[^>]+>', '',link[2])).strip()
+        row = dict(title=title,date=posted,source=FACULTY,url=NEU+link[1])
+        img = re.search(r'src="(/Temp/ArticleImage/[^"]+)"',block)
+        if img:
+            row['img']=NEU+img[1]
+        if jobs:
+            row.update(job=True,expires=posted+14*86400)
+            text = title
+            try:
+                content = neu_page(link[1]).split('class="chitietbaiviet"')[-1].split('class="noidungxem"')[0].split('clear: both')[0][:8000]
+                text += ' '+unescape(re.sub('<[^>]+>', ' ',content))
+                end = re.search(r'(?:hạn (?:nộp|nhận)|hạn cuối|ứng tuyển đến)[^\d]{0,42}(\d{1,2})[./-](\d{1,2})[./-](20\d\d)',text,re.I)
+                if end:
+                    dd,mm,yy=map(int,end.groups())
+                    row.update(deadline=True,expires=int(datetime(yy,mm,dd,tzinfo=tz).timestamp())+86400)
+            except Exception as e:
+                print("NEU detail",e)
+            for city,pattern in [('Hà Nội','Hà Nội'),('TP.HCM',r'Hồ Chí Minh|HCM|Sài Gòn'),('Đà Nẵng','Đà Nẵng')]:
+                if re.search(pattern,text,re.I):
+                    row['city']=city
+                    break
+        elif re.search('triển vọng|phân tích|nhận định|dự báo|xu hướng',title,re.I):
+            row['analysis']=True
+        yield row
+
 def region(row):
+    if row["source"] == FACULTY:
+        return "vn"
     title = row["title"]
     slug = urlsplit(row["url"]).path.rstrip("/").split("/")[-1].replace("-", " ")
     if PROMOTION.search(title) or re.search(r"approve reinsurance partnership|finalises reinsurance transactions", title, re.I) or "/event-news/" in row["url"]:
@@ -194,10 +248,12 @@ def asia_cards(rows, old, now):
 def merge(rows, now):
     unique, urls, titles = [], set(), set()
     for row in sorted(rows, key=lambda x: -x["date"]):
+        if row.get("job") and row.get("expires",0)<=now:
+            continue
         area = region(row)
         if not area:
             continue
-        key = " ".join(row["title"].casefold().split())
+        key = (bool(row.get("job")),re.sub(r"[\W_]+","",row["title"].casefold()))
         if now - 30*86400 <= row["date"] <= now and key not in titles and row["url"] not in urls:
             unique.append(dict(row, region=area))
             titles.add(key)
@@ -209,6 +265,11 @@ if __name__ == "__main__":
     now = time.time()
     old = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else []
     fresh = []
+    for path,jobs in [("/vi/sinh-vien-1078",False),("/vi/viec-lam-1797",True)]:
+        try:
+            fresh.extend(neu_rows(neu_page(path),jobs,now))
+        except Exception as error:
+            print(FACULTY,error)
     feeds = list(FEEDS.items()) + [
         ("Reinsurance News", "https://www.reinsurancene.ws/tag/" +
          name.lower().replace(" ", "-") + "/feed/") for name in COMPANIES
