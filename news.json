@@ -1,5 +1,41 @@
 [
   {
+    "title": "Property reinsurance rates fell by up to 25% across EMEA and APAC at Jan 1: Aon",
+    "url": "https://www.reinsurancene.ws/property-reinsurance-rates-fell-by-up-to-25-across-emea-and-apac-at-jan-1-aon/",
+    "date": 1798624848,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo-300x184.png",
+    "region": "asia"
+  },
+  {
+    "analysis": true,
+    "company": "Gallagher Re",
+    "title": "Buyers bank and build at reinsurance renewal, as new capital finds its way in: Gallagher Re",
+    "url": "https://www.artemis.bm/news/buyers-bank-and-build-at-reinsurance-renewal-as-new-capital-finds-its-way-in-gallagher-re/",
+    "date": 1798617628,
+    "source": "Artemis",
+    "img": "https://www.artemis.bm/wp-content/uploads/2024/01/gallagher-re-logo.png",
+    "region": "global"
+  },
+  {
+    "analysis": true,
+    "company": "Gallagher Re",
+    "title": "Competition and capital drive optionality at Jan 2027 reinsurance renewals: Gallagher Re",
+    "url": "https://www.reinsurancene.ws/competition-and-capital-drive-optionality-at-jan-2027-reinsurance-renewals-gallagher-re/",
+    "date": 1798617603,
+    "source": "Reinsurance News",
+    "img": "https://www.reinsurancene.ws/wp-content/uploads/2020/09/gallagher-re-logo.png",
+    "region": "global"
+  },
+  {
+    "title": "Fubon Life Việt Nam xây dựng môi trường làm việc từ sự gắn kết của người lao động",
+    "url": "https://taichinhbaohiem.vn/fubon-life-viet-nam-xay-dung-moi-truong-lam-viec-tu-su-gan-ket-cua-nguoi-lao-dong-d3922.html",
+    "source": "Tài chính Bảo hiểm",
+    "date": 1798615200,
+    "img": "https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/30/140311-9260.jpg",
+    "region": "vn"
+  },
+  {
     "title": "MB Life tài trợ 130 ca phẫu thuật miễn phí trong đợt hai “Nụ cười hạnh phúc”",
     "url": "https://taichinhbaohiem.vn/mb-life-tai-tro-130-ca-phau-thuat-mien-phi-trong-dot-hai-nu-cuoi-hanh-phuc-d3921.html",
     "source": "Tài chính Bảo hiểm",
@@ -609,23 +645,5 @@
     "url": "https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/18-08-trieu-nguoi-tham-gia-bao-hiem-that-nghiep",
     "img": "https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/e93be3d1-90f4-4815-8675-b60743e77b10.jpeg",
     "region": "vn"
-  },
-  {
-    "analysis": true,
-    "company": "WTW",
-    "title": "Global health insurance costs expected to rise 10.2% in 2027: WTW",
-    "url": "https://www.reinsurancene.ws/global-health-insurance-costs-expected-to-rise-10-2-in-2027-wtw/",
-    "date": 1796040018,
-    "source": "Reinsurance News",
-    "img": "https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo.jpg",
-    "region": "global"
-  },
-  {
-    "title": "SEADRIF combines parametric and modelled loss triggers in Philippine disaster insurance policies",
-    "url": "https://www.reinsurancene.ws/seadrif-combines-parametric-and-modelled-loss-triggers-in-philippine-disaster-insurance-policies/",
-    "date": 1796038256,
-    "source": "Reinsurance News",
-    "img": "https://www.reinsurancene.ws/wp-content/uploads/2024/09/seadrif_logo-300x188.jpg",
-    "region": "asia"
   }
 ]
