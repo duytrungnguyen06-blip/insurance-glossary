@@ -1,0 +1,2119 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./chamber-_CejhZrN.js","./index-BvOQ7ApD.js","./index-C2ftuxSq.css"])))=>i.map(i=>d[i]);
+import{_ as Kt,r as Cn,f as oi,a as za,t as Z,g as Ci,X as On,A as It,i as Zn,c as Yn,s as Pn,C as Ct,b as Ai,S as qi,M as Si,l as Pa,d as Va,e as Ea,n as Qt,h as Ra,j as Ka,k as _t,q as Qa,p as _a,m as Oa,o as Xa,u as Ot,v as Ga,w as Fa,x as si,y as Ne,z as Ua,L as Wa,B as Za}from"./index-BvOQ7ApD.js";const Ya=[["rect",{width:"20",height:"5",x:"2",y:"3",rx:"1"}],["path",{d:"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"}],["path",{d:"M10 12h4"}]];const Hi=[["path",{d:"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"}],["circle",{cx:"12",cy:"8",r:"6"}]];const Li=[["path",{d:"M10 2v8l3-3 3 3V2"}],["path",{d:"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"}]];const bn=[["path",{d:"M12 7v14"}],["path",{d:"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}]];const Ni=[["path",{d:"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"}]];const Ja=[["path",{d:"M12 12h.01"}],["path",{d:"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"}],["path",{d:"M22 13a18.15 18.15 0 0 1-20 0"}],["rect",{width:"20",height:"14",x:"2",y:"6",rx:"2"}]];const nh=[["path",{d:"M10 12h4"}],["path",{d:"M10 8h4"}],["path",{d:"M14 21v-3a2 2 0 0 0-4 0v3"}],["path",{d:"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"}],["path",{d:"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"}]];const ji=[["path",{d:"M8 2v4"}],["path",{d:"M16 2v4"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2"}],["path",{d:"M3 10h18"}],["path",{d:"M8 14h.01"}],["path",{d:"M12 14h.01"}],["path",{d:"M16 14h.01"}],["path",{d:"M8 18h.01"}],["path",{d:"M12 18h.01"}],["path",{d:"M16 18h.01"}]];const je=[["path",{d:"M12 16v5"}],["path",{d:"M16 14v7"}],["path",{d:"M20 10v11"}],["path",{d:"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"}],["path",{d:"M4 18v3"}],["path",{d:"M8 14v7"}]];const Jn=[["path",{d:"M20 6 9 17l-5-5"}]];const th=[["path",{d:"m6 9 6 6 6-6"}]];const sn=[["path",{d:"m9 18 6-6-6-6"}]];const eh=[["path",{d:"M21.801 10A10 10 0 1 1 17 3.335"}],["path",{d:"m9 11 3 3L22 4"}]];const ih=[["circle",{cx:"12",cy:"12",r:"10"}],["path",{d:"m9 12 2 2 4-4"}]];const ah=[["rect",{width:"8",height:"4",x:"8",y:"2",rx:"1",ry:"1"}],["path",{d:"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"}]];const hh=[["circle",{cx:"12",cy:"12",r:"10"}],["path",{d:"M12 6v6h4"}]];const oh=[["path",{d:"M10 2v2"}],["path",{d:"M14 2v2"}],["path",{d:"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"}],["path",{d:"M6 2v2"}]];const Di=[["path",{d:"M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"}],["path",{d:"M5 21h14"}]];const sh=[["path",{d:"M15 3h6v6"}],["path",{d:"M10 14 21 3"}],["path",{d:"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"}]];const Bi=[["path",{d:"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"}],["path",{d:"M14 2v5a1 1 0 0 0 1 1h5"}],["path",{d:"M10 9H8"}],["path",{d:"M16 13H8"}],["path",{d:"M16 17H8"}]];const ri=[["path",{d:"M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"}]];const rh=[["path",{d:"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"}]];const ch=[["path",{d:"M12 7v14"}],["path",{d:"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"}],["path",{d:"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"}],["rect",{x:"3",y:"7",width:"18",height:"4",rx:"1"}]];const lh=[["path",{d:"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"}]];const uh=[["path",{d:"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"}]];const gh=[["path",{d:"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"}],["path",{d:"M3 3v5h5"}],["path",{d:"M12 7v5l4 2"}]];const zi=[["circle",{cx:"12",cy:"12",r:"10"}],["path",{d:"M12 16v-4"}],["path",{d:"M12 8h.01"}]];const dh=[["path",{d:"M10 8h.01"}],["path",{d:"M12 12h.01"}],["path",{d:"M14 8h.01"}],["path",{d:"M16 12h.01"}],["path",{d:"M18 8h.01"}],["path",{d:"M6 8h.01"}],["path",{d:"M7 16h10"}],["path",{d:"M8 12h.01"}],["rect",{width:"20",height:"16",x:"2",y:"4",rx:"2"}]];const ph=[["path",{d:"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"}],["path",{d:"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"}],["path",{d:"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"}]];const mh=[["path",{d:"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"}],["path",{d:"M9 18h6"}],["path",{d:"M10 22h4"}]];const bh=[["path",{d:"M13 5h8"}],["path",{d:"M13 12h8"}],["path",{d:"M13 19h8"}],["path",{d:"m3 17 2 2 4-4"}],["path",{d:"m3 7 2 2 4-4"}]];const fh=[["rect",{width:"20",height:"14",x:"2",y:"3",rx:"2"}],["line",{x1:"8",x2:"16",y1:"21",y2:"21"}],["line",{x1:"12",x2:"12",y1:"17",y2:"21"}]];const yh=[["path",{d:"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"}],["path",{d:"M2 6h4"}],["path",{d:"M2 10h4"}],["path",{d:"M2 14h4"}],["path",{d:"M2 18h4"}],["path",{d:"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"}]];const Pi=[["path",{d:"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"}],["path",{d:"m15 5 4 4"}]];const Vi=[["path",{d:"M5 12h14"}],["path",{d:"M12 5v14"}]];const Xt=[["path",{d:"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"}],["path",{d:"M21 3v5h-5"}],["path",{d:"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"}],["path",{d:"M8 16H3v5"}]];const ee=[["path",{d:"m2 9 3-3 3 3"}],["path",{d:"M13 18H7a2 2 0 0 1-2-2V6"}],["path",{d:"m22 15-3 3-3-3"}],["path",{d:"M11 6h6a2 2 0 0 1 2 2v10"}]];const vh=[["path",{d:"m13.5 8.5-5 5"}],["path",{d:"m8.5 8.5 5 5"}],["circle",{cx:"11",cy:"11",r:"8"}],["path",{d:"m21 21-4.3-4.3"}]];const De=[["path",{d:"m21 21-4.34-4.34"}],["circle",{cx:"11",cy:"11",r:"8"}]];const Ei=[["path",{d:"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"}],["circle",{cx:"12",cy:"12",r:"3"}]];const Be=[["path",{d:"M10 5H3"}],["path",{d:"M12 19H3"}],["path",{d:"M14 3v4"}],["path",{d:"M16 17v4"}],["path",{d:"M21 12h-9"}],["path",{d:"M21 19h-5"}],["path",{d:"M21 5h-7"}],["path",{d:"M8 10v4"}],["path",{d:"M8 12H3"}]];const kh=[["path",{d:"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"}],["path",{d:"M20 2v4"}],["path",{d:"M22 4h-4"}],["circle",{cx:"4",cy:"20",r:"2"}]];const wh=[["path",{d:"M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"}],["path",{d:"M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"}],["path",{d:"M17 15a3.5 3.5 0 0 0-.025-4.975"}]];const xh=[["circle",{cx:"12",cy:"12",r:"10"}],["circle",{cx:"12",cy:"12",r:"6"}],["circle",{cx:"12",cy:"12",r:"2"}]];const Mh=[["line",{x1:"10",x2:"14",y1:"2",y2:"2"}],["line",{x1:"12",x2:"15",y1:"14",y2:"11"}],["circle",{cx:"12",cy:"14",r:"8"}]];const $h=[["path",{d:"M10 11v6"}],["path",{d:"M14 11v6"}],["path",{d:"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"}],["path",{d:"M3 6h18"}],["path",{d:"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"}]];const ie=[["path",{d:"M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"}],["path",{d:"M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"}],["path",{d:"M18 9h1.5a1 1 0 0 0 0-5H18"}],["path",{d:"M4 22h16"}],["path",{d:"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"}],["path",{d:"M6 9H4.5a1 1 0 0 1 0-5H6"}]];const ci=[["path",{d:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"}],["path",{d:"M16 3.128a4 4 0 0 1 0 7.744"}],["path",{d:"M22 21v-2a4 4 0 0 0-3-3.87"}],["circle",{cx:"9",cy:"7",r:"4"}]];const Ri=[["path",{d:"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"}],["path",{d:"M16 9a5 5 0 0 1 0 6"}],["path",{d:"M19.364 18.364a9 9 0 0 0 0-12.728"}]];const Th=[["path",{d:"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"}]],Ih=`<button data-action="arcade" id="arcade" aria-haspopup="dialog" aria-controls="games">
+ &pad;<span><b>Mini-Game</b><small>Penalty Battle · Dead Chamber</small></span>
+ <svg class="symbols" width="150" height="76" viewBox="0 0 150 76" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
+  <circle cx="88" cy="49" r="39" opacity=".27"/><circle cx="88" cy="49" r="54" opacity=".21"/><circle cx="88" cy="49" r="70" opacity=".1"/>
+  <path d="M40 13l2 10m-6-4 10-2M71 48l-7 8m0-8 7 8" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="87" y="10" height="10" width="10" rx="2" transform="rotate(28 92 15)"/><circle cx="134" cy="67" r="6"/><path d="M87 66l13-6-1 14z"/>
+ </svg>
+ <i>&chevron;</i>
+</button>
+`,Ch=`<dialog id="games" aria-labelledby="game-title">
+ <div class="drag-area"><i></i></div>
+ <div class="pick-head"><h2 id="game-title">Mini-Game</h2><button class="dismiss" data-close aria-label="Đóng"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
+ <div class="posters">
+  <button class="poster pitch" data-game="penalty" aria-label="Vào sảnh Penalty Battle">
+   <div class="soccer-bg" aria-hidden="true"><b class="stands"></b><i class="field"></i><i class="shine"></i><i class="trail"></i><i class="streaks"></i><i class="ball"></i></div>
+   <div class="listing"><b class="kickname">Penalty <em>Battle</em></b><span>1v1 online · Đấu máy · Tập luyện</span><strong>Vào sảnh &arrow;</strong></div>
+  </button>
+  <button class="poster casino" data-game="chamber" aria-label="Vào sảnh Dead Chamber">
+   <div class="felt" aria-hidden="true"><div class="rays"></div><i class="man"></i><i class="gilt"></i></div>
+   <div class="listing"><b class="dcname">Dead <em>Chamber</em></b><span>Đấu trí online · 2–5 người</span><strong>Vào sảnh &arrow;</strong></div>
+  </button>
+ </div>
+</dialog>
+`,Ah=`<svg viewBox="0 0 124 104" class="pad-art" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <linearGradient id="padSide" x2=".22" y2="1"><stop stop-color="#89decc"/><stop offset="1" stop-color="#368e8a"/></linearGradient>
+ <linearGradient id="padBody" x1=".24" x2=".68" y2=".96"><stop stop-color="#fff"/><stop offset=".34" stop-color="#ecfff8"/><stop offset=".67" stop-color="#a4efe1"/><stop offset="1" stop-color="#65b9ac"/></linearGradient>
+ <radialGradient id="glowbtn" cx=".33" cy=".12" r=".8"><stop stop-color="#527a80"/><stop offset=".86" stop-color="#0b343e"/></radialGradient>
+ <path id="shell" d="M62 25C46 25 43 19 32 21C17 22 12 34 8 54L4 77C2 98 18 99 28 87L42 71Q46 66 54 67H70Q78 66 82 71L96 87C107 99 122 98 120 77L116 54C112 34 107 22 92 21C81 19 78 25 62 25Z"/>
+</defs>
+<g transform="translate(-1 -4) rotate(-11 62 50)">
+ <rect x="20" y="15" width="26" height="22" rx="8" fill="#63adae" stroke="#deffef" stroke-width="2"/>
+ <rect x="80" y="15" width="26" height="22" rx="8" fill="#63adae" stroke="#deffef" stroke-width="2"/>
+ <use href="#shell" transform="translate(1 6)" fill="url(#padSide)"/>
+ <use href="#shell" fill="url(#padBody)" stroke="#c4ffeb" stroke-width="1.5"/>
+ <path d="M9 58Q11 20 35 23Q50 23 62 27L82 23Q103 17 111 42Q99 20 82 27L62 31Q48 28 34 27Q16 25 9 58Z" fill="#fff" opacity=".68"/>
+ <circle cx="33" cy="47" r="18" fill="#96c6c4" stroke="#f2fffd" stroke-width="2"/>
+ <path d="M27 34H39V41H46V53H39V60H27V53H20V41H27Z" fill="#0f303f" stroke-linejoin="round" stroke="#14343d" stroke-width="1.8"/>
+ <path d="M29 35H37V43H45V48H37V57H29V48H21V43H29Z" fill="#355969"/>
+ <circle cx="91" cy="46" r="18" fill="#b3e3d6" stroke="#d9fff4" stroke-width="1.6"/>
+ <circle cx="91" cy="37" r="5.8" fill="#e28d20"/><circle cx="91" cy="35.5" r="5.4" fill="#ffd358"/>
+ <circle cx="101" cy="46" r="5.8" fill="#b64740"/><circle cx="101" cy="44.5" r="5.4" fill="#ff7568"/>
+ <circle cx="81" cy="46" r="5.8" fill="#2773ba"/><circle cx="81" cy="44.5" r="5.4" fill="#4b9eff"/>
+ <circle cx="91" cy="55" r="5.8" fill="#02715e"/><circle cx="91" cy="53.5" r="5.4" fill="#0cba8d"/>
+ <rect x="53" y="34" width="18" height="5" rx="2.5" fill="#6aada4"/>
+ <g fill="#65978e"><circle cx="49" cy="64" r="10"/><circle cx="75" cy="64" r="10"/></g>
+ <g fill="url(#glowbtn)"><circle cx="49" cy="62" r="9"/><circle cx="75" cy="62" r="9"/></g>
+</g></svg>
+`,Ki=n=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="${n}"/></svg>`,qh=Ih.replace("&pad;",Ah).replace("&chevron;",Ki("M9 5l7 7-7 7"));function Sh({penalty:n,chamber:t}){if(document.getElementById("games"))return;const e=document.createElement("template");e.innerHTML=Ch.replaceAll("&arrow;",Ki("M4 12h16m-7-7 7 7-7 7"));const i=e.content.firstElementChild;function a(o){if(navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||""))return;const r=o.target.closest("[data-game]")?.dataset.game;r==="chamber"&&Kt(()=>import("./chamber-_CejhZrN.js"),__vite__mapDeps([0,1,2]),import.meta.url).catch(()=>{}),r==="penalty"&&Kt(()=>import("./game-BkxJRnJc.js"),[],import.meta.url).catch(()=>{})}i.addEventListener("pointerdown",a,{passive:!0}),i.addEventListener("pointerover",o=>{o.pointerType==="mouse"&&a(o)}),i.addEventListener("close",()=>i.remove()),i.addEventListener("click",o=>{const r=o.target.closest("[data-game]")?.dataset.game;r?(i.close(),r==="penalty"&&n(),r==="chamber"&&t()):(o.target.closest("[data-close]")||o.target===i&&(o.clientY<i.getBoundingClientRect().top||o.clientX<i.getBoundingClientRect().left||o.clientX>i.getBoundingClientRect().right))&&i.close()});let h;i.addEventListener("touchstart",o=>{h=o.target.closest(".drag-area,.pick-head")?o.touches[0].clientY:null},{passive:!0}),i.addEventListener("touchend",o=>{h!=null&&o.changedTouches[0].clientY-h>45&&i.close(),h=null},{passive:!0}),document.body.append(i),i.showModal()}const Qi=[["#fff8c7 #ffb052 #ab4425 #ffdd86","#ee5e26","#78260f"],["#fff7d6 #ffa987 #be3947 #ffd6a6","#fa3144","#771122"],["#fffec4 #ffca54 #bd5f14 #fffca3","#ff7800","#942d07"],["#fffacd #ffcb4c #b33c12 #fff49c","#ec2433","#700e25"],["#fcfdff #bfdef4 #607b9e #f8ffff","#39ccec","#19557a"],["#ffffc4 #ffce62 #ba781e #fff5be","#00c199","#00494b"],["#fffaca #ffcc4c #b57423 #fff9ca","#2c8afc","#093282"],["#fffada #ffce61 #a76316 #fff3ac","#254457","#090f1b"]],li="M0 -6 1.6 -1.7 6 0 1.6 1.7 0 6 -1.6 1.7 -6 0 -1.6 -1.7Z",ui="M0 -6 1.8 -2 6 -1.8 3 1 3.6 5.2 0 3 -3.6 5.2 -3 1 -6 -1.8 -1.8 -2Z",Hn=n=>n+'<g transform="translate(120) scale(-1 1)">'+n+"</g>",P=(n,t,e="none",i=1)=>`<path d="${n}" fill="${t}" stroke="${e}" stroke-width="${i}"/>`,hn=(n,t,e,i,a=0)=>`<g transform="translate(${n} ${t}) rotate(${a}) scale(${e})">${i}</g>`,Lt=(n,t)=>Array.from({length:n},(e,i)=>t(i)).join("");function Hh(n,t){const[e,i,a]=Qi[n],h=n%4,o=n>=4,[r,c,s,l]=e.split(" "),y="metal"+t,m="url(#"+y+")",d="url(#a"+y+")",p=(K,E)=>`<linearGradient id="${K}" x1="25%" y1="0" x2="75%" y2="100%">${E.map((un,U)=>`<stop offset="${U*100/(E.length-1)}%" stop-color="${un}"/>`).join("")}</linearGradient>`,M=p(y,[r,c,s,l,c,s,l])+p("a"+y,[r,i,i,a]),A=(K,E,un,U="")=>`<circle cx="60" cy="60" r="${K}" fill="none" stroke="${un}" stroke-width="${E}" stroke-dasharray="${U||"none"}"/>`,_=hn(0,0,1,P("M0 -6 5 0 0 6 -5 0Z",i,r,1.3)+P("M0 -5 4 0 0 1 -4 0Z",l)+P("M-4 0 0 1 0 5Z",a)),I=P("M0 12C-11 12 -14 2 -7 -5Q-7 -1 -4 0Q0 -6 -2 -14Q6 -10 7 -4L9 -6C15 4 9 12 0 12Z",d,a,1.8)+P("M0 12C-11 12 -14 2 -7 -5Q-7 -1 -4 0Q0 -6 -2 -14Q6 -10 7 -4L9 -6C15 4 9 12 0 12Z","none",l,1.1)+P("M-2 10Q-7 8 -5 3L-3 5Q1 2 1 -4C10 6 3 12 -2 10Z","#ffda42")+P("M0 11Q-3 9 0 4Q4 9 0 11Z",r),N=P("M-8 -9H-15Q-15 1 -5 2M8 -9H15Q15 1 5 2","none",a,4)+P("M-8 -9H-15Q-15 1 -5 2M8 -9H15Q15 1 5 2","none",l,2.1)+P("M-10 -11H10Q9 2 2 4V8H6L8 11H-8L-6 8H-2V4Q-9 2 -10 -11Z",m,a,1.5)+P("M-10 -11H10M-7 10H7","none",l,1.5)+hn(0,-4,.68,P(ui,a)),q=P("M-14 -6 -6 -1 0 -10 6 -1 14 -6 10 6H-10Z",m,a,1.4)+P("M-10 5H10","none",r,1.6)+hn(0,0,.65,_);let w="",C="";o?(h>=1&&(w=Hn(Lt(h===1?8:6,K=>`<g transform="rotate(${-16-K*10} 60 60)">${hn(60,110,1,P("M0 0Q-6 9 -16 6Q-10 -2 0 0Z",m,s,.8)+P("M0 0Q-7 2 -11 5","none",r,.8))}</g>`))),h>=2&&(w+=Hn(P("M21 25Q10 26 1 18Q2 31 9 36L3 34Q5 44 12 46L6 45Q7 54 17 58L25 39Z",m,s,1)+P("M4 23Q9 32 18 33L13 37ZM8 39L17 42L15 46Z",i))),C+=hn(60,106,.94,N),C+=h===3?hn(60,11,1.15,q):Lt(h+1,K=>hn(60+(K-h/2)*13,12+Math.abs(K-h/2)*2,.93,P(ui,m,a,1.1)))):(h===1&&(w=Hn(P("M24 32Q12 37 4 31Q3 49 15 54L7 51Q11 68 22 71L25 52Z",d,l,1.2))),h===2&&(w=Lt(24,K=>`<g transform="rotate(${K*15} 60 60)">${P("M55 15L60 "+(K%2?6:2)+" 65 15Z",m,s,.8)}</g>`)),h===3&&(w=Hn(P("M48 100C0 97 20 65 3 58Q6 71 1 74Q-1 53 9 39L4 45Q4 23 23 13Q19 22 22 28L36 17L25 56Z",d,l,1.2)+P("M10 48Q7 34 18 24L15 43Z",c))),C+=hn(60,13,.86+h*.08,I)),n===3&&(C+=Hn(Lt(3,K=>hn(18+K*4,61+K*10,1,P("M0 7Q-14 0 -16 -15Q-11 -10 1 -7L5 -2Z",m,a,1)+P("M-12 -9L0 -5L0 2Z",i),-K*11)))),o||(C+=hn(60,108,1.1,_)),h>0&&(C+=Hn(hn(12,60,.84,_))),h>1&&(C+=Hn(hn(27,26,.88,P(li,r,s,.6))));const D=A(47,10,a)+A(47,8.6,m)+A(47,4.9,a)+A(47,3.4,d)+A(42.8,1.3,l),en=h>0?A(47,1.7,l,h===3?"2 5.3828":"1 13.765"):"";return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><defs>${M}<clipPath id="edge${t}"><path fill-rule="evenodd" clip-rule="evenodd" d="M-3 -3H123V123H-3Z M60 15A45 45 0 1 1 60 105A45 45 0 1 1 60 15Z"/></clipPath></defs><g clip-path="url(#edge${t})">${w}</g>${D}${en}${C}${Hn(hn(22,31,.68,P(li,"#fff")))}</svg>`}const me=new Map;function Lh(n){const t=n-7;if(!Number.isInteger(t)||!Qi[t])return"";if(!me.has(t)){const e="data:image/svg+xml,"+encodeURIComponent(Hh(t,t));me.set(t,'<img alt="" style="position:absolute;inset:0;width:100%;height:100%" src="'+e+'">')}return me.get(t)}const rt="Cáo nhỏ|Cún con|Mèo mướp|Thỏ trắng|Gấu trúc|Hamster|Gà con hợp đồng|Ếch chuyên viên|Cánh cụt công sở|Hổ thẩm định|Sư tử giám đốc|Koala kiểm toán|Rái cá môi giới|Cá mập tái bảo hiểm|Kỳ lân tài chính|Rồng huyền thoại|Capybara đội cam|Cáo học giả|Mèo phi hành gia|Rồng bảo hộ".split("|"),$e=["Không viền","Trái tim","Đại dương","Mặt trời","Ánh trăng","Vương miện","Kim cương","Đốm lửa","Lửa hồng","Thái dương","Phượng hoàng","Tân vương","Nguyệt quế","Vinh quang","Huyền thoại"],_i=[10,30,100,365],Nh=[0,0,0,0,0,0,1e3,2e3,3e3,5e3,7500,1e4,15e3,2e4,3e4,5e4,..._i],jh=[0,2e3,5e3,1e4,15e3,25e3,5e4,..._i,3,10,30,50];function Nt(n,t,e){const i=t?e>=7&&e<=10:e>=16,a=t&&e>=11,h=(t?jh:Nh)[e],o=(i?n.best:a?n.cups:n.xp)??0;return{need:h,have:o,unit:i?"ngày":a?"cúp":"XP",owned:o>=h}}const Dh=""+new URL("animals-DAQcjSXL.webp",import.meta.url).href,gi=["","#ff94b7","#28cde2","#ffc23b","#ba96ff","#ffcb27","#42bafb"],Bh=["","M50 19C25 6 44 -6 50 4C56 -6 75 6 50 19","M36 90Q49 73 60 85Q51 82 53 91Q62 100 70 88Q60 107 36 90","M50 0L54 5L60 5L59 11L62 16L55 18L50 23L45 18L38 16L41 11L40 5L46 5Z","M59 99A12 12 0 1 1 48 78Q42 96 59 99","M36 2L44 9L50 0L56 9L64 2L61 17H39Z","M35 86L43 79H57L65 86L50 101Z M35 86H65M43 79L50 101L57 79"];function mn(n,t=""){if(!Array.isArray(n))return t;const[e,i]=n;if(!Number.isInteger(e)||e<-1||e>19||!Number.isInteger(i)||i<0||i>=$e.length)return t;const a=[165,426,686,945][e%4],h=[164,425,686,946,1206][Math.floor(e/4)],o=e<0?"":`<span style="position:absolute;inset:${i>=7?13.6:6}%;border-radius:100%;background:url('${Dh}') ${100*(a-120)/882}% ${100*(h-120)/1162}% / 467.5% auto"></span>`,r=i>=7?Lh(i):i?`<svg style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="${gi[i]}" stroke-width="6"/><path d="${Bh[i]}" fill="${gi[i]}" stroke="#172633" stroke-width="1.5" stroke-linejoin="round"/></svg>`:"";return`<span aria-hidden="true" style="display:block;position:relative;width:100%;height:100%;aspect-ratio:1;pointer-events:none">${o}${r}</span>`}const zh=`* {
+  box-sizing: border-box;
+}
+dialog {
+  padding: 0;
+  border: 0;
+  width: min(100vw, 500px);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100%;
+  background: var(--paper);
+  color: var(--text);
+  overflow: hidden;
+}
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+dialog::backdrop {
+  background: #05141b99;
+}
+header {
+  text-align: center;
+  position: relative;
+  font-size: 19px;
+  font-weight: 750;
+  padding: calc(env(safe-area-inset-top) + 16px) 0 14px;
+}
+header button {
+  position: absolute;
+  left: 10px;
+  bottom: 4px;
+  font-size: 34px;
+  width: 44px;
+  height: 44px;
+  line-height: 1;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  font-weight: 650;
+}
+main {
+  padding: 0 20px 20px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  text-align: center;
+}
+.hero {
+  width: min(40vw, 23dvh, 180px);
+  aspect-ratio: 1;
+  margin: 8px auto;
+}
+h2 {
+  font-size: 22px;
+  margin: 8px 0;
+}
+p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 8px 0 18px;
+}
+nav {
+  display: flex;
+  padding: 4px;
+  background: light-dark(#eef2f3, #252929);
+  border-radius: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+nav button {
+  width: 50%;
+  padding: 10px 0;
+  font-size: 15px;
+  border-radius: 11px;
+}
+nav [aria-pressed="true"],
+.save,
+.yes {
+  background: var(--accent);
+  color: var(--paper);
+}
+h3 {
+  text-align: left;
+  font-size: 16px;
+  margin: 20px 0 10px;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 8px;
+}
+section button div {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  font-size: 30px;
+}
+section [aria-pressed="true"] div {
+  border-color: var(--accent);
+  background: var(--wash);
+}
+small {
+  font-size: clamp(10px, 2.85vw, 13px);
+  white-space: nowrap;
+}
+b {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #16212c;
+  color: white;
+  border-radius: 50%;
+  width: 21px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+}
+footer {
+  padding: 14px 20px max(18px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+.progress {
+  display: flex;
+  gap: 6px;
+  font-weight: bold;
+  color: var(--text);
+  align-items: center;
+}
+strong {
+  margin-left: auto;
+}
+progress {
+  display: block;
+  width: 100%;
+  accent-color: var(--accent);
+  margin: 6px 0;
+  height: 10px;
+}
+#reset {
+  color: var(--accent);
+}
+.save {
+  width: 100%;
+  padding: 14px;
+  border-radius: 15px;
+  font-size: 17px;
+}
+section:has(> button:nth-child(6):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+section:has(> button:nth-child(6):last-child) button div {
+  max-width: 80px;
+  margin: auto;
+}
+@media (max-height: 480px) {
+  header {
+    padding: 10px 0;
+  }
+  header button {
+    bottom: 0;
+  }
+  .hero {
+    margin: 0 auto;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  footer {
+    padding: 8px 16px;
+  }
+}
+
+.stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 49% 33%,
+    #156151,
+    #073b32 53%,
+    #062922
+  );
+  color: white;
+  border-radius: 22px;
+  padding: 10px 0 13px;
+  margin-bottom: 14px;
+}
+.stage::before,
+.stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 39%;
+  width: 85%;
+  height: 55%;
+  border-radius: 50%;
+  border: 1px solid #acead524;
+  transform: translate(-50%, -50%) rotate(-18deg);
+}
+.stage::after {
+  width: 104%;
+  height: 75%;
+  opacity: 0.65;
+}
+.preview {
+  display: flex;
+  align-items: center;
+  width: 87%;
+  margin: auto;
+}
+.preview button {
+  width: 42px;
+  height: 42px;
+  font-size: 25px;
+  line-height: 1;
+  border-radius: 50%;
+  background: #ffffff0e;
+  border: 1px solid #ffffff30;
+}
+.stage .hero {
+  width: min(36vw, 18dvh, 154px);
+  margin: 0 auto;
+}
+.stage h2 {
+  margin: 6px 0 4px;
+  font-size: 20px;
+}
+.stage p {
+  margin: 0;
+  font-size: 13px;
+  color: #c1e8dd;
+}
+.pet {
+  background: #ffffff13;
+  padding: 7px 13px;
+  border-radius: 18px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5px;
+}
+h3 span {
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--muted);
+}
+.rewards {
+  gap: 6px;
+}
+.rewards button {
+  min-width: 0;
+  padding: 6px 2px 9px;
+  border-radius: 15px;
+  background: var(--panel);
+  border: 1.5px solid transparent;
+}
+.rewards [aria-pressed="true"] {
+  background: var(--wash);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.rewards button div {
+  border: 0;
+}
+.rewards small {
+  display: block;
+  font-size: clamp(11px, 3.1vw, 14px);
+  margin: 6px 0 3px;
+  font-weight: 700;
+}
+.frame-title {
+  display: block;
+  font-size: clamp(9px, 2.55vw, 12px);
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: -0.3px;
+}
+.rewards b {
+  width: 17px;
+  height: 17px;
+  right: -2px;
+  bottom: -1px;
+  font-size: 11px;
+}
+.rewards b svg {
+  width: 12px;
+  height: 12px;
+}
+@media (max-width: 360px) {
+  main {
+    padding-inline: 12px;
+  }
+  h3 {
+    font-size: 14px;
+  }
+  h3 span {
+    font-size: 11px;
+  }
+  .rewards {
+    gap: 4px;
+  }
+  .rewards button {
+    padding-inline: 1px;
+  }
+}
+`,$n=n=>n.toLocaleString("vi-VN"),di='<svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="12" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v3"/></svg>';function Ph(n){const t=document.createElement("div"),e=t.attachShadow({mode:"open"});document.body.append(t),e.innerHTML=`<style>${zh}</style><dialog aria-label="Hồ sơ"><header><button aria-label="Quay lại">‹</button>Hồ sơ</header><main>Đang tải bộ sưu tập…</main><footer></footer></dialog>`;const i=d=>e.querySelector(d),a=i("dialog"),h=i("main"),o=i("footer");let r,c=0,s=[0,0],l=!1;a.onclose=()=>t.remove(),i("header button").onclick=()=>a.close(),a.showModal();async function y(){try{r=await Cn("im_avatar"),s=r.look?[...r.look]:[0,0],m()}catch{h.innerHTML='<p>Không tải được hồ sơ.</p><button class="save">Thử lại</button>',i(".save").onclick=y}}function m(){const d=c?$e:rt,p=s[c],{need:M}=Nt(r,c,p),A=p>=11?`Vô địch Special Event ${M} lần`:p>=7?`Học liên tiếp ${M} ngày`:M?`Tích lũy ${$n(M)} XP`:"Ảnh đại diện gốc",_=c?`<div class="stage">
+      <div class="preview">
+        <button data-step="-1" aria-label="Ảnh trước">‹</button>
+        <div class="hero">${mn(s)}</div>
+        <button data-step="1" aria-label="Ảnh tiếp theo">›</button>
+      </div>
+      <h2 aria-live="polite">${d[p]}</h2>
+      <p>${A}</p>
+      <button class="pet" data-step="1" aria-label="Đổi ảnh xem thử">⇄　${rt[s[0]]}</button>
+    </div>`:`<div class="hero">${mn(s)}</div><h2>${d[p]}</h2>
+    <p>⭐ ${$n(r.xp)} XP　·　🔥 Kỷ lục ${r.best} ngày</p>`;function I(q,w,C,D=""){const en=c&&w>=7,K=d.slice(w,C).map((E,un)=>{const U=un+w,{need:xn,unit:k,owned:B}=Nt(r,c,U),O=c&&U===0?"⊘":mn(c?[en?s[0]:-1,U]:[U,0]),H=xn?$n(xn)+" "+k:E,X=B?r.look?.[c]===U?'<b class="yes">✓</b>':"":"<b>"+di+"</b>";return`<button data-i="${U}" aria-label="${E}${xn?", "+H:""}${B?"":", đang khóa"}" aria-pressed="${U===p}">
+          <div>${O}${X}</div><small>${H}</small>${en?'<span class="frame-title">'+E+"</span>":""}
+        </button>`}).join("");return`<h3>${q}<span>${D}</span></h3><section class="${en?"rewards":""}">${K}</section>`}h.innerHTML=`${_}
+      <nav>${["Ảnh đại diện","Khung viền"].map((q,w)=>`<button aria-pressed="${w===c}" data-t="${w}">${q}</button>`).join("")}</nav>
+      ${c?I("Chuỗi học liên tiếp",7,11,`Kỷ lục ${$n(r.best)} ngày`)+I("Vô địch Special Event",11,15,`${$n(r.cups??0)} cúp`)+I("XP tích lũy",0,7,`${$n(r.xp)} XP`):I("Mặc định",0,6)+I("Chuỗi học",16,20)+I("XP tích lũy",6,16)}`;const N=[c,1-c].find(q=>!Nt(r,q,s[q]).owned);if(N!==void 0){const{need:q,have:w,unit:C}=Nt(r,N,s[N]),D=(N?$e:rt)[s[N]];o.innerHTML=`<div class="progress">${di} ${D}<strong>${$n(w)}/${$n(q)} ${C}</strong></div><progress max="${q}" value="${w}"></progress>Còn ${$n(q-w)} ${C} · <button id="reset">Bỏ xem thử</button>`,i("#reset").onclick=()=>{s[N]=r.look?.[N]??0,m()}}else o.innerHTML='<button class="save">Lưu thay đổi</button>',i(".save").onclick=async()=>{if(l)return;l=!0;const q=i(".save");q.disabled=!0,q.textContent="Đang lưu…";try{const w=await Cn("im_avatar",{pic:s[0],ring:s[1]});n(w.look),a.close()}catch{q.disabled=!1,q.textContent="Chưa lưu được · Thử lại"}finally{l=!1}}}h.onclick=d=>{const p=d.target.closest("button");if(!(!p||l||!r)){if(p.dataset.step!==void 0){s[0]=(s[0]+Number(p.dataset.step)+rt.length)%rt.length,m();return}p.dataset.t!==void 0&&(c=Number(p.dataset.t),m(),h.scrollTop=0),p.dataset.i!==void 0&&(s[c]=Number(p.dataset.i),m(),h.scrollTop=0)}},y()}function Vh(n){let t=document.documentElement.clientWidth;const e=new Map;let i,a=!1;const h=window.visualViewport;function o(){a||t!==document.documentElement.clientWidth||document.querySelector("dialog[open]")||oi()||h&&h.scale!==1||(e.size>4&&e.clear(),e.set(t,{node:n.firstElementChild,top:window.scrollY}))}function r(){const c=document.documentElement.clientWidth;if(!c||c===t&&!a)return;t=c,a=!0,clearTimeout(i);const s=n.firstElementChild;i=setTimeout(()=>{if(a=!1,s!==n.firstElementChild||document.querySelector("dialog[open]")||h&&h.scale!==1)return;const l=oi();if(l){const y=l.getBoundingClientRect(),m=h?.offsetTop||0,d=h?.height||innerHeight,p=za(y,m,m+d);p&&window.scrollBy(0,p)}else e.get(t)?.node===s&&window.scrollTo(0,e.get(t).top)},160)}return window.addEventListener("scroll",o,{passive:!0}),window.addEventListener("resize",r),h?.addEventListener("resize",r),o}const Oi=864e5,J=(n=Date.now())=>Math.floor((n+7*36e5)/Oi);function ze(n,t){const e=new Date(t*Oi);return n==="week"?t-(e.getUTCDay()+6)%7:n==="month"?t-e.getUTCDate()+1:-1/0}function Eh(n,t,e,i=J()){const a=n[i]??={ids:[],xp:0};a.ids.includes(t)||(a.ids.push(t),a.xp+=e?5:10,a.ids.length===10&&(a.xp+=50),a.ids.length===1&&Pe(n,"all",i).streak%7===0&&(a.xp+=100))}function Pe(n,t,e=J()){let i=0;for(let o=n[e]?e:e-1;n[o];o--)i++;const a=ze(t,e);return{xp:Object.entries(n).reduce((o,[r,c])=>o+(r>=a&&r<=e?c.xp:0),0),streak:i,mine:!0,nickname:"Bạn"}}function Te(n,t=J()){const e=n.xpLog||{};if(!n.confirmedStudy)return e;const i=Object.fromEntries(n.confirmedStudy.days.map(a=>[a,!0]));return e[t]&&(i[t]=!0),i}function Rh(n={},t=J()){const{streak:e}=Pe(n,"all",t);let i=0,a=0,h;for(const o of Object.keys(n).map(Number).filter(r=>r<=t).sort((r,c)=>r-c))a=o===h+1?a+1:1,i=Math.max(i,a),h=o;return{streak:e,record:i,next:7*(1+Math.floor(e/7)),done:!!n[t]}}const Qn={due:"Đến hạn ôn tập",miss:"Chưa nhớ",hard:"Từ khó",know:"Đã nhớ"},pi=[3,7,14,30,60,90];function Ve(n,t,e=Date.now()){const i=t==="know"?Math.min((n?.streak||0)+1,pi.length):0,a=t==="miss"?10:1440*(t==="hard"?1:pi[i-1]);return{grade:t,known:t==="know",time:e,streak:i,due:e+a*6e4}}function Xi(n,t,e=Date.now()){return Object.keys(n).filter(i=>t==="due"?n[i].due<=e:n[i].grade===t).sort((i,a)=>n[i].due-n[a].due)}function Gt(n,t,e=[]){const i=new Set(e),a=n.filter(h=>!i.has(h));if(t.shuffle)for(let h=a.length-1;h>0;h--){const o=Math.floor(Math.random()*(h+1));[a[h],a[o]]=[a[o],a[h]]}return a.slice(0,t.size||a.length)}const Gi=["Chưa học","Chưa nhớ","Đang làm quen","Đã nhận biết","Đã ghi nhớ","Thành thạo"];function Ft(n){return n?n.grade==="miss"?1:n.grade==="hard"?2:n.days>=3&&n.methods?.length>=2&&n.streak>=3?5:n.streak>=2?4:3:0}function Kh(n,t,e,i=Date.now()){const a=t==="know",h=J(i),o=new Set(n?.methods||[]);a&&o.add(e);const r=e!=="flash";return{...Ve(n,t,i),methods:[...o],days:(n?.days||0)+Number(a&&n?.lastDay!==h),lastDay:a?h:n?.lastDay,errors:(n?.errors||0)+ +!a,attempts:(n?.attempts||0)+Number(r),hits:(n?.hits||0)+Number(r&&a)}}function Qh(n,t,e=Date.now()){const i=d=>t[d.id],a=[...new Map(n.map(d=>[d.id,d])).values()],h=new Set,o=[],r=(d,p,M)=>{for(const A of d){if(o.length===10||!p)break;h.has(A.id)||(o.push({t:A,reason:M}),h.add(A.id),p--)}},c=a.filter(i).sort((d,p)=>i(d).time-i(p).time),s=c.filter(d=>Ft(i(d))<=2).sort((d,p)=>(i(p).errors||0)-(i(d).errors||0)),l=c.filter(d=>i(d).due<=e).sort((d,p)=>i(d).due-i(p).due),y=a.filter(d=>!i(d));r(y,3,"Từ mới"),r(s,3,"Cần củng cố");const m=c.find(d=>Ft(i(d))>=4);return r(l.filter(d=>d!==m),3,"Đến hạn ôn"),m&&r([m],1,"Kiểm tra trí nhớ"),r(l,10,"Đến hạn ôn"),r(s,10,"Cần củng cố"),r(y,10,"Từ mới"),r(c,10,"Ôn lại"),o}function mi(n,t){let e=0,i=0,a=0,h=0;for(const o of n){const r=t[o.id];r&&(a++,e+=r.attempts||0,i+=r.hits||0,Ft(r)===5&&h++)}return{attempts:e,hits:i,learned:a,mastered:h,accuracy:e?Math.round(100*i/e):null}}const _h=`<svg class="fire" viewBox="0 0 140 140" aria-hidden="true"><defs>
+<linearGradient id="ember" x2=".25" y2="1"><stop stop-color="#ffaf13"/><stop offset=".5" stop-color="#f65005"/><stop offset="1" stop-color="#ffc715"/></linearGradient>
+<radialGradient id="core" cy=".85" r=".85"><stop stop-color="white"/><stop offset=".45" stop-color="#ffed54"/><stop offset="1" stop-color="#ff9a04"/></radialGradient></defs>
+<ellipse cx="70" cy="126" rx="34" ry="3" fill="#ffab21" opacity=".45"/>
+<path fill="url(#ember)" stroke="#ffbe40" d="M65 9C84 49 26 53 30 91C34 139 111 137 112 84Q113 63 98 46Q99 63 81 72Q109 37 65 9Z"/>
+<path fill="url(#core)" d="M68 125Q30 111 70 70Q91 45 76 24Q105 54 68 91Q94 80 103 64Q115 114 68 125"/>
+<path fill="#fffbd7" d="M68 124Q52 110 86 91Q77 103 96 92Q87 119 68 124"/>
+<path fill="#ffa900" d="M113 16l2 9 7 2-7 2-2 9-2-9-7-2 7-2zM17 65l2 8 6 2-6 2-2 8-2-8-6-2 6-2z"/></svg>`;function Ie(n,t,e=!1){const{streak:i,record:a,next:h,done:o}=Rh(n),r=o?t(eh,18)+" Đã học hôm nay":i?"Học 1 từ để giữ chuỗi":"Học 1 từ để bắt đầu",c=i+" ngày liên tiếp",s='<div class="heat '+(o?"":"cold")+'">'+_h+"</div>";return e?`<section class="streak-page">${s}<h2>${c}</h2><small>${r}</small>
+ ${o&&[7,30,100].includes(i)?"<strong>Chúc mừng bạn đã đạt mốc "+i+" ngày!</strong>":""}
+ <div class="best">${t(ie,24)} Kỷ lục cá nhân <b>${a} ngày</b></div>
+ <div class="reward"><div>${t(ch,22)} Mốc thưởng tiếp theo</div><div><b>${h} ngày</b><strong>+100 XP</strong></div>
+ <progress max="${h}" value="${i}" aria-label="Tiến độ chuỗi"></progress>Còn ${h-i} ngày để nhận thưởng</div>
+ <button class="primary" data-action="mixed">Học tiếp →</button>
+ <details><summary>${t(zi,16)} Cách tính chuỗi</summary>Học hoặc ôn ít nhất một từ mỗi ngày theo giờ Việt Nam. Nghỉ trọn một ngày sẽ mất chuỗi. Mỗi 7 ngày liên tiếp được cộng 100 XP. Chuỗi và kỷ lục đồng bộ theo tài khoản. Lượt học hôm nay có thể đang chờ máy chủ xác nhận.</details></section>`:`<button class="streak-link" data-action="streak">${s}<span><b>${c}</b><small>${r}</small></span>${t(sn,19)}</button>`}const nt=new Map(Z.map(n=>[n.id,n])),Oh=new Map(Z.map(n=>[n.en,n])),Ln=n=>n.toLowerCase().normalize("NFD").replace(new RegExp("\\p{M}","gu"),"").replace(/đ/g,"d").replace(/\./g,"").replace(/[^a-z0-9]+/g," ").trim(),Xh=new Map(Z.map(n=>{const t=[n.en],e=[n.vi];for(const i of n.aliases)(n.categories?.includes("organizations")||/^[a-z ]+$/i.test(i)?t:e).push(i);return[n.id,{en:t.map(Ln),vi:e.map(Ln)}]}));function Ee(n,t=Z,e="all",i=0){const a=Ln(n),h=e==="all"?["en","vi"]:[e],o=[];if(!a&&n.trim())return[];for(const c of t){let s=1/0;for(const l of h){const y=c[e==="vi"?"vi":"en"];i&&Math.min(4,y.trim().split(/\s+/).length)!==i||(s=Math.min(s,...Xh.get(c.id)[l].map(r)))}Number.isFinite(s)&&o.push({term:c,rank:s})}return a&&o.sort((c,s)=>c.rank-s.rank||c.term.en.localeCompare(s.term.en)),o.map(c=>c.term);function r(c){return c===a?0:c.startsWith(a)?1:c.includes(" "+a)?2:c.includes(a)?3:a.split(" ").every(s=>c.includes(s))?4+c.length/1e3:1/0}}const bi="insurance insurer insured policyholder premium annual-premium coverage policy endorsement exclusion claim underwriting risk sum-insured renewal broker commission waiting-period reserve";function Dn(n,t){const e=new Set(t.split(" ").filter(Boolean));return{name:Ci[n],terms:Z.filter(i=>e.has(i.id)||i.categories?.includes(n))}}const ln={life:Dn("life",bi+" beneficiary ibnr"),general:Dn("general",bi+" deductible ibnr hazard peril indemnity liability pml loss-ratio subrogation salvage"),re:Dn("re",Z.filter(n=>n.topic==="Tái bảo hiểm").map(n=>n.id).join(" ")+" premium pml risk commission loss-ratio reserve ibnr broker underwriting claim exclusion insurer"),organizations:Dn("organizations",""),designations:Dn("designations",""),management:Dn("management",""),other:Dn("other","")};function Gh(n,t=new Date,e){const i=J(+t),a=new Set(e?.today===i?e.ids:[]);for(const[h,o]of Object.entries(n))J(+new Date(o.time))===i&&a.add(h);return a.size}function Dt(n,t){if(!n||!t?.trim()||!n.toLowerCase().includes(t.trim().toLowerCase()))return"";const e=t.trim().replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),i=new RegExp("(?<![\\p{L}\\d])"+e+"(?![\\p{L}\\d])","giu");return i.test(n)?n.replace(i,"_____"):""}const tt={typeEn:{prompt:"vi",answer:"en",title:"Gõ tiếng Anh",direction:"Việt → Anh"},typeVi:{prompt:"en",answer:"vi",title:"Gõ tiếng Việt",direction:"Anh → Việt"}},Ce=n=>n.normalize("NFC").trim().toLowerCase().replace(/\s+/g," ");function Fh(n,t,{prompt:e,answer:i}){const a=Ce(n[e]),h=new Set;for(const o of t){if(Ce(o[e])!==a)continue;const r=o[i].trim();h.add(Ln(r));const c=r.replace(/\s*\(\s*(?:UK|US|Anh|Mỹ|Outside UK & US|bên ngoài Anh và Mỹ)\s*\)$/u,"");h.add(Ln(c)),h.add(Ln(c.replace(/\s*\([A-Z][A-Z.&/\d-]+\)$/u,"")));for(const s of o.aliases??[])(o.categories?.includes("organizations")||!/[^\x00-\x7F]/.test(s))===(i==="en")&&h.add(Ln(s))}return h.delete(""),h}function Uh(n,t){return n.accepted.has(Ln(t))}function Ut(n,t,e){if(tt[t])return n[tt[t].prompt];if(t==="listen")return e(n.id)?"Nghe và chọn nghĩa":"";if(t==="quick")return n.vi;if(t==="fill")return Dt(n.example,n.en);if(!n.translation)return"";const i=Dt(n.translation,n.en)||n.translation;return Dt(i,n.vi)||i}function Fi(n,t,e,i,a=5){const h=c=>Gt(c,{shuffle:!0}),o=[],r=new Set;for(const c of h(n)){const s=Ut(c,e,i),l=tt[e],y=l?Ce(s):e==="listen"?c.en:s.toLowerCase();if(!s||r.has(y))continue;if(l){if(r.add(y),o.push({t:c,prompt:s,accepted:Fh(c,t,l)}),o.length===a)break;continue}const m=[c];for(const d of[...h(n),...h(t)])if(!m.some(p=>p.en.toLowerCase()===d.en.toLowerCase()||p.vi.toLowerCase()===d.vi.toLowerCase())&&!(e==="fill"&&Dt(c.example,d.en))&&(m.push(d),m.length===4))break;if(!(m.length<2)&&(r.add(y),o.push({t:c,prompt:s,options:h(m)}),o.length===a))break}return o}const Wh=["flash","flash","listen","listen","quick","quick","fill","fill","typeEn","cases"],Zh=["flash","quick","listen","typeEn","fill","cases","quick","typeVi","listen"];function Yh(n,t,e,i=[]){const a=i.length?i:n.length===10?Wh:Zh,h=new Map,o=(s,l)=>{for(const y of n)if(!(l.has(y)||!Ut(y.t,a[s],e))&&(l.add(y),!h.has(y)||o(h.get(y),l)))return h.set(y,s),!0;return!1};i.length||n.forEach((s,l)=>{["listen","fill","cases"].includes(a[l])&&o(l,new Set)});const r=new Map([...h].map(([s,l])=>[l,s])),c=n.filter(s=>!h.has(s));return n.map((s,l)=>{const{t:y,reason:m}=r.get(l)||c.shift(),d=a[l],p=d==="flash"||Ut(y,d,e)?d:"quick",M=p==="flash"?{t:y}:Fi([y],t,p,e,1)[0];return{...M||{t:y},method:M?p:"flash",reason:m}})}async function Jh(n,t,e){if(document.querySelector(".penalty-game"))return;const i=document.createElement("dialog");i.className="penalty-game",i.setAttribute("aria-label","Penalty Battle"),i.innerHTML='<div><p role="status">Đang vào sân…</p><button>Về Học từ</button></div>';const a=i.querySelector("button");a.onclick=()=>i.close();const h=document.createElement("iframe");h.title="Penalty Battle",h.setAttribute("sandbox","allow-scripts"),h.allow="clipboard-write *";const o=window.visualViewport;let r=0;function c(){if(r=0,!o||o.scale!==1||!i.open||!o.width||!o.height)return;const{width:I,height:N,offsetLeft:q,offsetTop:w}=o;Object.assign(i.style,{inset:"auto",left:q+"px",top:w+"px",width:I+"px",height:N+"px"})}function s(){r||(r=requestAnimationFrame(c))}let l;const y=new Map;function m(I){const N=I.code+":"+I.series;l!==N&&(y.clear(),l=N),I.question&&y.set(I.round,I.question);const q=y.get(I.round);if(q&&I.solution&&(q.solution=I.solution),I.phase==="done"){const w=new Set;I.review=[];for(const C of y.values()){const D=n.find(en=>en.en===C.prompt&&(C.solution?en.vi===C.solution:C.choices.includes(en.vi)));!D||w.has(D.id)||(w.add(D.id),I.review.push([D.en,D.vi,D.id,t(D.id)]))}}}let d,p,M;async function A(I){if(!(!h.contentWindow||I.source!==h.contentWindow)){if(i.open&&I.data?.type==="penalty-save"){const{termId:N,value:q}=I.data;typeof q=="boolean"&&n.some(w=>w.id===N)&&e(N,q);return}if(I.data?.type==="battle"){const{op:N,p:q,id:w}=I.data;if(!["create","join","ready","answer","poll","dive","kick","leave"].includes(N))return;try{const C=await Cn("im_penalty",{op:N,p:q});if(N==="leave")return;if(!i.open){["create","join"].includes(N)&&Cn("im_penalty",{op:"leave",p:{code:C.code}}).catch(()=>{});return}if(C.looks){const D=JSON.stringify(C.looks);D!==p&&(p=D,M=C.looks.map(en=>mn(en))),C.portraits=M}m(C),d=["done","left"].includes(C.phase)?null:C.code,h.contentWindow.postMessage({type:"battle",state:C,id:w},"*")}catch{h.contentWindow?.postMessage({type:"battle",error:!0,id:w},"*")}return}h.contentWindow&&I.source===h.contentWindow&&I.data==="im:penalty:close"&&i.close()}}const _=()=>i.close();window.addEventListener("message",A),window.addEventListener("popstate",_),i.onclose=()=>{d&&Cn("im_penalty",{op:"leave",p:{code:d}}).catch(()=>{}),o?.removeEventListener("resize",s),o?.removeEventListener("scroll",s),window.removeEventListener("resize",s),cancelAnimationFrame(r),window.removeEventListener("message",A),window.removeEventListener("popstate",_),y.clear(),h.remove(),i.remove()},document.body.append(i),i.showModal(),c(),o?.addEventListener("resize",s),o?.addEventListener("scroll",s),window.addEventListener("resize",s);try{const{buildGame:I}=await Kt(async()=>{const{buildGame:N}=await import("./game-BkxJRnJc.js");return{buildGame:N}},[],import.meta.url);if(!i.open)return;h.srcdoc=I(n,t),i.replaceChildren(h)}catch{i.open&&(i.querySelector("p").textContent="Chưa tải được trò chơi. Kiểm tra kết nối rồi thử lại.")}}let no=0;function Bn(n=""){const t=[...n].reduce((r,c)=>(r*31+c.charCodeAt(0))%65521,0),[e,i,a]=[["#9b4d04","#ffbc32","#fff5bc"],["#854021","#f59562","#ffead7"],["#006458","#2ad9ac","#d8fff3"]][Math.floor(t/5)%3],h=["M18 13H82Q80 59 50 63Q20 59 18 13","M20 13H80L68 51L50 64L32 51Z","M16 13H84Q66 32 71 43Q72 57 50 64Q28 57 29 43Q34 32 16 13","M22 13H78L77 40Q76 60 50 64Q24 60 23 40Z","M16 13H84L74 38L61 57L50 65L39 57L26 38Z"][t%5],o="gold"+ ++no;return`<svg class="trophy" viewBox="0 0 100 100" aria-hidden="true">
+  <defs><linearGradient id="${o}"><stop stop-color="${e}"/><stop offset=".21" stop-color="${i}"/><stop offset=".34" stop-color="${a}"/><stop offset=".6" stop-color="${i}"/><stop offset=".83" stop-color="${e}"/><stop offset="1" stop-color="${i}"/></linearGradient></defs>
+  <g fill="url(#${o})"><path d="M28 21H7Q7 49 36 51M72 21H93Q93 49 64 51" stroke="url(#${o})" stroke-width="6" fill="none"/>
+  <path d="M42 58H58Q49 75 69 78V84H31V78Q51 75 42 58"/><path d="${h}" stroke="${i}"/>
+  <rect x="15" y="9" width="70" height="6" rx="3" stroke="${a}"/>
+  <path d="M50 22L54 31L64 32L56 39L58 49L50 44L42 49L44 39L36 32L46 31Z" fill="${a}" stroke="${e}" stroke-width=".7"/>
+  <rect x="24" y="82" width="52" height="12" rx="3" fill="#143933" stroke="${i}"/><rect x="35" y="84" width="30" height="8" rx="1"/></g></svg>`}function to({escape:n,button:t,clock:e,date:i}){const a=s=>'<nav class="cup-tabs">'+[["list","Sự kiện"],["champions","Bảng xếp hạng"],["collection","Bộ sưu tập"]].map(([l,y])=>`<button data-do="${l}" aria-pressed="${s===l}">${y}</button>`).join("")+"</nav>",h=s=>{const l=s.name||"Thành viên",y=l.trim().split(/\s+/).slice(-2).map(m=>Array.from(m)[0]).join("").toUpperCase();return`<i>${mn(s.look,n(y))}</i><b>${n(s.mine?"Bạn":l)}</b><span>${Bn()}${s.wins}</span>`};function o({rows:s,cups:l},y,m){return`<section class="titles"><div class="cup-heading"><h3>Cúp vô địch</h3>${'<select id="season" aria-label="Năm vô địch"><option value="">Mọi mùa</option>'+y.map(p=>`<option ${m===p?"selected":""}>${p}</option>`).join("")+"</select>"}</div>
+    <div class="cup-stage">${s.length?s.slice(0,3).map((p,M)=>`<div class="place slot${M}">${p.position===1?Bn():""}${h(p)}<strong>${p.position}</strong></div>`).join(""):'<div class="first-cup">'+Bn()+"<h3>Chờ nhà vô địch đầu tiên</h3></div>"}</div>
+    <p class="hint">Mỗi lần vô địch nhận 1 cúp. Khi bằng cúp, người đạt mốc đó trước xếp trên.</p>
+    ${s.slice(3).map(p=>`<div class="cup-row ${p.mine?"mine":""}"><strong>${p.position}</strong>${h(p)}</div>`).join("")}
+    ${t("collection",Bn()+"<b>Bộ sưu tập cúp<small>"+l.length+" lần vô địch</small></b><span>›</span>","cup-link")}</section>`}return{tabs:a,board:o,collection:s=>`<section class="titles"><h3>Bộ sưu tập · ${s.length} cúp</h3>
+    ${s.map(l=>`<article class="prize">${Bn(l.id)}<div><b>${n(l.title)}</b><small>${i(l.date)}</small>${l.correct==null?"":`<small>Đúng ${l.correct}/${l.total} câu · ${e(l.seconds)}</small>`}</div></article>`).join("")||'<div class="empty">'+Bn()+"<h3>Bạn chưa có cúp</h3><p>Giành hạng nhất Special Event để nhận chiếc cúp đầu tiên.</p>"+t("list","Xem sự kiện")+"</div>"}</section>`,celebrate:s=>`<div class="champion">${Array.from({length:24},(l,y)=>`<i style="left:${y*4+2}%;animation-delay:${y%7*.12}s"></i>`).join("")}
+    ${Bn(s.id)}<h1>Bạn đã vô địch!</h1><h3>${n(s.title)}</h3><div>Đúng ${s.correct}/${s.total} câu · ${e(s.seconds)}</div>
+    ${t("collection","Xem bộ sưu tập","primary")}${t("close","Đóng","quiet")}</div>`}}const eo=`.cup-tabs {
+  display: grid;
+  grid-template-columns: 0.86fr 1.38fr 1.06fr;
+  margin: 13px 12px 0;
+  background: light-dark(#eef1f1, #252e2f);
+  border-radius: 13px;
+  padding: 4px;
+}
+.cup-tabs button {
+  min-height: 39px;
+  font-size: clamp(12px, 3.4vw, 14px);
+  border-radius: 10px;
+}
+.cup-tabs [aria-pressed='true'] {
+  background: linear-gradient(115deg, #009668, #00583e);
+  color: white;
+  box-shadow: 0 2px 5px #001c1c22;
+}
+.titles {
+  padding: 14px;
+}
+.cup-heading,
+.cup-row,
+.cup-row > span,
+.place > span,
+.prize {
+  display: flex;
+  align-items: center;
+}
+.cup-heading {
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+#season {
+  width: auto;
+  margin: 0;
+  min-height: 36px;
+  font-size: 14px;
+  padding: 5px 8px;
+  background: var(--panel);
+}
+.trophy {
+  width: 56px;
+  vertical-align: middle;
+  filter: drop-shadow(0 2px 2px #4d260427);
+}
+.cup-stage,
+.champion {
+  background:
+    radial-gradient(ellipse at 50% 120%, #18a67b, transparent 65%),
+    radial-gradient(circle at 6% 7%, #c6ffde 0, #078461 2%, transparent 18%),
+    radial-gradient(circle at 94% 7%, #c6ffde 0, #078461 2%, transparent 18%),
+    linear-gradient(155deg, #003e34, #012c21 55%, #005641);
+  color: white;
+  text-align: center;
+}
+.cup-stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 7px 0;
+  border-radius: 19px;
+  overflow: hidden;
+}
+.place {
+  width: 32%;
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+  gap: 4px;
+}
+.slot1 {
+  order: -1;
+}
+.place > .trophy {
+  width: 59px;
+  margin-bottom: -8px;
+  filter: drop-shadow(0 0 12px #ffc44866);
+}
+.place i,
+.cup-row i {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font: bold 14px system-ui;
+  background: #d4f3ec;
+  color: #003d32;
+}
+.place i {
+  width: 46px;
+  height: 46px;
+  border: 2px solid #ffeab2;
+  box-shadow: 0 0 0 3px #ffffff24;
+}
+.place:has(> .trophy) i {
+  background: #ffebae;
+}
+.place b {
+  max-width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+}
+.place {
+  grid-template-columns: minmax(0, 1fr);
+}
+.place > span,
+.cup-row > span {
+  gap: 4px;
+  font-weight: 720;
+}
+.place > span svg,
+.cup-row > span svg {
+  width: 21px;
+}
+.place strong {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(120deg, #9fffe563, #02785766 50%, #57ddb866);
+  width: 100%;
+  box-shadow:
+    inset 0 2px 0 #b5ffe6,
+    inset 0 6px 14px #83ffd552;
+  padding-top: 5px;
+  font-size: 24px;
+  height: 54px;
+  color: #e1ebef;
+}
+.slot0 strong {
+  height: 75px;
+  color: #ffe289;
+  font-size: 30px;
+}
+.slot2 strong {
+  height: 45px;
+  color: #ffc28f;
+}
+.first-cup {
+  padding: 23px 0 32px;
+}
+.first-cup svg {
+  width: 84px;
+  margin-bottom: 8px;
+}
+.titles .hint {
+  margin: 12px auto;
+  max-width: 32ch;
+}
+.cup-row {
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 8px;
+}
+.cup-row.mine {
+  background: var(--wash);
+  border-radius: 12px;
+  color: var(--accent);
+}
+.cup-row > b {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.cup-row > :is(i, strong, span) { flex: none; }
+.cup-row strong {
+  width: 23px;
+  text-align: center;
+}
+.cup-row > span,
+.cup-link span {
+  margin-left: auto;
+}
+.cup-link,
+.prize {
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  padding: 12px;
+  width: 100%;
+  gap: 12px;
+  text-align: left;
+  margin-top: 12px;
+}
+.cup-link {
+  color: var(--accent);
+  background: linear-gradient(115deg, var(--wash), var(--panel));
+}
+.cup-link span {
+  font-size: 24px;
+}
+.cup-link small,
+.prize small {
+  display: block;
+  font-weight: 450;
+  margin-top: 2px;
+}
+.champion {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 22px 8px;
+}
+.champion svg {
+  width: 116px;
+}
+.champion h3 {
+  color: #ffe1a1;
+  margin: 12px auto;
+}
+.champion .quiet {
+  color: white;
+}
+.champion .primary {
+  background: #ffdf87;
+  color: #312200;
+}
+.champion i {
+  position: absolute;
+  top: -15px;
+  width: 6px;
+  height: 10px;
+  background: #ffe6a0;
+  pointer-events: none;
+}
+.champion i:nth-child(3n) {
+  background: #6cffc7;
+  transform: rotate(30deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .champion i {
+    animation: fall 2s ease-in both;
+  }
+  .champion svg {
+    animation: lift 0.75s ease-out both;
+  }
+}
+@keyframes fall {
+  to {
+    transform: translate(-12px, 420px) rotate(560deg);
+  }
+}
+@keyframes lift {
+  from {
+    opacity: 0;
+    transform: translateY(42px) scale(0.5);
+  }
+  70% {
+    transform: translateY(-8px) scale(1.08);
+  }
+}
+`,fi=""+new URL("badges-lsHoT0_g.png",import.meta.url).href,io=`* {
+  box-sizing: border-box;
+}
+dialog {
+  width: min(92vw, 408px);
+  padding: 0;
+  border: none;
+  max-height: calc(100dvh - var(--top) - var(--bottom) - 16px);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 25px;
+  box-shadow: 0 12px 45px #001b2338;
+  overflow: auto;
+  overscroll-behavior: contain;
+  font:
+    15px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    'Inter Variable',
+    sans-serif;
+  letter-spacing: -0.025em;
+  scrollbar-width: none;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #001e1b77;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: none;
+  padding: 0;
+  background: none;
+  letter-spacing: inherit;
+}
+button {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  font-weight: 640;
+  touch-action: manipulation;
+}
+button:active {
+  opacity: 0.75;
+}
+button:disabled,
+[aria-busy='true'] .primary {
+  opacity: 0.52;
+}
+svg {
+  flex: none;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+h1 {
+  font-size: 27px;
+  font-weight: 780;
+}
+h2 {
+  font-size: 21px;
+}
+h3 {
+  font-size: 17px;
+}
+p,
+small {
+  color: var(--muted);
+}
+p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+.hint,
+.warning,
+.quiet {
+  font-size: 13px;
+  text-align: center;
+}
+.warning,
+.wrong,
+.urgent,
+.error {
+  color: light-dark(#a73421, #ffad99);
+}
+section,
+form {
+  padding: 20px;
+}
+.center,
+.empty {
+  text-align: center;
+}
+.center {
+  padding-top: 14px;
+}
+.primary {
+  width: 100%;
+  background: var(--primary);
+  color: var(--on-primary);
+  min-height: 49px;
+  border-radius: 13px;
+  font-size: 16px;
+  margin: 16px 0 4px;
+}
+.link,
+.quiet {
+  margin: auto;
+  color: var(--accent);
+}
+.quiet {
+  color: var(--muted);
+}
+.dismiss {
+  position: absolute;
+  z-index: 2;
+  right: 8px;
+  top: 8px;
+  width: 44px;
+  color: white;
+  border-radius: 50%;
+  background: radial-gradient(circle, #001f1c77 52%, transparent 55%);
+}
+.loading {
+  padding: 34px;
+  text-align: center;
+}
+header,
+.quiz-head,
+.metrics,
+.heading,
+.preview,
+.total {
+  display: flex;
+  align-items: center;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  z-index: 3;
+  padding: 9px 14px 7px 5px;
+  border-bottom: 1px solid var(--line);
+}
+.back {
+  width: 42px;
+}
+header h2 {
+  font-size: 19px;
+}
+.badge {
+  display: inline-block;
+  flex: none;
+  background-image: var(--badges);
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  width: 32px;
+  aspect-ratio: 1;
+}
+.bolt {
+  background-position: left center;
+}
+.cup {
+  background-position: center;
+}
+.medal {
+  background-position: right center;
+}
+.hero,
+.preview,
+.arena {
+  background:
+    radial-gradient(ellipse at 50% 109%, #19c89999, transparent 61%),
+    linear-gradient(145deg, #00382b, #007355);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+.hero {
+  height: clamp(130px, 22dvh, 190px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0 14px;
+}
+.hero:before,
+.arena:before {
+  content: '';
+  inset: 0;
+  position: absolute;
+  pointer-events: none;
+  background: repeating-radial-gradient(
+    ellipse at 45% 150%,
+    transparent 0 23px,
+    #a8ffde20 24px,
+    transparent 25px 36px
+  );
+}
+.hero:after {
+  content: '';
+  position: absolute;
+  background: var(--panel);
+  height: 26px;
+  left: -8%;
+  width: 116%;
+  border-radius: 50% 50% 0 0;
+  bottom: -16px;
+}
+.hero small,
+.preview small {
+  font-size: 11px;
+  color: #ffe49e;
+  letter-spacing: 0.22em;
+  font-weight: 760;
+  display: block;
+  position: relative;
+}
+.hero .badge {
+  height: 90%;
+  width: auto;
+  position: relative;
+  filter: drop-shadow(0 5px 13px #ffdf673a);
+}
+.hero small + .badge {
+  height: 78%;
+}
+.hero .badge:before,
+.hero .badge:after {
+  content: '✦';
+  position: absolute;
+  color: #ffe491;
+  top: 18%;
+  left: -22%;
+  text-shadow:
+    22px 48px #ffdc70,
+    -27px 35px #aff8de;
+}
+.hero .badge:after {
+  top: 36%;
+  left: 109%;
+}
+.pill,
+.reward,
+time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--wash);
+  color: var(--accent);
+  padding: 6px 13px;
+  font-weight: 650;
+  border-radius: 30px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+.reward {
+  font-size: 24px;
+  font-weight: 780;
+  padding: 6px 20px;
+}
+.metrics {
+  margin: 23px -5px;
+}
+.metrics b {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.metrics b + b {
+  border-left: 1px solid var(--line);
+}
+.metrics svg {
+  color: var(--accent);
+}
+.metrics b:last-child svg {
+  color: #b47704;
+}
+.metrics small {
+  font-weight: 480;
+}
+.quiz-head {
+  gap: 6px;
+  font-size: 17px;
+  letter-spacing: -0.04em;
+  margin-bottom: 18px;
+}
+.quiz-head .badge {
+  width: 23px;
+}
+time {
+  margin: 0 0 0 auto;
+  font-variant-numeric: tabular-nums;
+  padding: 6px 9px;
+  font-size: 14px;
+}
+.progress {
+  display: flex;
+  gap: 3px;
+  margin: 10px 0 22px;
+}
+.progress i {
+  flex: 1;
+  height: 7px;
+  border-radius: 6px;
+  background: var(--line);
+}
+.progress .lit {
+  background: var(--accent);
+}
+.prompt {
+  margin: 6px 0 20px;
+  font-size: 23px;
+}
+[data-choice] {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  padding: 10px;
+  gap: 11px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 520;
+}
+[data-choice] b {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--line);
+  border-radius: 50%;
+  font-size: 13px;
+}
+[data-choice][aria-pressed='true'] {
+  background: var(--wash);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  border-color: var(--accent);
+}
+[aria-pressed='true'] b {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+article {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+article h3 {
+  font-size: 15px;
+  margin: 0 0 7px;
+}
+article b {
+  color: var(--accent);
+  font-size: 14px;
+}
+.event {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  padding: 15px 0;
+}
+.event .badge {
+  width: 46px;
+}
+.event span {
+  flex: 1;
+  display: grid;
+  gap: 3px;
+}
+.event small {
+  font-weight: 480;
+}
+.event small:first-child {
+  color: var(--accent);
+  font-weight: 650;
+}
+.empty {
+  padding: 18px;
+}
+.empty i {
+  width: 82px;
+}
+.preview {
+  justify-content: space-between;
+  border-radius: 16px;
+  padding: 12px 16px;
+}
+.preview i {
+  width: 64px;
+}
+.preview strong {
+  display: block;
+  font-size: 17px;
+  margin-top: 5px;
+}
+form h3 {
+  margin: 22px 0 12px;
+}
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 620;
+  min-width: 0;
+  margin-bottom: 13px;
+}
+input,
+select,
+textarea {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+  margin: 5px 0;
+  padding: 10px;
+  background: var(--paper);
+  font-size: 16px;
+  font-weight: 450;
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+fieldset {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  min-width: 0;
+  margin: 12px 0;
+}
+legend {
+  color: var(--accent);
+  font-weight: 660;
+}
+.error:not(:empty) {
+  padding: 0 16px 18px;
+  font-size: 14px;
+  text-align: center;
+}
+.standings {
+  padding: 14px;
+}
+.arena {
+  text-align: center;
+  border-radius: 16px;
+  padding: 17px 5px 0;
+}
+.arena h3 {
+  color: #ffe195;
+}
+.podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  gap: 3px;
+  margin-top: 14px;
+}
+.podium .badge {
+  width: 95px;
+  margin-bottom: 19px;
+}
+.podium > div {
+  width: 32%;
+  order: 3;
+  --metal: #ffc395;
+  --height: 34px;
+}
+.podium > div:first-child {
+  order: 2;
+  --metal: #ffe289;
+  --height: 56px;
+}
+.podium > div:nth-child(2) {
+  order: 1;
+  --metal: #ddebf7;
+  --height: 45px;
+}
+.podium > div:only-child {
+  width: 55%;
+}
+.podium svg {
+  color: #ffd169;
+}
+.podium b {
+  display: grid;
+  margin: 0 auto 9px;
+  background: linear-gradient(130deg, white, var(--metal));
+  border: 2px solid var(--metal);
+  width: 43px;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  color: #163332;
+}
+.podium span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  font-weight: 650;
+}
+.podium small {
+  color: white;
+  font-size: 11px;
+}
+.podium em {
+  display: grid;
+  place-items: center;
+  height: var(--height);
+  font-weight: 780;
+  font-style: normal;
+  font-size: 22px;
+  margin-top: 8px;
+  color: var(--metal);
+  border-radius: 10px 10px 0 0;
+  border-top: 2px solid var(--metal);
+  background: linear-gradient(#ffffff45, #ffffff06);
+}
+.heading,
+.total {
+  justify-content: space-between;
+  margin: 10px 0;
+}
+.heading button {
+  font-size: 12px;
+  flex: none;
+  margin: 0;
+}
+.event-rank {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(20px, auto) minmax(0, 1fr) auto 48px;
+  gap: 8px;
+  padding: 13px 7px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.event-rank > :nth-child(n+3) {
+  text-align: right;
+  white-space: nowrap;
+}
+.event-rank > :nth-child(2) {
+  overflow-wrap: anywhere;
+}
+.podium > div { min-width: 0; }
+.total,
+.event-rank.me {
+  background: var(--wash);
+  color: var(--accent);
+  border-radius: 12px;
+}
+.total {
+  padding: 13px;
+}
+@media (max-width: 360px) {
+  section,
+  form {
+    padding: 15px;
+  }
+  .metrics b,
+  .quiz-head {
+    font-size: 13px;
+  }
+  .podium small {
+    font-size: 10px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  time {
+    font-size: 12px;
+  }
+}
+.success {
+  text-align: center;
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+`,vn=n=>n.id.startsWith("daily-"),yi=n=>String(n).padStart(2,"0"),ct=n=>yi(Math.floor(n/60))+":"+yi(n%60),ao=new Intl.DateTimeFormat("vi-VN",{timeZone:"Asia/Ho_Chi_Minh",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}),jt=n=>ao.format(new Date(n)),lt=n=>new Date(n+7*36e5).toISOString().slice(0,16),W=(n,t,e="link")=>`<button type="button" data-do="${n}" class="${e}" ${e==="dismiss"?'aria-label="Đóng"':e==="back"?'aria-label="Quay lại"':""}>${t}</button>`,zn=n=>`<i aria-hidden="true" class="badge ${n}"></i>`;function ho({escape:n,icon:t,home:e}){const i=document.createElement("div");i.style.setProperty("--badges",`url("${fi}")`),document.body.append(i);const a=i.attachShadow({mode:"open"});a.innerHTML=`<style>${io}${eo}</style><dialog aria-label="Thử thách Insurance Mastery"></dialog>`;const h=u=>a.querySelector(u),o=h("dialog");let r=[],c=0,s,l,y,m,d,p,M=0,A=!1,_=!1,I=0,N=Date.now(),q;const w=()=>Date.now()+c,C=u=>u.done?"Đã hoàn thành":Date.parse(u.closes)<=w()?"Đã kết thúc":Date.parse(u.opens)>w()?"Sắp diễn ra":u.played?"Đang làm bài":"Đang diễn ra",D=u=>Date.parse(u.opens)<=w()&&w()<Date.parse(u.closes),en=u=>{try{localStorage.setItem(Pn+":invite:"+(vn(u)?"daily":u.id),u.id)}catch{}},K=u=>{try{return localStorage.getItem(Pn+":invite:"+(vn(u)?"daily":u.id))!==u.id}catch{return!0}},E=(u,v="close")=>`<header>${W(v,t(Ct),"back")}<h2>${u}</h2></header>`,un=W("close",t(On,19),"dismiss"),U=(u,v="")=>`<div class="hero">${v?"<small>"+v+"</small>":""}${zn(u)}${un}</div>`,xn=u=>Date.parse(u.closes)+7*864e5,k=u=>u&&!vn(u)&&w()>=xn(u),B=()=>r.filter(u=>!vn(u)&&!k(u));function O(){if(clearTimeout(p),!o.open)return;if(k(s)){M++,A=!1,o.removeAttribute("aria-busy"),st(),gn();return}if(h(".event")&&r.some(k)){r=r.filter(v=>!k(v)),st(),gn();return}const u=s&&!vn(s)?[s]:h(".event")?B():[];if(u.length){const v=Math.min(...u.map(xn))-w();p=setTimeout(O,Math.min(2147483e3,Math.max(0,v)+25))}}function H(u,v=""){clearTimeout(d),clearInterval(m),o.className=v,o.innerHTML=u+'<div class="error" role="alert"></div>',o.open||(o.showModal(),document.documentElement.classList.add("quiz-open")),o.scrollTop=0,O()}function X(){o.close()}o.onclose=()=>{o.open||(clearTimeout(d),clearInterval(m),M++,A=!1,o.removeAttribute("aria-busy"),document.documentElement.classList.remove("quiz-open"),o.replaceChildren(),clearTimeout(p),s?.played&&fn().catch(()=>{}),s=l=null)};async function an(u,v={}){const f=Date.now(),{data:x,error:j}=await Yn.rpc("im_quiz",{op:u,payload:v}).abortSignal(AbortSignal.timeout(12e3));if(j||!x)throw j||new Error("empty");return x.now&&u!=="list"&&(c=Date.parse(x.now)-(f+Date.now())/2),x}function gn(){const u=document.querySelector("#challenges");if(!u)return;const v=r[0],f=B().find(D)||B()[0],x=(j,Y,nn,z)=>`<button data-action="${j}"><i class="${z}" aria-hidden="true"></i><span>${Y}<small>${n(nn)}</small></span></button>`;u.style.setProperty("--badges",`url("${fi}")`),u.innerHTML=x("dailyQuiz","Daily Challenge",v?.done?"Xem kết quả":v?.played?"Tiếp tục":"5 câu · 60 giây","bolt")+x("events","Special Event",f?C(f):"Lịch thi","cup")}function fn(){return q||(q=an("list").then(u=>{r=u.games,(!o.open||!l)&&(c=Date.parse(u.now)-Date.now()),gn()}).finally(()=>{q=null})),q}const Q=to({escape:n,button:W,date:jt,clock:ct}),Mn=new Set,qn=u=>Pn+":cup:"+u.id;function Sn(){return B().filter(u=>{if(!u.played||Date.parse(u.closes)>w()||Mn.has(u.id))return!1;try{return!localStorage.getItem(qn(u))}catch{return!0}})}async function qt(u=null){const{data:v,error:f}=await Yn.rpc("im_cups",{season:u}).abortSignal(AbortSignal.timeout(12e3));if(f||!v)throw f||new Error("empty");return v}let ht=!1;async function Sa(u){if(!ht){ht=!0;try{const{cups:v}=await qt();if(!ti())return;const f=v.find(x=>u.some(j=>j.id===x.id));for(const x of u)if(!(x.id!==f?.id&&v.some(j=>j.id===x.id))){Mn.add(x.id);try{localStorage.setItem(qn(x),"1")}catch{}}f&&(_=!1,s=l=null,I=Date.now()+6e5,H(Q.celebrate(f)))}catch{}finally{ht=!1}}}function ue(u,v=null){ot(async()=>{const f=await qt(v),x=[...new Set([...f.years||[],...B().map(j=>Number(lt(Date.parse(j.closes)).slice(0,4)))])].sort((j,Y)=>Y-j);return()=>{H(E("Special Event")+Q.tabs(u)+(u==="champions"?Q.board(f,x,v):Q.collection(f.cups)));const j=h("#season");j&&(j.onchange=()=>ue("champions",Number(j.value)||null))}})}function ti(){return!(Date.now()<I||o.open||document.hidden||!e()||Date.now()-N<1900||window.scrollY>10||document.querySelector("dialog[open], [data-release-prompt]")||document.documentElement.classList.contains("ranking-open"))}function ei(){if(!ti())return;const u=Sn();if(u.length)return Sa(u);const f=B().find(x=>D(x)&&!x.played&&K(x))||r[0];!f||!D(f)||f.played||!K(f)||Date.parse(f.closes)-w()<f.seconds*1e3||(I=Date.now()+6e5,_=!1,Xn(f))}for(const u of["pointerdown","keydown","scroll"])window.addEventListener(u,()=>{N=Date.now()},{passive:!0});async function ge(){if(!(document.hidden||o.open))try{await fn(),ei()}catch{}}fn().then(()=>setTimeout(ei,2400)).catch(()=>{}),setInterval(ge,6e4),document.addEventListener("visibilitychange",()=>{document.hidden||(o.open?O():ge())}),window.addEventListener("online",ge);async function de(u){if(A)return;const v=++M;A=!0,o.setAttribute("aria-busy","true"),h(".error")&&(h(".error").textContent="");try{const f=await u();M===v&&f&&f()}catch(f){if(M!==v||!o.open)return;const x=f?.message||"",j=h(".error");j.textContent=x.includes("insufficient_terms")?"Chủ đề không đủ từ. Hãy giảm số câu.":x.includes("not_open")||x.includes("unknown_event")?"Sự kiện chưa mở hoặc đã kết thúc.":x.includes("admin required")?"Bạn cần quyền quản trị.":"Không thể cập nhật. Kiểm tra kết nối và thử lại.",o.querySelector("form")||j.insertAdjacentHTML("beforeend",W("retry","Thử lại")),j.scrollIntoView({block:"nearest"})}finally{M===v&&(A=!1,o.removeAttribute("aria-busy"))}}let ii;function ot(u){return ii=u,de(u)}function pe(u){_=u==="admin"&&Zn,s=l=null,H('<p class="loading">Đang tải thử thách…</p>'+un),ot(async()=>(await fn(),()=>u==="daily"?Xn(r[0]):st()))}function st(){s=l=null,H(E(_?"Quản lý sự kiện":"Special Event")+(_?"":Q.tabs("list"))+`<section>
+    ${_?W("new",t(Vi,18)+" Tạo sự kiện","primary"):""}
+    ${B().map(u=>`<button class="event" data-game="${u.id}">${zn("cup")}<span><small>${C(u)}</small><b>${n(u.title)}</b><small>${jt(u.opens)}</small></span>${t(sn,18)}</button>`).join("")||'<div class="empty">'+zn("cup")+"<h3>Chưa có sự kiện</h3><p>Khi có lịch thi mới, bạn sẽ thấy thông tin tại đây.</p></div>"}
+    <p class="hint">Lịch sử tự xóa 7 ngày sau khi sự kiện kết thúc. Bạn vẫn giữ XP và cúp.</p>
+    ${W("refreshList",t(Xt,16)+" Làm mới")}
+   </section>`)}function ai(u){const v=lt(Date.parse(u.opens)).slice(11),f=lt(Date.parse(u.closes)).slice(11);return`<div class="pill">Khung ${v} – ${f}</div>
+      <p class="hint">Mỗi khung 1 lượt · Lượt tiếp theo lúc ${f==="00:00"?"00:00 ngày mai":f}</p>`}function Xn(u){s=u,l=null,en(u);const v=vn(u),f=u.done||u.played&&Date.parse(u.deadline)<=w(),j=Math.ceil((Date.parse(u.closes)-w())/1e3)<u.seconds&&!f&&!u.played&&D(u);H(U(v?"bolt":"cup",v?"":"SPECIAL EVENT")+`<section class="center">
+    <h1>${n(u.title)}</h1>
+    ${v?ai(u):`<div class="pill">${C(u)}</div><p>${w()<Date.parse(u.opens)?"Bắt đầu":"Kết thúc"} lúc ${jt(w()<Date.parse(u.opens)?u.opens:u.closes)}</p>`}
+    <div class="metrics"><b>${t(ph)}${u.amount} câu</b><b>${t(Mh)}${v?"60 giây":u.seconds/60+" phút"}</b><b>${t(Th,23,"#ffd277")}${u.points*u.amount} XP</b></div>
+    ${v?`<p class="hint">Đúng 1–${u.amount} câu lần lượt nhận ${u.amount===3?"5, 15, 30":"5, 15, 30, 40, 50"} XP.</p>`:""}
+    ${j?'<p class="warning">Còn dưới '+u.seconds/60+" phút. Bài sẽ tự nộp khi hết giờ.</p>":""}
+    ${f||D(u)?W("start",(f?"Xem kết quả":u.played?"Tiếp tục":"Bắt đầu")+t(It,18),"primary"):""}
+    ${v?W("close",f?"Đóng":"Để sau"):`${W("board","Xem bảng xếp hạng")}<p class="hint">Một lượt thi · ${u.points} XP mỗi câu đúng<br>Thưởng top 3 · 100 / 75 / 50 XP</p>${W("list","Tất cả sự kiện")}`}
+   </section>`);const Y=Date.parse(w()<Date.parse(u.opens)?u.opens:u.closes)-w();Y>0&&Y<2147483e3&&(v||!f)&&(d=setTimeout(()=>{o.open&&!A&&(v?pe("daily"):Xn(u))},Y+100))}function St(u,v={}){const f=s;ot(async()=>{if(u==="start"&&vn(f)&&!f.played&&(await Ai(),!D(f)))return await fn(),()=>Xn(r[0]);const x=await an(u,{id:f.id,...v});return()=>{l=x,f.played=!0,f.deadline=l.deadline,f.done=!!l.done,gn(),l.done?hi():Ha()}})}function Ha(){const{index:u,amount:v,question:f,deadline:x}=l;y=null,H(`<section class="test">
+    <div class="quiz-head">${zn(vn(s)?"bolt":"cup")}<b>${vn(s)?"Daily Challenge":"Special Event"}</b><time>${t(hh,16)}<span></span></time></div>
+    <h3>Câu ${u+1}/${v}</h3>
+    <div class="progress">${Array.from({length:v},(Y,nn)=>`<i class="${nn<=u?"lit":""}"></i>`).join("")}</div>
+    ${f.auto?"<p>Chọn nghĩa tiếng Việt</p>":""}
+    <h2 class="prompt">${n(f.prompt)}</h2>
+    ${f.choices.map((Y,nn)=>`<button data-choice="${nn}" aria-pressed="false"><b>${"ABCD"[nn]}</b>${n(Y)}</button>`).join("")}
+    <button class="primary" data-do="confirm" disabled>${u+1===v?"Nộp bài":"Xác nhận"}</button>
+    ${W("close","Thoát · Đồng hồ vẫn chạy","quiet")}
+   </section>`);function j(){const Y=Math.max(0,Math.ceil((Date.parse(x)-w())/1e3));h("time span").textContent=ct(Y),h("time").classList.toggle("urgent",Y<=10),Y===0&&!A&&(clearTimeout(d),clearInterval(m),St("state"))}m=setInterval(j,250),j()}function hi(){const{score:u,amount:v,xp:f,bonus:x,ms:j,rank:Y,reviewable:nn}=l,z=vn(s);H(U(u===v?"cup":"medal")+`<section class="center">
+    <h1>${u===v?"Xuất sắc!":"Đã nộp bài!"}</h1><p>${n(s.title)}</p>
+    <div class="reward">${zn("bolt")}+${f+x} XP</div>
+    <div class="metrics"><b>${u}/${v}<small>Câu đúng</small></b><b>${ct(Math.ceil(j/1e3))}<small>Thời gian</small></b>${z?"":`<b>#${Y}<small>${nn?"Thứ hạng":"Hạng tạm"}</small></b>`}</div>
+    ${z&&w()<Date.parse(s.closes)?ai(s):""}
+    ${x?"<p>Đã gồm "+x+" XP thưởng top 3.</p>":""}
+    ${nn?"":'<p class="hint">Đáp án sẽ mở lúc '+jt(s.closes)+".</p>"}
+    ${W(z?"close":"board",z?"Hoàn tất":"Xem bảng xếp hạng","primary")}
+    ${nn?W("review","Xem lại đáp án"):W("state","Cập nhật kết quả")}
+    ${z?"":W("close","Hoàn tất","quiet")}
+   </section>`)}function La(){ot(async()=>{const u=await an("review",{id:s.id});return()=>H(E("Xem lại đáp án","result")+"<section>"+u.questions.map((v,f)=>{const x=v.choices[u.picks[f]],j=v.solution===x;return`<article><h3>${f+1}. ${n(v.prompt)}</h3>${j?"":`<p class="wrong">${x?"Bạn chọn "+n(x):"Chưa trả lời"}</p>`}<b>✓ ${n(v.solution)}</b></article>`}).join("")+W("close","Hoàn tất","primary")+"</section>")})}function Na(){ot(async()=>{const{rows:u}=await an("board",{id:s.id});return()=>{const v=u.find(f=>f.mine);H(E("Special Event",l?"result":"invite")+`<section class="standings">
+       <div class="arena"><h3>${n(s.title)}</h3><div class="podium">
+       ${u.slice(0,3).map(f=>`<div>${f.rank===1?t(Di,21,"#ffd169"):""}<b>${n(f.name.split(/\s+/).slice(-2).map(x=>Array.from(x)[0]).join("").toUpperCase())}</b><span>${n(f.name)}</span><small>${f.score}/${s.amount} · ${ct(Math.floor(f.ms/1e3))}</small><em>${f.rank}</em></div>`).join("")||zn("cup")}
+       </div></div>
+       <div class="heading"><h3>Bảng xếp hạng · ${u.length}</h3>${W("board",t(Xt,18)+" Làm mới")}</div>
+       ${u.length?u.slice(3).map(f=>`<div class="event-rank ${f.mine?"me":""}"><b>${f.rank}</b><span>${n(f.name)}${f.mine?" · Bạn":""}</span><b>${f.score}/${s.amount}</b><span>${ct(Math.floor(f.ms/1e3))}</span></div>`).join(""):"<p>Chưa có bài nộp.</p>"}
+       ${v?`<div class="total">Hạng của bạn · #${v.rank}<b>+${v.xp+v.bonus} XP</b></div>`:""}
+       <p class="hint">Cùng số câu đúng, ai làm nhanh hơn xếp trên. Thưởng top 3 khi kết thúc nếu có ít nhất một câu đúng.</p>
+       ${v&&w()>=Date.parse(s.closes)?W("state","Xem kết quả và đáp án"):""}
+       ${W("list","Tất cả sự kiện")}
+      </section>`)}})}function ja(){if(!_||!Zn)return;const u=Math.ceil((w()+6e4)/3e5)*3e5,v=crypto.randomUUID();H(E("Tạo sự kiện","list")+`<form>
+    <div class="preview"><span><small>SPECIAL EVENT</small><strong>Insurance Mastery</strong></span>${zn("cup")}</div>
+    <h3>Nội dung</h3>
+    <label>Tên sự kiện<input maxlength="70" required name="title" placeholder="Thử thách Tái bảo hiểm"></label>
+    <label>Chủ đề<select name="topic"><option value="all">Tất cả chủ đề</option>${Object.entries(Ci).map(([nn,z])=>`<option value="${n(nn)}">${n(z)}</option>`).join("")}</select></label>
+    <label>Nguồn câu hỏi<select name="source"><option value="auto">Tự chọn từ chủ đề</option><option value="manual">Tự biên soạn</option></select></label>
+    <div class="pair"><label>Số câu hỏi<input name="amount" type="number" min="1" max="30" value="10" required></label>
+    <label>XP / câu đúng<input name="points" type="number" min="1" max="50" value="10" required></label></div>
+    <div id="manual"></div>
+    <h3>Lịch thi · Giờ Việt Nam</h3>
+    <label>Thời gian làm bài (phút)<input type="number" name="minutes" value="5" min="1" max="30" required></label>
+    <label>Bắt đầu<input name="opens" type="datetime-local" value="${lt(u)}" required></label>
+    <label>Kết thúc<input name="closes" type="datetime-local" value="${lt(u+72e5)}" required></label>
+    <p class="hint">Lịch sẽ hiển thị cho mọi thành viên sau khi tạo. Đề được xáo trộn cho từng người. Top 3 nhận thêm 100, 75 và 50 XP.</p>
+    <button class="primary">Tạo sự kiện</button>
+   </form>`,"editor");const f=h("form"),x=f.elements;x.title.oninput=()=>h(".preview strong").textContent=x.title.value.trim()||"Insurance Mastery";const j=h("#manual");function Y(){const nn=x.source.value==="manual"?Math.min(30,Math.max(0,Number(x.amount.value)||0)):0;for(let z=j.children.length;z<nn;z++)j.insertAdjacentHTML("beforeend",`<fieldset><legend>Câu ${z+1}</legend>
+      <textarea required maxlength="500" aria-label="Câu hỏi ${z+1}" placeholder="Nhập câu hỏi"></textarea>
+      ${[..."ABCD"].map(yn=>`<input required maxlength="240" aria-label="Đáp án ${yn}" placeholder="Đáp án ${yn}">`).join("")}
+      <label>Đáp án đúng<select>${[..."ABCD"].map((yn,dn)=>`<option value="${dn}">${yn}</option>`).join("")}</select></label></fieldset>`);Array.from(j.children).forEach((z,yn)=>z.hidden=z.disabled=yn>=nn)}x.amount.oninput=x.source.onchange=Y,f.onsubmit=nn=>{if(nn.preventDefault(),A)return;const z={id:v,title:x.title.value.trim(),amount:+x.amount.value,topic:x.topic.value,points:+x.points.value,seconds:60*x.minutes.value,opens:x.opens.value+":00+07:00",closes:x.closes.value+":00+07:00"},yn=dn=>{h(".error").textContent=dn,h(".error").scrollIntoView({block:"nearest"})};if(!z.title)return yn("Nhập tên sự kiện.");if(!(Date.parse(z.closes)>w()&&Date.parse(z.closes)-Date.parse(z.opens)>=z.seconds*1e3))return yn("Chọn giờ kết thúc trong tương lai và dành đủ thời gian làm bài.");if(x.source.value==="manual"&&(z.questions=Array.from(j.children).slice(0,z.amount).map(dn=>{const Ht=Array.from(dn.querySelectorAll("input"),Ba=>Ba.value.trim());return{manual:!0,prompt:dn.querySelector("textarea").value.trim(),choices:Ht,solution:Ht[dn.querySelector("select").value]}}),z.questions.some(dn=>!dn.prompt||dn.choices.includes("")||new Set(dn.choices.map(Ht=>Ht.toLowerCase())).size!==4)))return yn("Mỗi câu cần nội dung và 4 đáp án khác nhau.");de(async()=>(await an("create",z),await fn(),()=>{st(),h("section").insertAdjacentHTML("afterbegin",'<p class="success" role="status">Đã tạo sự kiện.</p>')}))}}const Da={champions:()=>ue("champions"),collection:()=>ue("collection"),close:X,list:st,invite:()=>Xn(s),new:ja,board:Na,result:hi,review:La,refreshList:()=>pe(_?"admin":"events"),start:()=>St(s.played?"state":"start"),state:()=>St("state"),confirm:()=>{y!==null&&St("answer",{index:l.index,choice:y})},retry:()=>de(ii)};return o.onclick=u=>{const v=u.target.closest("button");!v||A&&v.dataset.do!=="close"||(v.dataset.game&&Xn(r.find(f=>f.id===v.dataset.game)),v.dataset.choice!==void 0&&(y=Number(v.dataset.choice),o.querySelectorAll("[data-choice]").forEach(f=>f.setAttribute("aria-pressed",f===v)),h("[data-do=confirm]").disabled=!1),v.dataset.do&&Da[v.dataset.do]())},{mount:gn,launch:pe}}function oo(n,t,e){if(!Zn)return;t("Quản lý thành viên",'<div id="members"></div>');const i=n.querySelector("#members");n.addEventListener("close",()=>i.remove(),{once:!0});const a='<button type="button" data-back>Quay lại danh sách</button>',h=p=>`<button class="primary wide">${p}</button>`;function o(p){i.innerHTML=p+'<p role="status"></p>',n.scrollTop=0;const M=i.querySelector("[data-back]");M&&(M.onclick=s)}const r=p=>i.lastElementChild.textContent=p;async function c(p){if(!i.inert){i.inert=!0,r("Đang xử lý…");try{await p()}catch{r("Không thể hoàn tất. Kiểm tra kết nối, quyền quản trị và tải lại danh sách.")}finally{i.inert=!1}}}function s(){o(h("+ Thêm thành viên")),i.querySelector("button").onclick=()=>d("create"),c(async()=>{const p=await Cn("im_people");o(h("+ Thêm thành viên")+`<h3>Thành viên (${p.length})</h3>`+p.map((M,A)=>`<button class="option" data-person="${A}" ${M.is_admin?"disabled":""}><span><strong>${e(M.nickname)}</strong><small>${e(M.email)}</small></span><em>${M.is_admin?"Quản trị viên":M.locked?"Đã khóa":M.must_change?"Mật khẩu tạm":"Hoạt động"}</em></button>`).join("")),i.querySelector("button").onclick=()=>d("create");for(const M of i.querySelectorAll("[data-person]"))M.onclick=()=>m(p[M.dataset.person])})}const l={reset:"Cấp lại mật khẩu",lock:"Khóa tài khoản",unlock:"Mở khóa tài khoản",delete:"Xóa vĩnh viễn",create:"Tạo tài khoản"},y=p=>`<strong>${e(p.nickname)}</strong><small>${e(p.email)}</small>`;function m(p){const M=p.locked?["unlock","delete"]:["reset","lock"];o(y(p)+M.map(A=>`<button class="option" data-op="${A}">${l[A]}</button>`).join("")+a);for(const A of i.querySelectorAll("[data-op]"))A.onclick=()=>d(A.dataset.op,p)}function d(p,M){const A={create:"Gửi mật khẩu tạm cho thành viên qua tin nhắn riêng.",reset:"Xác minh người yêu cầu trước khi cấp lại. Mật khẩu cũ và phiên học hiện tại sẽ hết hiệu lực. Dữ liệu học được giữ nguyên.",lock:"Thành viên sẽ mất quyền truy cập. Bạn có thể mở khóa sau.",unlock:"Thành viên có thể đăng nhập lại bằng mật khẩu hiện tại.",delete:"Tài khoản, tiến độ học và điểm XP sẽ bị xóa khỏi máy chủ. Không thể hoàn tác. Nhập đúng email để xác nhận."};o(`<form>${M?y(M):""}<p>${A[p]}</p>
+   ${M?"":'<label>Tên hiển thị<input name="nickname" maxlength="24" required></label>'}
+   ${!M||p==="delete"?'<label>Email<input type="email" name="email" autocomplete="off" required></label>':""}
+   ${h(l[p])}</form>${a}`),i.querySelector("form").onsubmit=_=>{_.preventDefault();const I=new FormData(_.currentTarget),N=I.get("email")?.trim(),q=I.get("nickname")?.trim();if(p==="delete"&&N!==M.email)return r("Email chưa khớp.");if(!M&&!q)return r("Nhập tên hiển thị.");c(async()=>{const{data:w,error:C}=await Yn.functions.invoke("im-members",{body:{action:p,id:M?.id,email:N,name:q}});if(C||!(w?.ok||w?.temp)){if(!M)return r("Không tạo được tài khoản. Kiểm tra email, danh sách hiện có và kết nối.");throw C}if(!n.open||!i.isConnected)return;if(!w.temp){o("<strong>Đã cập nhật tài khoản.</strong>"+a);return}o(`<strong>Mật khẩu tạm</strong><small>${e(M?.email||N)}</small>
+       <p>Chỉ hiển thị lần này. Gửi riêng cho thành viên để đổi mật khẩu khi đăng nhập.</p>
+       <input aria-label="Mật khẩu tạm" autocomplete="off" readonly>${h("Sao chép mật khẩu")}${a}`);const D=i.querySelector("input");D.value=w.temp,i.querySelector("button").onclick=async()=>{try{await navigator.clipboard.writeText(D.value),r("Đã sao chép.")}catch{D.select(),r("Chọn Sao chép trên thiết bị.")}}})}}s()}const so=`* {
+  box-sizing: border-box;
+}
+:host {
+  margin: 0;
+  background: #dfece8;
+  font:
+    14px -apple-system,
+    BlinkMacSystemFont,
+    'Inter Variable',
+    sans-serif;
+  letter-spacing: -0.35px;
+  --bg: white;
+  --fg: #101416;
+  --mut: #667370;
+  --soft: #f1f4f3;
+  --green: #006c50;
+  --tint: #e1f8ee;
+  --line: #e9efec;
+}
+:host([dark]) {
+  --bg: var(--paper, #0c0e10);
+  --fg: #f6faf9;
+  --mut: #a0aeab;
+  --soft: #1d2424;
+  --green: #65efbf;
+  --tint: #103a2e;
+  --line: #202928;
+  background: #182120;
+}
+main {
+  margin: auto;
+  max-width: 440px;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  display: flex;
+  flex-direction: column;
+  padding: calc(8px + env(safe-area-inset-top, 0px)) 18px
+    calc(12px + env(safe-area-inset-bottom, 0px));
+  position: relative;
+}
+header,
+nav,
+.row,
+small,
+.label {
+  display: flex;
+  align-items: center;
+}
+header {
+  justify-content: space-between;
+  font-size: 21px;
+  letter-spacing: -0.9px;
+  font-weight: 760;
+  height: 55px;
+  flex: none;
+}
+button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+header button {
+  height: 40px;
+  width: 35px;
+}
+nav {
+  background: var(--soft);
+  padding: 4px;
+  border-radius: 14px;
+  flex: none;
+  margin: 8px 0 14px;
+}
+nav {
+  position: relative;
+  isolation: isolate;
+}
+nav::before {
+  content: '';
+  position: absolute;
+  inset: 4px auto 4px 4px;
+  width: calc((100% - 8px) / 3);
+  background: var(--bg);
+  border-radius: 11px;
+  box-shadow: 0 1px 5px #05271b1c;
+  transform: translateX(calc(var(--index, 0) * 100%));
+  transition: transform 0.2s ease;
+  z-index: -1;
+}
+nav button {
+  width: 33.333%;
+  height: 38px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.active {
+  color: var(--green);
+  font-weight: 740;
+}
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button:active {
+  opacity: 0.6;
+}
+section {
+  min-height: 0;
+  overflow: hidden auto;
+  overscroll-behavior-y: none;
+  scrollbar-width: none;
+  flex: 1;
+}
+article {
+  border-radius: 23px;
+  background:
+    radial-gradient(ellipse at 50% 115%, #11b78888, transparent 65%),
+    linear-gradient(125deg, #004434, #008968);
+  position: relative;
+  color: white;
+  text-align: center;
+  padding: 17px 9px 0;
+  overflow: hidden;
+}
+article:before,
+article:after {
+  content: '';
+  position: absolute;
+  width: 410px;
+  height: 220px;
+  top: 58px;
+  left: -300px;
+  border-radius: 100%;
+  box-shadow:
+    0 0 0 1px #afffe631,
+    0 0 0 10px #afffe612,
+    0 0 0 22px #afffe612,
+    0 0 0 36px #afffe612;
+  transform: rotate(36deg);
+}
+article:after {
+  left: auto;
+  right: -300px;
+  transform: rotate(-36deg);
+}
+.date {
+  font-size: 12px;
+  color: #d6fff2;
+  font-weight: 550;
+}
+article {
+  padding: 16px 20px;
+  text-align: left;
+  border-radius: 20px;
+}
+article:before,
+article:after {
+  pointer-events: none;
+}
+.date {
+  position: relative;
+}
+
+article:not(.personal) {
+  padding: 15px 12px 0;
+  background:
+    radial-gradient(ellipse at 50% 85%, #109978, transparent 70%),
+    linear-gradient(120deg, #00392e, #00654d);
+}
+.date {
+  text-align: center;
+}
+.personal .date {
+  text-align: left;
+}
+.podium {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 4px;
+  margin-top: 8px;
+}
+.winner {
+  text-align: center;
+  width: 32%;
+  min-width: 0;
+  --medal: #ffc9a3;
+  --rise: 31px;
+  order: 3;
+  position: relative;
+}
+.winner:first-child {
+  order: 2;
+  --medal: #ffdf87;
+  --rise: 56px;
+}
+.winner:nth-child(2) {
+  order: 1;
+  --medal: #d7e8fa;
+  --rise: 41px;
+}
+.winner:only-child {
+  width: 60%;
+}
+.winner > svg {
+  color: var(--medal);
+  display: block;
+  margin: 0 auto 3px;
+}
+.portrait {
+  display: grid;
+  place-items: center;
+  margin: auto;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 15px;
+  font-weight: 750;
+  background: linear-gradient(145deg, #fff, var(--medal));
+  color: #163d33;
+  box-shadow:
+    0 0 0 2px #004835,
+    0 0 0 4px var(--medal),
+    0 6px 14px #002b214d;
+}
+.winner:first-child .portrait {
+  width: 54px;
+  height: 54px;
+  font-size: 18px;
+}
+.winner-name {
+  margin: 11px 0 3px;
+  font-size: 13px;
+  font-weight: 680;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.points {
+  font-size: 12px;
+  color: #d5fff3;
+  margin-bottom: 9px;
+  font-weight: 550;
+}
+.step {
+  height: var(--rise);
+  background: linear-gradient(#ffffff36, #ffffff06);
+  border-radius: 12px 12px 0 0;
+  border-top: 2px solid var(--medal);
+  font-size: 21px;
+  font-weight: 780;
+  color: var(--medal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 0 1px 3px #00251b66;
+}
+.result {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  padding: 12px 16px;
+  margin: 0 -12px;
+  background: #002e2899;
+  border-top: 1px solid #ffffff32;
+  font-size: 12px;
+  color: #cef5e9;
+}
+.result b,
+.result strong {
+  display: block;
+  color: white;
+  font-variant-numeric: tabular-nums;
+  font-size: 18px;
+}
+.result b {
+  margin-top: 2px;
+}
+.result strong {
+  margin-bottom: 2px;
+}
+.result > div:last-child {
+  text-align: right;
+}
+.placeholder {
+  height: 260px;
+}
+.label span {
+  margin-right: auto;
+}
+#refresh {
+  width: 38px;
+  justify-content: center;
+  margin-right: -6px;
+}
+#refresh:disabled svg {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.skeleton {
+  height: 46px;
+  margin: 14px 0;
+  border-radius: 14px;
+  background: var(--soft);
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  border-radius: 50%;
+  height: 38px;
+  width: 38px;
+  flex: none;
+  font-size: 13px;
+}
+.row {
+  padding: 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+.rank {
+  border-radius: 50%;
+  line-height: 26px;
+}
+.mine {
+  background: var(--tint);
+  border-radius: 15px;
+  color: var(--green);
+}
+.mine .avatar {
+  background: var(--green);
+  color: var(--bg);
+}
+.you {
+  font-size: 11px;
+}
+.who {
+  min-width: 0;
+}
+.who > div,
+.who small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.note:empty {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  nav::before {
+    transition: none;
+  }
+  #refresh:disabled svg {
+    animation: none;
+  }
+}
+.label {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 2;
+  margin: 10px 0 0;
+  justify-content: space-between;
+  font-weight: 720;
+  font-size: 16px;
+}
+.label button {
+  height: 44px;
+  font-size: 12px;
+  color: var(--green);
+  display: flex;
+  gap: 4px;
+}
+.row {
+  gap: 11px;
+  height: 64px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 660;
+}
+.rank {
+  width: 26px;
+  text-align: center;
+  color: var(--mut);
+  font-size: 14px;
+}
+small {
+  font-weight: 460;
+  color: var(--mut);
+  margin-top: 4px;
+  gap: 4px;
+  font-size: 11.5px;
+}
+strong {
+  margin-left: auto;
+  font-size: 15px;
+  white-space: nowrap;
+}
+em {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--mut);
+  font-weight: 530;
+}
+#rules {
+  width: min(90%, 360px);
+  background: var(--bg);
+  color: var(--fg);
+  border: 0;
+  border-radius: 22px;
+  padding: 22px;
+  line-height: 1.6;
+}
+dialog::backdrop {
+  background: #001b1680;
+}
+#rules button {
+  width: 100%;
+  background: var(--tint);
+  color: var(--green);
+  padding: 10px;
+  border-radius: 12px;
+}
+@media (max-width: 360px) {
+  main {
+    padding-inline: 12px;
+  }
+
+  .row {
+    gap: 6px;
+  }
+}
+
+.shell::backdrop {
+  background: var(--paper, #fff);
+}
+.shell {
+  position: fixed;
+  inset: 0;
+  border: 0;
+  box-shadow: none;
+  overflow: hidden;
+  overscroll-behavior: none;
+  padding: 0;
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  background: var(--bg);
+  margin: 0;
+  border-radius: 0;
+}
+.shell:focus,
+.shell main:focus,
+button:focus:not(:focus-visible) {
+  outline: none;
+}
+.note {
+  text-align: center;
+  color: var(--mut);
+  line-height: 1.55;
+  padding: 10px 6px;
+  font-size: 13px;
+}
+.rank {
+  flex: none;
+}
+.shell {
+  color: var(--fg);
+  font: inherit;
+}
+#list .row svg {
+  color: #eb8839;
+}
+@media (max-width: 360px) {
+  nav button {
+    font-size: 12px;
+  }
+}
+button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+  border-radius: 10px;
+}
+.personal {
+  text-align: left;
+  padding: 22px;
+  background:
+    radial-gradient(circle at 88% 100%, #13b89388, transparent 60%),
+    linear-gradient(120deg, #004637, #008465);
+}
+.personal::before {
+  display: none;
+}
+.personal::after {
+  top: 15px;
+  right: -210px;
+}
+.personal #summary {
+  display: block;
+  margin-top: 8px;
+}
+.personal-score {
+  font-size: 36px;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+.personal-score span {
+  font-size: 19px;
+  letter-spacing: 0;
+}
+.run,
+.stat,
+.cup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.run {
+  width: fit-content;
+  gap: 5px;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #eafff8;
+}
+.run svg {
+  color: #ffc578;
+}
+.cup {
+  position: absolute;
+  right: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 23%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #ffffff40;
+  background: #ffffff14;
+  color: #cbffea;
+}
+.cup svg {
+  width: 55%;
+  height: 55%;
+  stroke-width: 1.5;
+}
+.stat {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  color: var(--green);
+  background: var(--tint);
+  flex: none;
+}
+#list .row .stat svg {
+  color: inherit;
+}
+`,Tn=["week","month","all"],ro=["Tuần","Tháng","Toàn thời gian"],Gn=n=>n.toLocaleString("vi-VN");function co(n){const t=J(),e=a=>new Date(a*864e5).toLocaleDateString("vi-VN",{timeZone:"UTC"}),i=ze(n,t);return n==="week"?e(i)+" – "+e(i+6):n==="month"?"Tháng "+e(t).split("/").slice(1).join("/"):"Từ khi bắt đầu"}function lo(n,t,e,i,a){const h=k=>t(k.trim().split(/\s+/).slice(-2).map(B=>Array.from(B)[0]).join("").toUpperCase()),o=document.createElement("div");document.body.append(o);const r=o.attachShadow({mode:"open"});r.innerHTML=`<style>${so}</style><dialog class="shell" aria-label="Bảng xếp hạng"><main tabindex="-1" autofocus>
+ <header><button id="close" aria-label="Quay lại">${e(Ct)}</button>Bảng xếp hạng<button id="theme" aria-label="Đổi giao diện"></button></header>
+ <nav>${ro.map((k,B)=>`<button data-period="${B}">${k}</button>`).join("")}</nav>
+ <section>
+ <article><div class="date"></div><div id="summary"></div></article>
+ <div class="label"><span></span><button id="info">${e(zi,15)} Cách tính XP</button><button id="refresh" aria-label="Cập nhật bảng">${e(Xt,17)}</button></div>
+ <div class="note" role="status"></div><div id="list"></div></section>
+ <dialog id="rules"><b>Cách tính XP</b><p>Học từ mới · +10 XP<br>Ôn lại từ · +5 XP<br>Đủ 10 từ trong ngày · +50 XP<br>Mỗi 7 ngày liên tiếp · +100 XP</p><p>Daily Challenge · Mỗi ngày mở 3 lượt lúc 0h, 12h và 18h. Lượt chưa chơi không cộng dồn. Mỗi lượt đúng 1–5 câu lần lượt nhận 5, 15, 30, 40, 50 XP.<br>Special Event · XP theo số câu đúng. Sau khi đóng thi, top 3 có ít nhất một câu đúng nhận thêm 100, 75 và 50 XP.</p><p>Dead Chamber online · Hạng nhất nhận 5 XP cho mỗi đối thủ. Mỗi hạng sau giảm 5 XP, hạng cuối 0 XP. Đồng hạng nhận cùng điểm.</p><p>Mỗi từ được tính một lần trong ngày khi bạn đánh giá thẻ. Tuần bắt đầu vào thứ Hai theo giờ Việt Nam. Bảng chung chỉ tính thẻ học trực tuyến, mở ít nhất 1 giây và được xác nhận trong 30 phút. Điểm trên máy được lưu riêng.</p><button>Đã hiểu</button></dialog>
+ </main></dialog>`;const c=k=>r.querySelector(k),s=c(".shell");s.addEventListener("close",()=>{s.open||document.documentElement.classList.remove("ranking-open")});let l="week",y=0,m=J();const d=new Map,p=new Map,M=new Set,A=c("section"),_=matchMedia("(prefers-reduced-motion: reduce)");let I;const N=()=>document.documentElement.dataset.theme==="dark";function q(){o.toggleAttribute("dark",N()),c("#theme").innerHTML=e(N()?qi:Si,21),r.querySelectorAll("nav button").forEach((H,X)=>{H.classList.toggle("active",Tn[X]===l),H.setAttribute("aria-pressed",Tn[X]===l)}),c(".date").textContent=co(l),c("nav").style.setProperty("--index",Tn.indexOf(l));const k=d.get(l),B=M.has(l);c("#refresh").disabled=p.has(l),c(".note").textContent=B?"Chưa cập nhật được. Nhấn nút làm mới để thử lại.":"";const O=[l,k,!!k||B];if(!(I&&O.every((H,X)=>I[X]===H))){if(I=O,c("article").classList.toggle("personal",!k&&B),c(".label span").textContent=k?`Thành viên · ${k.length}`:B?"Thành tích trên máy":"Đang tải…",!k&&!B){c("#summary").innerHTML='<div class="placeholder"></div>',c("#list").innerHTML='<div class="skeleton"></div>'.repeat(5);return}if(k){const H=k.findIndex(Q=>Q.mine),X=k[H],an=H>0?k[H-1].xp-X.xp:0,gn=an>0?`Cách hạng ${H} · ${Gn(an)} XP`:X?`${X.streak} ngày liên tiếp`:"",fn=k.slice(0,3).map(({nickname:Q,xp:Mn,look:qn},Sn)=>`<div class="winner" aria-label="Hạng ${Sn+1} · ${t(Q)} · ${Gn(Mn)} XP">
+          ${Sn===0?e(Di,20,"currentColor"):""}
+          <div class="portrait">${mn(qn,h(Q))}</div>
+          <div class="winner-name">${t(Q)}</div>
+          <div class="points">${Gn(Mn)} XP</div>
+          <div class="step">${Sn+1}</div>
+        </div>`).join("");c("#summary").innerHTML=`<div class="podium">${fn}</div><div class="result"><div>Hạng của bạn<b>${X?"#"+(H+1):"—"}</b></div><div><strong>${X?Gn(X.xp):"—"} XP</strong>${gn}</div></div>`,c("#list").innerHTML=k.slice(3).map(({nickname:Q,xp:Mn,streak:qn,mine:Sn,look:qt},ht)=>`<div class="row ${Sn?"mine":""}"><div class="rank">${ht+4}</div><div class="avatar">${mn(qt,h(Q))}</div><div class="who"><div>${t(Q)}</div><small>${e(ri,13,"#ef9145")} ${qn} ngày liên tiếp</small></div>${Sn?'<span class="you">Bạn</span>':""}<strong>${Gn(Mn)} <em>XP</em></strong></div>`).join("")||(k.length?"":"<p>Chưa có thành viên.</p>")}if(!k){const{xp:H,streak:X}=Pe(n.xpLog||{},l);c("#summary").innerHTML=`<div class="personal-score">${Gn(H)} <span>XP</span></div>
+       <div class="run">${e(ri,16,"#ffc578")} ${X} ngày liên tiếp</div>
+       <div class="cup">${e(ie,56)}</div>`;const an=ze(l,J()),gn=Object.entries(n.xpLog||{}).filter(([Q])=>Q>=an&&Q<=J()),fn=[["Số ngày học",gn.length],["Số từ đã học và ôn",new Set(gn.flatMap(([,Q])=>Q.ids)).size],["Số ngày đạt mục tiêu 10 từ",gn.filter(([,Q])=>Q.ids.length>=10).length]];c("#list").innerHTML=fn.map(([Q,Mn],qn)=>`<div class="row"><span class="stat">${e([ji,bn,xh][qn],18)}</span>${Q}<strong>${Mn}</strong></div>`).join("")}}}function w(){m!==J()&&(d.clear(),I=null),m=J(),y++,p.clear(),M.clear()}function C(k=l,B=!1){if(m!==J()&&w(),p.has(k))return;const O=y;if(!B&&d.has(k)&&!M.has(k))return;const H=async()=>{try{const{data:X,error:an}=await Yn.rpc("im_avatar_board",{period:k}).abortSignal(AbortSignal.timeout(12e3));if(O!==y)return;if(an||!Array.isArray(X))throw an;JSON.stringify(d.get(k))!==JSON.stringify(X)&&d.set(k,X),M.delete(k)}catch{O===y&&M.add(k)}finally{O===y&&(p.delete(k),s.open&&k===l&&q())}};p.set(k,!0),s.open&&k===l&&q(),H()}function D(){C(l,!0);for(const k of Tn)k!==l&&C(k,!0)}function en(){s.open||(document.documentElement.classList.add("ranking-open"),s.showModal(),c("main").focus({preventScroll:!0}),A.scrollTop=0,D(),q())}c("#close").onclick=()=>s.close(),c("#info").onclick=()=>c("#rules").showModal(),c("#rules button").onclick=()=>c("#rules").close(),c("#theme").onclick=()=>{n.theme=N()?"light":"dark",i(),a(),q()};function K(k){if(!Tn[k]||Tn[k]===l)return;const B=Math.sign(k-Tn.indexOf(l));l=Tn[k],A.scrollTop=0,C(),q(),_.matches||A.animate([{transform:`translateX(${B*14}px)`,opacity:.75},{transform:"none",opacity:1}],{duration:175,easing:"ease-out"})}c("nav").onclick=k=>K(Number(k.target.dataset.period));let E;A.addEventListener("touchstart",k=>{E=k.touches.length===1?k.touches[0]:null,E&&(E.clientX<26||E.clientX>innerWidth-26)&&(E=null)},{passive:!0}),A.addEventListener("touchend",k=>{if(!E)return;const B=k.changedTouches[0],O=B.clientX-E.clientX,H=B.clientY-E.clientY;E=null,Math.abs(O)>52&&Math.abs(O)>2*Math.abs(H)&&K(Tn.indexOf(l)-Math.sign(O))},{passive:!0}),c("#refresh").onclick=D,window.addEventListener("online",()=>s.open?D():C(l,!0)),C();let un=Promise.resolve(),U;async function xn(k,B){const{data:O,error:H}=await Yn.rpc("im_card",{word:k,receipt:B}).abortSignal(AbortSignal.timeout(1e4));if(H||!O)throw H||new Error("No ticket");return O}return{open:en,refreshNames(){w(),d.clear(),C(l,!0)},begin(k){U?.id!==k&&(U={id:k,ticket:un.then(()=>xn(k,null)).catch(()=>null)})},record(k,B){const O=U;U=null,un=(async()=>{try{const H=await O?.ticket;if(!H||O.id!==k)throw new Error("No session");await xn(k,H),w(),d.clear(),s.open&&D()}catch{B("Đã lưu trên máy. Thẻ chưa được xác nhận XP trên bảng chung.")}})()}}}async function Ui(n,t){for(let e=0;e<2;e++)try{const i=await fetch(n,{cache:"no-cache",signal:globalThis.AbortSignal?.timeout?.(t)});if(!i.ok)throw new Error("Feed HTTP "+i.status);return await i.json()}catch(i){if(e)throw i;await new Promise(a=>setTimeout(a,1500))}}function vt(){return!document.hidden&&navigator.onLine&&!document.querySelector("dialog[open]")&&![...document.body.children].some(n=>n.shadowRoot?.querySelector("dialog[open]"))}function Wi(n){window.requestIdleCallback?window.requestIdleCallback(n,{timeout:1800}):setTimeout(n,180)}const uo={symbol:"^GSPC",asOf:1798137666,date:"2026-12-24",prices:[["2025-12-26",6929.94],["2025-12-29",6905.74],["2025-12-30",6896.24],["2025-12-31",6845.5],["2026-01-02",6858.47],["2026-01-05",6902.05],["2026-01-06",6944.82],["2026-01-07",6920.93],["2026-01-08",6921.46],["2026-01-09",6966.28],["2026-01-12",6977.27],["2026-01-13",6963.74],["2026-01-14",6926.6],["2026-01-15",6944.47],["2026-01-16",6940.01],["2026-01-20",6796.86],["2026-01-21",6875.62],["2026-01-22",6913.35],["2026-01-23",6915.61],["2026-01-26",6950.23],["2026-01-27",6978.6],["2026-01-28",6978.03],["2026-01-29",6969.01],["2026-01-30",6939.03],["2026-02-02",6976.44],["2026-02-03",6917.81],["2026-02-04",6882.72],["2026-02-05",6798.4],["2026-02-06",6932.3],["2026-02-09",6964.82],["2026-02-10",6941.81],["2026-02-11",6941.47],["2026-02-12",6832.76],["2026-02-13",6836.17],["2026-02-17",6843.22],["2026-02-18",6881.31],["2026-02-19",6861.89],["2026-02-20",6909.51],["2026-02-23",6837.75],["2026-02-24",6890.07],["2026-02-25",6946.13],["2026-02-26",6908.86],["2026-02-27",6878.88],["2026-03-02",6881.62],["2026-03-03",6816.63],["2026-03-04",6869.5],["2026-03-05",6830.71],["2026-03-06",6740.02],["2026-03-09",6795.99],["2026-03-10",6781.48],["2026-03-11",6775.8],["2026-03-12",6672.62],["2026-03-13",6632.19],["2026-03-16",6699.38],["2026-03-17",6716.09],["2026-03-18",6624.7],["2026-03-19",6606.49],["2026-03-20",6506.48],["2026-03-23",6581],["2026-03-24",6556.37],["2026-03-25",6591.9],["2026-03-26",6477.16],["2026-03-27",6368.85],["2026-03-30",6343.72],["2026-03-31",6528.52],["2026-04-01",6575.32],["2026-04-02",6582.69],["2026-04-06",6611.83],["2026-04-07",6616.85],["2026-04-08",6782.81],["2026-04-09",6824.66],["2026-04-10",6816.89],["2026-04-13",6886.24],["2026-04-14",6967.38],["2026-04-15",7022.95],["2026-04-16",7041.28],["2026-04-17",7126.06],["2026-04-20",7109.14],["2026-04-21",7064.01],["2026-04-22",7137.9],["2026-04-23",7108.4],["2026-04-24",7165.08],["2026-04-27",7173.91],["2026-04-28",7138.8],["2026-04-29",7135.95],["2026-04-30",7209.01],["2026-05-01",7230.12],["2026-05-04",7200.75],["2026-05-05",7259.22],["2026-05-06",7365.12],["2026-05-07",7337.11],["2026-05-08",7398.93],["2026-05-11",7412.84],["2026-05-12",7400.96],["2026-05-13",7444.25],["2026-05-14",7501.24],["2026-05-15",7408.5],["2026-05-18",7403.05],["2026-05-19",7353.61],["2026-05-20",7432.97],["2026-05-21",7445.72],["2026-05-22",7473.47],["2026-05-26",7519.12],["2026-05-27",7520.36],["2026-05-28",7563.63],["2026-05-29",7580.06],["2026-06-01",7599.96],["2026-06-02",7609.78],["2026-06-03",7553.68],["2026-06-04",7584.31],["2026-06-05",7383.74],["2026-06-08",7405.73],["2026-06-09",7386.65],["2026-06-10",7266.99],["2026-06-11",7394.3],["2026-06-12",7431.46],["2026-06-15",7554.29],["2026-06-16",7511.35],["2026-06-17",7420.1],["2026-06-18",7500.58],["2026-06-22",7472.79],["2026-06-23",7365.46],["2026-06-24",7358.22],["2026-06-25",7357.49],["2026-06-26",7354.02],["2026-06-29",7440.43],["2026-06-30",7499.36],["2026-07-01",7483.23],["2026-07-02",7483.24],["2026-07-06",7537.43],["2026-07-07",7503.85],["2026-07-08",7482.71],["2026-07-09",7543.64],["2026-07-10",7575.39],["2026-07-13",7515.34],["2026-07-14",7543.59],["2026-07-15",7572.4],["2026-07-16",7533.77],["2026-07-17",7457.69],["2026-07-20",7443.28],["2026-07-21",7509.2],["2026-07-22",7498.96],["2026-07-23",7408.3],["2026-07-24",7411.98],["2026-07-27",7413.18],["2026-07-28",7428.78],["2026-07-29",7316.15],["2026-07-30",7437.63],["2026-07-31",7489.72],["2026-08-03",7600.5],["2026-08-04",7736.52],["2026-08-05",7723.55],["2026-08-06",7709.96],["2026-08-07",7757.64],["2026-08-10",7753.11],["2026-08-11",7728.2],["2026-08-12",7748.5],["2026-08-13",7798.99],["2026-08-14",7785.76],["2026-08-17",7745.06],["2026-08-18",7691.76],["2026-08-19",7707.98],["2026-08-20",7641.16],["2026-08-21",7674.37],["2026-08-24",7652.86],["2026-08-25",7677.28],["2026-08-26",7675.7],["2026-08-27",7730.99],["2026-08-28",7711.76],["2026-08-31",7686.14],["2026-09-01",7631.47],["2026-09-02",7666.6],["2026-09-03",7747.71],["2026-09-04",7718.6],["2026-09-08",7673.52],["2026-09-09",7636.36],["2026-09-10",7591.7],["2026-09-11",7656.98],["2026-09-14",7619.98],["2026-09-15",7585.73],["2026-09-16",7551.81],["2026-09-17",7637.76],["2026-09-18",7650.5],["2026-09-21",7764.7],["2026-09-22",7764.64],["2026-09-23",7706.03],["2026-09-24",7704.13],["2026-09-25",7743.41],["2026-09-28",7683.69],["2026-09-29",7670.84],["2026-09-30",7651.54],["2026-10-01",7666.45],["2026-10-02",7722.72],["2026-10-05",7773.95],["2026-10-06",7818.93],["2026-10-07",7801.77],["2026-10-08",7765.36],["2026-10-09",7811.54],["2026-10-12",7807.24],["2026-10-13",7805.45],["2026-10-14",7718.94],["2026-10-15",7744.06],["2026-10-16",7659.44],["2026-10-19",7690.73],["2026-10-20",7712.57],["2026-10-21",7757.17],["2026-10-22",7663.43],["2026-10-23",7623.68],["2026-10-26",7676.77],["2026-10-27",7722.6],["2026-10-28",7743.98],["2026-10-29",7720.39],["2026-10-30",7580.07],["2026-11-02",7541.4],["2026-11-03",7568.92],["2026-11-04",7688.62],["2026-11-05",7353.73],["2026-11-06",7376.86],["2026-11-09",7549.94],["2026-11-10",7520.93],["2026-11-11",7619.38],["2026-11-12",7592.4],["2026-11-13",7561.67],["2026-11-16",7416.59],["2026-11-17",7340.53],["2026-11-18",7323.63],["2026-11-19",7175.83],["2026-11-20",6910.39],["2026-11-23",7237.17],["2026-11-24",7201.09],["2026-11-25",7182.78],["2026-11-27",7297.49],["2026-11-30",7344.73],["2026-12-01",7404.2],["2026-12-02",7401.26],["2026-12-03",7405.98],["2026-12-04",7297.07],["2026-12-07",7222.54],["2026-12-08",7257.08],["2026-12-09",7258.07],["2026-12-10",7046.57],["2026-12-11",7066.17],["2026-12-14",6984.58],["2026-12-15",6893.46],["2026-12-16",6974.08],["2026-12-17",7196.6],["2026-12-18",7301.33],["2026-12-21",7349.16],["2026-12-22",7318.07],["2026-12-23",7378.44]],base:7378.44,session:[7404.73,7414.18,7419.34,7416.94,7420.5,7420.75,7425.11,7426.04,7431.22,7427.98,7427.36,7429.92,7432.87,7429.81,7432.19,7431.7,7432.21,7431.32,7429,7428.16,7433.33,7432.14,7434.61,7434.83,7434.81,7427.57,7425.79,7426,7429.22,7430.35,7434.84,7434.57,7429.24,7432.08,7433.29,7434.76,7429.64,7427.32,7422.46,7424.18,7427.47,7432.9,7430.93,7430.93],source:"Yahoo Finance"},go={symbol:"^VNINDEX.VN",asOf:1798187595,date:"2026-12-25",prices:[["2025-12-26",1729.8],["2025-12-29",1754.84],["2025-12-30",1766.9],["2025-12-31",1784.49],["2026-01-05",1788.4],["2026-01-06",1816.27],["2026-01-07",1861.58],["2026-01-08",1855.56],["2026-01-09",1867.9],["2026-01-12",1877.33],["2026-01-13",1902.93],["2026-01-14",1894.44],["2026-01-15",1864.8],["2026-01-16",1879.13],["2026-01-19",1896.59],["2026-01-20",1893.78],["2026-01-21",1885.44],["2026-01-22",1882.73],["2026-01-23",1870.79],["2026-01-26",1843.72],["2026-01-27",1830.5],["2026-01-28",1802.91],["2026-01-29",1814.98],["2026-01-30",1829.04],["2026-02-03",1813.4],["2026-02-04",1791.43],["2026-02-05",1782.56],["2026-02-06",1755.49],["2026-02-09",1754.82],["2026-02-10",1754.03],["2026-02-11",1796.85],["2026-02-12",1814.09],["2026-02-13",1824.09],["2026-02-23",1860.14],["2026-02-24",1867.62],["2026-02-25",1860.91],["2026-02-26",1879.64],["2026-02-27",1880.33],["2026-03-02",1846.1],["2026-03-03",1813.14],["2026-03-04",1818.27],["2026-03-05",1808.51],["2026-03-06",1767.84],["2026-03-09",1652.79],["2026-03-10",1676.73],["2026-03-11",1728.34],["2026-03-12",1709.61],["2026-03-13",1696.24],["2026-03-16",1693.21],["2026-03-17",1710.29],["2026-03-18",1713.83],["2026-03-19",1699.13],["2026-03-20",1647.81],["2026-03-23",1591.17],["2026-03-24",1614.77],["2026-03-25",1658.19],["2026-03-26",1644.63],["2026-03-27",1672.8],["2026-03-30",1662.54],["2026-03-31",1674.49],["2026-04-01",1702.93],["2026-04-02",1694.82],["2026-04-03",1684.04],["2026-04-06",1674.99],["2026-04-07",1677.54],["2026-04-08",1756.55],["2026-04-09",1736.68],["2026-04-10",1750],["2026-04-13",1758.96],["2026-04-14",1775.65],["2026-04-15",1800.65],["2026-04-16",1819.83],["2026-04-17",1817.17],["2026-04-20",1825.93],["2026-04-21",1833.48],["2026-04-22",1857.3],["2026-04-23",1870.36],["2026-04-24",1853.29],["2026-04-28",1875.84],["2026-04-29",1854.1],["2026-05-04",1854.06],["2026-05-05",1874.85],["2026-05-06",1891.2],["2026-05-07",1909.01],["2026-05-08",1915.37],["2026-05-11",1895.5],["2026-05-12",1901.1],["2026-05-13",1898.37],["2026-05-14",1925.46],["2026-05-15",1921.6],["2026-05-18",1927.94],["2026-05-19",1912.93],["2026-05-20",1913.23],["2026-05-21",1896.89],["2026-05-22",1877.13],["2026-05-25",1886.03],["2026-05-26",1884.18],["2026-05-27",1874.43],["2026-05-28",1863.67],["2026-05-29",1863.49],["2026-06-01",1844.54],["2026-06-02",1826.47],["2026-06-03",1819.01],["2026-06-04",1831.55],["2026-06-05",1838.9],["2026-06-08",1790.53],["2026-06-09",1793.05],["2026-06-10",1803.71],["2026-06-11",1798.61],["2026-06-12",1791.65],["2026-06-15",1799.31],["2026-06-16",1807.94],["2026-06-17",1806.2],["2026-06-18",1830.47],["2026-06-19",1824.53],["2026-06-22",1857.91],["2026-06-23",1869.04],["2026-06-24",1878.02],["2026-06-25",1863.07],["2026-06-26",1871.91],["2026-06-29",1854.97],["2026-06-30",1860.01],["2026-07-01",1867.21],["2026-07-02",1866.35],["2026-07-03",1862.08],["2026-07-06",1843.5],["2026-07-07",1848.25],["2026-07-08",1853.7],["2026-07-09",1840.7],["2026-07-10",1828.34],["2026-07-16",1804.24],["2026-07-17",1787.45],["2026-07-20",1743.51],["2026-07-21",1730.56],["2026-07-22",1668.53],["2026-07-23",1699.38],["2026-07-24",1686.11],["2026-07-27",1669.01],["2026-07-28",1680.62],["2026-07-29",1704.68],["2026-07-30",1744.66],["2026-07-31",1735.78],["2026-08-03",1762.84],["2026-08-04",1777.23],["2026-08-05",1776.46],["2026-08-06",1764.78],["2026-08-07",1768.06],["2026-08-10",1776.77],["2026-08-11",1773.41],["2026-08-12",1793.18],["2026-08-13",1765.63],["2026-08-14",1729.08],["2026-08-17",1727.46],["2026-08-18",1732.02],["2026-08-19",1726.69],["2026-08-20",1734.24],["2026-08-21",1768.12],["2026-08-24",1788.78],["2026-08-25",1791.41],["2026-08-26",1821.32],["2026-08-27",1831.56],["2026-08-28",1832.12],["2026-09-03",1827.72],["2026-09-04",1853.08],["2026-09-07",1821.64],["2026-09-08",1830.44],["2026-09-09",1827.12],["2026-09-10",1829.23],["2026-09-11",1795.21],["2026-09-14",1788.23],["2026-09-15",1811.15],["2026-09-16",1810.11],["2026-09-17",1822.77],["2026-09-18",1815.66],["2026-09-21",1799.67],["2026-09-22",1816.93],["2026-09-23",1801.65],["2026-09-24",1775.09],["2026-09-25",1785.11],["2026-09-28",1780.68],["2026-09-29",1777.73],["2026-09-30",1768.62],["2026-10-01",1749.3],["2026-10-02",1737.71],["2026-10-05",1753.2],["2026-10-06",1759.08],["2026-10-07",1753.39],["2026-10-08",1738.97],["2026-10-09",1735.09],["2026-10-12",1720.98],["2026-10-13",1719.42],["2026-10-14",1704.87],["2026-10-15",1698.35],["2026-10-16",1705.91],["2026-10-19",1689.84],["2026-10-20",1691.97],["2026-10-21",1738.67],["2026-10-22",1760.63],["2026-10-23",1774.15],["2026-10-26",1763.55],["2026-10-27",1761.87],["2026-10-28",1766.65],["2026-10-29",1755.61],["2026-10-30",1741.62],["2026-11-02",1710.72],["2026-11-03",1699.62],["2026-11-04",1733.02],["2026-11-05",1740.73],["2026-11-06",1725.36],["2026-11-09",1714.32],["2026-11-10",1743.07],["2026-11-11",1746.9],["2026-11-12",1734.75],["2026-11-13",1734.93],["2026-11-16",1736.89],["2026-11-17",1726.72],["2026-11-18",1703.01],["2026-11-19",1689.62],["2026-11-20",1688.79],["2026-11-23",1697.14],["2026-11-25",1687.45],["2026-11-26",1629.68],["2026-11-27",1653.9],["2026-11-30",1652.64],["2026-12-01",1676.07],["2026-12-02",1669.74],["2026-12-03",1649.74],["2026-12-04",1659.55],["2026-12-07",1657.8],["2026-12-08",1642.96],["2026-12-09",1671.98],["2026-12-10",1672.03],["2026-12-11",1660.1],["2026-12-14",1662.02],["2026-12-15",1659.18],["2026-12-16",1657.6],["2026-12-17",1648.63],["2026-12-18",1643.33],["2026-12-21",1618.66],["2026-12-22",1619.59],["2026-12-23",1605.59],["2026-12-24",1571.11]],base:1571.11,session:[1560.8,1561.71,1569.8,1577.06,1571.45,1574.42,1572.41,1569.15,1567.86,1572.05,1570.3,1571.9,1569.59,1568.31,1569.72,1568.24,1568.65,1568.03,1567.26,1567.52,1565.27,1563.27,1564.03,1563.21,1562.42,1562.04,1561.7,1560.55,1559.33,1558.18,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1558.03,1560.37,1561.68,1567.6,1572.73,1577.02,1574.57,1572.49,1573.05,1575.02,1577.76,1582.29,1582.58,1580.2,1577.66,1576.44,1573.37,1574.96,1574.43,1568.02,1567.41,1573.12,1573.14,1573.14,1573.14,1573.14,1573.14],source:"Yahoo Finance"},po={symbol:"GC=F",asOf:1798137897,date:"2026-12-24",prices:[["2025-12-26",4552.7],["2025-12-29",4343.6],["2025-12-30",4386.3],["2025-12-31",4341.1],["2026-01-02",4329.6],["2026-01-05",4451.5],["2026-01-06",4496.1],["2026-01-07",4462.5],["2026-01-08",4460.7],["2026-01-09",4500.9],["2026-01-12",4614.7],["2026-01-13",4599.1],["2026-01-14",4635.7],["2026-01-15",4623.7],["2026-01-16",4595.4],["2026-01-20",4765.8],["2026-01-21",4837.5],["2026-01-22",4913.4],["2026-01-23",4979.7],["2026-01-26",5082.5],["2026-01-27",5082.6],["2026-01-28",5303.6],["2026-01-29",5318.4],["2026-01-30",4745.1],["2026-02-02",4652.6],["2026-02-03",4935],["2026-02-04",4950.8],["2026-02-05",4889.5],["2026-02-06",4979.8],["2026-02-09",5079.4],["2026-02-10",5031],["2026-02-11",5098.5],["2026-02-12",4948.4],["2026-02-13",5046.3],["2026-02-17",4905.9],["2026-02-18",5009.5],["2026-02-19",4997.4],["2026-02-20",5080.9],["2026-02-23",5225.6],["2026-02-24",5176.3],["2026-02-25",5226.2],["2026-02-26",5194.2],["2026-02-27",5247.9],["2026-03-02",5311.6],["2026-03-03",5123.7],["2026-03-04",5134.7],["2026-03-05",5078.7],["2026-03-06",5158.7],["2026-03-09",5103.7],["2026-03-10",5242.1],["2026-03-11",5179.1],["2026-03-12",5125.8],["2026-03-13",5061.7],["2026-03-16",5002.2],["2026-03-17",5008.2],["2026-03-18",4896.2],["2026-03-19",4605.7],["2026-03-20",4574.9],["2026-03-23",4407.3],["2026-03-24",4402],["2026-03-25",4552.3],["2026-03-26",4376.3],["2026-03-27",4492.5],["2026-03-30",4526],["2026-03-31",4647.6],["2026-04-01",4813.1],["2026-04-02",4679.7],["2026-04-06",4684.7],["2026-04-07",4684.7],["2026-04-08",4777.2],["2026-04-09",4818],["2026-04-10",4787.4],["2026-04-13",4767.4],["2026-04-14",4850.1],["2026-04-15",4823.6],["2026-04-16",4808.3],["2026-04-17",4879.6],["2026-04-20",4828.8],["2026-04-21",4719.6],["2026-04-22",4753],["2026-04-23",4724],["2026-04-24",4740.9],["2026-04-27",4693.7],["2026-04-28",4608.4],["2026-04-29",4561.5],["2026-04-30",4629.6],["2026-05-01",4644.5],["2026-05-04",4533.3],["2026-05-05",4568.5],["2026-05-06",4694.3],["2026-05-07",4710.9],["2026-05-08",4730.7],["2026-05-11",4728.7],["2026-05-12",4686.7],["2026-05-13",4706.7],["2026-05-14",4685.3],["2026-05-15",4561.9],["2026-05-18",4558],["2026-05-19",4511.2],["2026-05-20",4535.3],["2026-05-21",4542.5],["2026-05-22",4523.2],["2026-05-26",4502.3],["2026-05-27",4448.4],["2026-05-28",4499.3],["2026-05-29",4593],["2026-06-01",4506.3],["2026-06-02",4519.9],["2026-06-03",4466.9],["2026-06-04",4505],["2026-06-05",4365.3],["2026-06-08",4363.4],["2026-06-09",4286.4],["2026-06-10",4133.3],["2026-06-11",4114],["2026-06-12",4238.8],["2026-06-15",4351.6],["2026-06-16",4354.4],["2026-06-17",4381.4],["2026-06-18",4245.9],["2026-06-22",4202.7],["2026-06-23",4149.4],["2026-06-24",4008.8],["2026-06-25",4047.6],["2026-06-26",4096.3],["2026-06-29",4038.9],["2026-06-30",4038.5],["2026-07-01",4082.4],["2026-07-02",4125.7],["2026-07-06",4167.5],["2026-07-07",4157.4],["2026-07-08",4082.4],["2026-07-09",4140.8],["2026-07-10",4113.7],["2026-07-13",4005.7],["2026-07-14",4069.7],["2026-07-15",4051.8],["2026-07-16",3992.1],["2026-07-17",4018.8],["2026-07-20",4015.9],["2026-07-21",4076.4],["2026-07-22",4151.9],["2026-07-23",4050.2],["2026-07-24",4070.8],["2026-07-27",4077],["2026-07-28",4038.7],["2026-07-29",4036.3],["2026-07-30",4100.1],["2026-07-31",4107],["2026-08-03",4090.5],["2026-08-04",4152.6],["2026-08-05",4305.2],["2026-08-06",4299.6],["2026-08-07",4399.7],["2026-08-10",4419.7],["2026-08-11",4441.1],["2026-08-12",4467.5],["2026-08-13",4420.4],["2026-08-14",4437.3],["2026-08-17",4473.7],["2026-08-18",4420.6],["2026-08-19",4545.3],["2026-08-20",4571.4],["2026-08-21",4680.6],["2026-08-24",4697.8],["2026-08-25",4694.5],["2026-08-26",4653.3],["2026-08-27",4664],["2026-08-28",4529.9],["2026-08-31",4481.5],["2026-09-01",4396.4],["2026-09-02",4414.6],["2026-09-03",4539.9],["2026-09-04",4476.6],["2026-09-08",4439],["2026-09-09",4460.7],["2026-09-10",4407.3],["2026-09-11",4408.9],["2026-09-14",4351.9],["2026-09-15",4332.8],["2026-09-16",4387.5],["2026-09-17",4399.7],["2026-09-18",4424.9],["2026-09-21",4383.9],["2026-09-22",4376.4],["2026-09-23",4318.4],["2026-09-24",4298],["2026-09-25",4321.2],["2026-09-28",4168.4],["2026-09-29",4179.7],["2026-09-30",4186.7],["2026-10-01",4202.3],["2026-10-02",4162.3],["2026-10-05",4156.8],["2026-10-06",4187.1],["2026-10-07",4140.7],["2026-10-08",4157],["2026-10-09",4216.3],["2026-10-12",4190.6],["2026-10-13",4177.3],["2026-10-14",4107.9],["2026-10-15",4170.1],["2026-10-16",4181.1],["2026-10-19",4160.1],["2026-10-20",4142.6],["2026-10-21",4150],["2026-10-22",4060.4],["2026-10-23",4007.9],["2026-10-26",4038.4],["2026-10-27",4074.6],["2026-10-28",4051.6],["2026-10-29",4031.4],["2026-10-30",3898.9],["2026-11-02",3969.6],["2026-11-03",3940.4],["2026-11-04",4073],["2026-11-05",4113.5],["2026-11-06",4074.9],["2026-11-09",4114.5],["2026-11-10",4030.2],["2026-11-11",4000.5],["2026-11-12",3885.3],["2026-11-13",3886.3],["2026-11-16",3853],["2026-11-17",3864.2],["2026-11-18",3741.9],["2026-11-19",3685.5],["2026-11-20",3515.4],["2026-11-23",3651.4],["2026-11-24",3561.9],["2026-11-25",3535.8],["2026-11-27",3639.6],["2026-11-30",3665.8],["2026-12-01",3627.7],["2026-12-02",3679.5],["2026-12-03",3770.9],["2026-12-04",3783.3],["2026-12-07",3784.8],["2026-12-08",3797.1],["2026-12-09",3801.8],["2026-12-10",3745.8],["2026-12-11",3743.7],["2026-12-14",3689.6],["2026-12-15",3738.1],["2026-12-16",3638.8],["2026-12-17",3734.6],["2026-12-18",3677.9],["2026-12-21",3635.9],["2026-12-22",3607.3],["2026-12-23",3618.6]],base:3618.6,session:[3646.5,3649,3645.5,3651.5,3649.1,3654.9,3659.4,3660.6,3661.8,3662.2,3661.3,3657.6,3656,3654.2,3654.6,3652.7,3649.9,3649.5,3648.6,3650.7,3647.8,3650.4,3648.6,3649,3649.5,3646.6,3644.2,3645.9,3645.8,3648,3647.2,3647.5,3649,3649,3648.8,3646.2,3647.5,3647.6,3648,3643.9,3643.3,3644.8,3646.2,3646.7],source:"Yahoo Finance"},Re={sp:uo,vn:go,gold:po},mo="https://raw.githubusercontent.com/duytrungnguyen06-blip/insurance-glossary/market-data/markets.json",Wt="im-yahoo-v1",ae={sp:"S&P 500",vn:"VN-Index",gold:"Vàng kỳ hạn"},bo=["1 ngày","1 tuần","1 tháng","1 năm"],be=new Intl.NumberFormat("vi-VN",{minimumFractionDigits:2,maximumFractionDigits:2}),fe=n=>Number.isFinite(n)&&n>0;function Zi(n,t){const e={...n};for(const i of Object.keys(ae)){const a=t?.[i];a?.symbol===Re[i].symbol&&a.source==="Yahoo Finance"&&Number.isSafeInteger(a.asOf)&&a.asOf>=n[i].asOf&&a.asOf<1e10&&/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&fe(a.base)&&Array.isArray(a.session)&&a.session.length>0&&a.session.length<=400&&a.session.every(fe)&&Array.isArray(a.prices)&&a.prices.length>=180&&a.prices.length<=400&&a.prices.every(h=>Array.isArray(h)&&/^\d{4}-\d{2}-\d{2}$/.test(h[0])&&fe(h[1]))&&(e[i]=a)}return e}let Nn=Re;try{Nn=Zi(Nn,JSON.parse(localStorage.getItem(Wt)))}catch{}let ye=!1,Ke=!1,gt="sp",Ae=0,pt=0;try{Object.keys(ae).every(n=>Nn[n]!==Re[n])&&(pt=Math.min(Date.now(),Number(localStorage.getItem(Wt+":checked"))||0))}catch{}function fo(n,t){if(!t)return[n.base,...n.session];const e=new Date(n.date);if(t===1)e.setUTCDate(e.getUTCDate()-7);else{const h=e.getUTCDate();e.setUTCDate(1),e.setUTCMonth(e.getUTCMonth()-(t===2?1:12));const o=new Date(Date.UTC(e.getUTCFullYear(),e.getUTCMonth()+1,0)).getUTCDate();e.setUTCDate(Math.min(h,o))}const i=e.toISOString().slice(0,10),a=n.prices.findLastIndex(([h])=>h<=i);return[...n.prices.slice(Math.max(0,a)).map(h=>h[1]),n.session.at(-1)]}function yo(n){const t=Math.min(...n),e=Math.max(...n),i=n.map((o,r)=>[3+308*r/(n.length-1),e===t?37:64-56*(o-t)/(e-t)].map(c=>c.toFixed(2))),a="M"+i.join(" L"),h=i.at(-1)[1];return`<svg viewBox="0 0 320 74" preserveAspectRatio="none" aria-hidden="true">
+ <defs><linearGradient id="marketFade" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".24"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+ <path d="M2 ${i[0][1]}H315" stroke="var(--muted)" opacity=".35" stroke-dasharray="3 4"/>
+ <path d="${a}V74H3Z" fill="url(#marketFade)"/><path d="${a}" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linejoin="round"/>
+ <circle cx="311" cy="${h}" r="8" fill="currentColor" opacity=".17"/><circle cx="311" cy="${h}" r="3.6" fill="currentColor"/></svg>`}function vo(){return`<section class="market" aria-label="Chứng khoán">
+ <div class="mtabs">${Object.entries(ae).map(([n,t])=>`<button data-market="${n}">${t}</button>`).join("")}</div>
+ <div class="marketplot" aria-live="polite"></div>
+ <div class="period">${bo.map((n,t)=>`<button data-range="${t}">${n}</button>`).join("")}</div>
+ <a class="msource" target="_blank" rel="noopener noreferrer"></a></section>`}function Bt(n){Ke=!1;const t=Nn[gt],e=fo(t,Ae),i=e.at(-1),a=i-e[0],h=a>0?"+":a<0?"−":"",o=a>0?"var(--rise)":a<0?"var(--fall)":"var(--muted)";n.querySelectorAll("[data-market]").forEach(s=>s.setAttribute("aria-pressed",s.dataset.market===gt)),n.querySelectorAll("[data-range]").forEach(s=>s.setAttribute("aria-pressed",Number(s.dataset.range)===Ae)),n.querySelector(".marketplot").innerHTML=`<div class="metrics"><div><b>${be.format(i)}</b><small>${gt==="gold"?"USD/oz":"điểm"}</small></div>
+ <span style="color:${o}">${h}${be.format(Math.abs(a))} <em>${h}${be.format(Math.abs(a/e[0]*100))}%</em></span></div>
+ <div style="color:${gt==="gold"?"var(--gold)":o}">${yo(e)}</div>`;const r=n.querySelector("a");r.href="https://finance.yahoo.com/quote/"+encodeURIComponent(t.symbol)+"/";const c=new Date(t.asOf*1e3).toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit",year:"numeric",timeZone:"Asia/Ho_Chi_Minh"});r.textContent="Yahoo Finance · "+t.symbol+" · "+c+" VN"}function ko(n){n.dataset.ready||(n.dataset.ready="1",n.onclick=t=>{const e=t.target.closest("button");e&&(e.dataset.market&&(gt=e.dataset.market),e.dataset.range!==void 0&&(Ae=Number(e.dataset.range)),Bt(n))},Bt(n)),Ke&&vt()&&Bt(n),!(ye||Date.now()-pt<9e5)&&(ye=!0,Wi(()=>{ye=!1,vt()&&document.querySelector(".market")&&wo()}))}function wo(){pt=Date.now(),Ui(mo,15e3).then(n=>{const t=Zi(Nn,n),e=JSON.stringify(t)!==JSON.stringify(Nn);Nn=t;const i=document.querySelector(".market");e&&i&&(Ke=!0,vt()&&Bt(i));try{localStorage.setItem(Wt,JSON.stringify(Nn)),Object.keys(ae).every(a=>n?.[a]===t[a])&&localStorage.setItem(Wt+":checked",String(pt))}catch{}}).catch(()=>{pt=0})}const mt=JSON.parse('[{"analysis":true,"company":"Marsh","title":"Reinsurance value proposition comes into focus at Jan 1 renewals: Paretchan, Marsh Re","url":"https://www.reinsurancene.ws/reinsurance-value-proposition-comes-into-focus-at-jan-1-renewals-paretchan-marsh-re/","date":1798462858,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2026/12/jennifer-paretchan-marsh-re.jpg","region":"global"},{"title":"Hai golfer trẻ được Hanwha Life Việt Nam tài trợ đào tạo chuyên sâu","url":"https://taichinhbaohiem.vn/hai-golfer-tre-duoc-hanwha-life-viet-nam-tai-tro-dao-tao-chuyen-sau-d3919.html","source":"Tài chính Bảo hiểm","date":1798447860,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/28/150130-5617.jpg","region":"vn"},{"analysis":true,"company":"Marsh","title":"Cat reinsurance rates fall 15% at Jan 1 renewal, alt capital provides 70% of market growth: Marsh","url":"https://www.artemis.bm/news/cat-reinsurance-rates-fall-15-at-jan-1-renewal-alt-capital-provides-70-of-market-growth-marsh/","date":1798444844,"source":"Artemis","img":"https://www.artemis.bm/wp-content/uploads/2024/08/january-reinsurance-renewals-2.jpg","region":"global"},{"title":"LiteX tuyển dụng Thực tập sinh Bảo hiểm","date":1798390800,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/viec-lam-1797/litex-tuyen-dung-thuc-tap-sinh-bao-hiem","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/1dff7b7d-ff00-4183-a60e-86da8f01261c.png","job":true,"expires":1799600400,"region":"vn"},{"title":"DBV hợp tác với Sóc Đỏ, ứng dụng công nghệ trong phân phối bảo hiểm","url":"https://taichinhbaohiem.vn/dbv-hop-tac-voi-soc-do-ung-dung-cong-nghe-trong-phan-phoi-bao-hiem-d3915.html","source":"Tài chính Bảo hiểm","date":1798165980,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/25/092734-4115.jpg","region":"vn"},{"title":"Những rủi ro từ AI trở thành thách thức mới với ngành bảo hiểm","date":1798131600,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/nhung-rui-ro-tu-ai-tro-thanh-thach-thuc-moi-voi-nganh-bao-hiem","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/3bf1d559-b189-4738-baef-aab3578ea0bb.jpg","region":"vn"},{"title":"Bảo hiểm phi nhân thọ bước vào cuộc đua mới","date":1798131600,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-phi-nhan-tho-buoc-vao-cuoc-dua-moi","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/ba221718-417e-46b0-84d5-a42d9b0cf7bb.jpg","region":"vn"},{"analysis":true,"company":"WTW","title":"WTW warns tougher airline insurance renewals will persist into 2027","url":"https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/","date":1798128032,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo-300x164.jpg","region":"global"},{"analysis":true,"company":"Marsh","title":"Marsh Securities sees positive momentum across all ILS segments ahead of 2027: Anger","url":"https://www.artemis.bm/news/marsh-securities-sees-positive-momentum-across-all-ils-segments-ahead-of-2027-anger/","date":1798120824,"source":"Artemis","img":"https://www.artemis.bm/wp-content/uploads/2026/09/cory-anger-marsh-securities.jpg","region":"global"},{"analysis":true,"title":"Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens","url":"https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/","date":1798117238,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2025/09/citizens-bank-logo.jpg","region":"global"},{"analysis":true,"company":"Swiss Re","title":"P&C insurers see strong profitability but slowing premium growth in 2026: Swiss Re","url":"https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/","date":1798113615,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2022/12/swiss-re-logo.png","region":"global"},{"title":"Thêm kênh số mua bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới","url":"https://taichinhbaohiem.vn/them-kenh-so-mua-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co-gioi-d3910.html","source":"Tài chính Bảo hiểm","date":1798082100,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/24/100138-3948.jpg","region":"vn"},{"title":"Hong Kong to launch gold, precious metals insurance pool","url":"https://www.businessinsurance.com/hong-kong-to-launch-gold-precious-metals-insurance-pool/","date":1798035335,"source":"Business Insurance","img":"","region":"asia"},{"analysis":true,"title":"Costlier disasters to boost parametric demand: Morningstar DBRS","url":"https://www.businessinsurance.com/costlier-disasters-to-boost-parametric-demand-morningstar-dbrs/","date":1798035255,"source":"Business Insurance","img":"","region":"global"},{"analysis":true,"title":"AI, geopolitics to shape insurance industry in 2027: GlobalData","url":"https://www.businessinsurance.com/ai-geopolitics-to-shape-insurance-industry-in-2027-globaldata/","date":1798035201,"source":"Business Insurance","img":"","region":"global"},{"analysis":true,"title":"Viewpoint: Insurance Coverage Pressures Rise With Flood Risks","url":"https://www.carriermanagement.com/features/2026/12/23/294982.htm","date":1798031005,"source":"Carrier Management","img":"","region":"global"},{"analysis":true,"title":"Total of U.S. Property Claims in Q3 Increase Even Without Hurricanes","url":"https://www.carriermanagement.com/news/2026/12/23/294979.htm","date":1798030837,"source":"Carrier Management","img":"","region":"global"},{"analysis":true,"company":"Gallagher Re","title":"Shifting risk, disciplined capacity and softening rates define 1.1 market: Gallagher Re’s Mowery","url":"https://www.reinsurancene.ws/shifting-risk-disciplined-capacity-and-softening-rates-define-1-1-market-gallagher-res-mowery/","date":1798027222,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2024/08/lara-mowery-gallagher-re.jpg","region":"global"},{"analysis":true,"company":"Aon","title":"Insurers double interest in structured reinsurance as capital management tool, Aon poll finds","url":"https://www.reinsurancene.ws/insurers-double-interest-in-structured-reinsurance-as-capital-management-tool-aon-poll-finds/","date":1798023616,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo.png","region":"global"},{"analysis":true,"title":"Insurers Can Expect Harder-to-Predict Risks in 2027 Thanks to AI","url":"https://www.carriermanagement.com/news/2026/12/22/294959.htm","date":1797952917,"source":"Carrier Management","img":"","region":"global"},{"title":"Cấp thiết thành lập Hiệp hội Chuyên gia tính toán Việt Nam","url":"https://taichinhbaohiem.vn/cap-thiet-thanh-lap-hiep-hoi-chuyen-gia-tinh-toan-viet-nam-d3791.html","source":"Tài chính Bảo hiểm","date":1797900300,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/07/anh-bai-actuary-0921.png","region":"vn"},{"title":"Over 80% of Malaysian general insurers struggle to detect fraud early","url":"https://insuranceasia.com/insurance/in-focus/over-80-malaysian-general-insurers-struggle-detect-fraud-early","date":1797890400,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/car-insurance_small-red-car-stack-increasing-coins_photo-from-freepik.jpg?VersionId=QyBWabSnz8QkYHQUFd8wHI6j_J19Qnkz&h=a0def058&itok=aDm6PTIf","region":"asia"},{"analysis":true,"title":"AI Poses Harder-to-Predict Risks for Insurers in 2027","url":"https://www.insurancejournal.com/news/international/2026/12/21/896628.htm","date":1797853474,"source":"Insurance Journal","img":"","region":"global"},{"title":"Bảo hiểm an ninh mạng: Từ bồi thường tổn thất đến quản trị rủi ro chủ động","url":"https://taichinhbaohiem.vn/bao-hiem-an-ninh-mang-tu-boi-thuong-ton-that-den-quan-tri-rui-ro-chu-dong-d3788.html","source":"Tài chính Bảo hiểm","date":1797821640,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/07/085822-8138.jpg","region":"vn"},{"title":"Đổi mới phân phối, nâng chất lượng bảo hiểm nhân thọ","url":"https://taichinhbaohiem.vn/doi-moi-phan-phoi-nang-chat-luong-bao-hiem-nhan-tho-d3871.html","source":"Tài chính Bảo hiểm","date":1797731040,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/15/b03-anh-2-fwd-bvbank-ok20261214161055-1450.jpg","region":"vn"},{"title":"Sompo Singapore to anchor Asia-Pacific insurance expansion","url":"https://insuranceasia.com/insurance/news/sompo-singapore-anchor-asia-pacific-insurance-expansion","date":1797544800,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/stevepb_pixabay_savings-2789112_1280_0.jpg?VersionId=2cxOSE98afYoGG17zhjtszK52YI9eplw&h=4938c091&itok=3u7Ibs4T","region":"asia"},{"title":"China cuts insured childbirth out-of-pocket payments to near zero","url":"https://insuranceasia.com/insurance/news/china-cuts-insured-childbirth-out-pocket-payments-near-zero","date":1797543000,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/pexels-tslui-823734490-19581642_mother-and-child_asian.jpg?VersionId=vfRlzTV_.RelrmTCVOa2S1OAAAEtKRnK&h=a0def058&itok=oGkbDMuM","region":"asia"},{"title":"Vietnam replaces social insurance numbers with personal IDs","url":"https://insuranceasia.com/insurance/news/vietnam-replaces-social-insurance-numbers-personal-ids","date":1797542100,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/leonie-clough-dsdahronbwk-unsplash_vietnam.jpg?VersionId=ovO.fHtnbZf4YFIqqmmU3E.21oM0zz_F&h=a0def058&itok=lCrRGVLc","region":"vn"},{"title":"Japan’s life insurance premiums rise 1% in fiscal H1","url":"https://insuranceasia.com/insurance/news/japans-life-insurance-premiums-rise-1-in-fiscal-h1","date":1797458400,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/by-itchaznong-from-envato_car-insurance-presentation-on-a-tablet-in-office-2026-09-22-01-57-07-utc_motor_car_insurance.jpg?VersionId=GRcSQ.K1i8sHnR3Hm8GvrxiuRooVoLL0&h=d8d964a6&itok=kqYglmJJ","region":"asia"},{"title":"Philippine non-life insurance losses climb 13% to $426m","url":"https://insuranceasia.com/insurance/news/philippine-non-life-insurance-losses-climb-13-426m","date":1797456600,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/deane-bayas-from-pexels-dbaler-9805547_philippines_market_palenge_vendor_0.jpg?VersionId=ZnDOKAVfwoK8GT2p54yEmoB0sRYeVYpY&h=a0def058&itok=o3R7FcJK","region":"asia"},{"title":"India life insurance policy volumes sink 13.7% in November","url":"https://insuranceasia.com/insurance/news/india-life-insurance-policy-volumes-sink-137-in-november","date":1797455700,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/india_pexels-still-pixels-3699921_0.jpg?VersionId=5URrqpqIYvMzyf6Tcj0yc9_RKyeaIQe5&h=a0def058&itok=iqa9XYbB","region":"asia"},{"title":"Dark patterns affect over 4 in 5 online insurance users in India","url":"https://insuranceasia.com/insurance/in-focus/dark-patterns-affect-over-4-in-5-online-insurance-users-in-india","date":1797454800,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/by-s_kawee-from-envato_asian-professional-businessman-using-laptop-comput-2024-07-25-00-50-54-utc.jpg?VersionId=l8Bxf_xig3LSV3qcotGwpdF1PcPcCiz9&h=32005159&itok=b2wYAR2a","region":"asia"},{"title":"Bảo hiểm nhúng tạo nguồn thu trong hệ sinh thái tài chính","date":1797440400,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-nhung-tao-nguon-thu-trong-he-sinh-thai-tai-chinh","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/74d65426-5401-4078-8da9-08674e1ece90.jpg","region":"vn"},{"title":"Nhà bảo hiểm trước yêu cầu quản trị vốn mới","date":1797440400,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/nha-bao-hiem-truoc-yeu-cau-quan-tri-von-moi","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/9f94cfc6-2efb-4b79-b896-ff55a337a304.jpg","region":"vn"},{"analysis":true,"company":"Swiss Re","title":"Quiet Atlantic hurricane season drives global nat cat insured losses down to $90bn in 2026","url":"https://www.reinsurancene.ws/quiet-atlantic-hurricane-season-drives-global-nat-cat-insured-losses-down-to-90bn-in-2026/","date":1797415782,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2023/06/swiss-re-institute-logo.png","region":"global"},{"title":"Bảo hiểm PVI công bố tổng doanh thu đạt 30.000 tỷ đồng","url":"https://taichinhbaohiem.vn/bao-hiem-pvi-cong-bo-tong-doanh-thu-dat-30000-ty-dong-d3880.html","source":"Tài chính Bảo hiểm","date":1797411960,"img":"https://t.ex-cdn.com/taichinhbaohiem.vn/608w/files/content/2026/12/16/152140-8296.jpg","region":"vn"},{"title":"Lockton expands Japan insurance footprint with 33.4% Kyoritsu stake","url":"https://insuranceasia.com/insurance/news/lockton-expands-japan-insurance-footprint-334-kyoritsu-stake","date":1797373800,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/pexels-lara-jameson-8828614_japan_0.jpg?VersionId=EisSLtQwStzD7sYdWnII1G.9NkkP20Za&h=a0def058&itok=ptCQfBiL","region":"asia"},{"title":"Tokio Marine Insurance Singapore poised for growth: S&P","url":"https://insuranceasia.com/insurance/news/tokio-marine-insurance-singapore-poised-growth-sp","date":1797372000,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/graphic-concept-with-coins-high-angle_freepik_0.jpg?VersionId=miURzA3WDHfYAV8MSZbVFZyC1QUg8Yfn&h=b7b9e179&itok=OkNRL5eU","region":"asia"},{"title":"Only 3 in 10 Singaporeans confident choosing health insurance","url":"https://insuranceasia.com/insurance/news/only-3-in-10-singaporeans-confident-choosing-health-insurance","date":1797371100,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/singapore-people_galen-crout-vxubyzobt5s-unsplash.jpg?VersionId=SEMzFgUUvsF0KkeOrPyYA5SFTfySr2vy&h=29be3cee&itok=wZMBq0Vx","region":"asia"},{"title":"Cambodia’s insurance premiums rise 1.51% in August","url":"https://insuranceasia.com/insurance/news/cambodias-insurance-premiums-rise-151-in-august","date":1797369300,"source":"Insurance Asia","img":"https://www.cmgassets.com/s3fs-public/styles/opengraph/public/2026-12/allphoto-bangkok-gt3gk_wob2g-unsplash_cambodia.jpg?VersionId=ZHgaCDtTRrRgYfp.bwwdcDSZI534xBYx&h=63bcdab0&itok=UZYt25RQ","region":"asia"},{"analysis":true,"company":"WTW","title":"UK pension risk transfer market to reach £80bn in 2027: WTW","url":"https://www.reinsurancene.ws/uk-pension-risk-transfer-market-to-reach-80bn-in-2027-wtw/","date":1797352253,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2024/08/pension.jpg","region":"global"},{"title":"Bảo hiểm nhân thọ định hình thế hệ đại lý mới","date":1797094800,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-nhan-tho-dinh-hinh-the-he-dai-ly-moi","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/28a89980-8965-42d0-beaa-97ad88c95141.jpg","region":"vn"},{"title":"Thị trường bảo hiểm 2027 sẽ tích cực hơn","date":1797094800,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/thi-truong-bao-hiem-2027-se-tich-cuc-hon","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/2479b557-97ac-448a-ac16-9cbdc00c74dc.jpg","region":"vn"},{"analysis":true,"company":"Aon","title":"Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon","url":"https://www.reinsurancene.ws/dec-severe-storm-outbreak-in-us-to-drive-insured-losses-in-single-digit-billions-aon/","date":1796987709,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo.png","region":"global"},{"analysis":true,"company":"WTW","title":"US commercial insurance prices rise by 1.6% as property rate declines slow in Q3’26","url":"https://www.reinsurancene.ws/us-commercial-insurance-prices-rise-by-1-6-as-property-rate-declines-slow-in-q326/","date":1796918457,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo-300x164.jpg","region":"global"},{"analysis":true,"company":"Munich Re","title":"Munich Re sees broader renewal discussions on terms and conditions","url":"https://www.reinsurancene.ws/munich-re-sees-broader-renewal-discussions-on-terms-and-conditions/","date":1796898618,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2026/12/andrew-buchanan-munich-re.jpg","region":"global"},{"title":"Bảo hiểm bây giờ “High-tech” đến đâu?","date":1796662800,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/bao-hiem-bay-gio-high-tech-den-dau","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/d1ced13e-fea3-47b0-9923-265998756fb7.png","region":"vn"},{"title":"Tiếp tục sàng lọc đại lý bảo hiểm","date":1796662800,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/tiep-tuc-sang-loc-dai-ly-bao-hiem","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/0e3252c9-29ec-4e5a-bdb7-6fa880a8a405.jpg","region":"vn"},{"analysis":true,"company":"Swiss Re","title":"Swiss Re expects further competitive pressure at Jan 1, sees opportunities to grow nat cat exposure","url":"https://www.reinsurancene.ws/swiss-re-expects-further-competitive-pressure-at-jan-1-sees-opportunities-to-grow-nat-cat-exposure/","date":1796385658,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2024/04/andreas-berger-swiss-re-ceo.jpg","region":"global"},{"analysis":true,"company":"SCOR","title":"SCOR sees stable January renewals amid pockets of rising demand","url":"https://www.reinsurancene.ws/scor-sees-stable-january-renewals-amid-pockets-of-rising-demand/","date":1796295654,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2025/07/scor-ceo-thierry-leger.jpg","region":"global"},{"analysis":true,"company":"Aon","title":"Aon’s Cortina could reshape the role of brokers in reinsurance capital: Jefferies","url":"https://www.reinsurancene.ws/aons-cortina-could-reshape-the-role-of-brokers-in-reinsurance-capital-jefferies/","date":1796216418,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2021/10/aon-logo-300x184.png","region":"global"},{"title":"Từ nhà xưởng đến không gian số: Doanh nghiệp cần thêm lớp bảo vệ nào?","date":1796144400,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/tu-nha-xuong-den-khong-gian-so-doanh-nghiep-can-them-lop-bao-ve-nao","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/4d00eb83-1670-4614-bb4e-cfdacf2f73f1.jpg","region":"vn"},{"title":"18,08 triệu người tham gia bảo hiểm thất nghiệp","date":1796144400,"source":"Khoa Bảo hiểm NEU","url":"https://khoabaohiem.neu.edu.vn/vi/sinh-vien-1078/18-08-trieu-nguoi-tham-gia-bao-hiem-that-nghiep","img":"https://khoabaohiem.neu.edu.vn/Temp/ArticleImage/e93be3d1-90f4-4815-8675-b60743e77b10.jpeg","region":"vn"},{"analysis":true,"company":"WTW","title":"Global health insurance costs expected to rise 10.2% in 2027: WTW","url":"https://www.reinsurancene.ws/global-health-insurance-costs-expected-to-rise-10-2-in-2027-wtw/","date":1796040018,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2022/11/wtw-logo.jpg","region":"global"},{"title":"SEADRIF combines parametric and modelled loss triggers in Philippine disaster insurance policies","url":"https://www.reinsurancene.ws/seadrif-combines-parametric-and-modelled-loss-triggers-in-philippine-disaster-insurance-policies/","date":1796038256,"source":"Reinsurance News","img":"https://www.reinsurancene.ws/wp-content/uploads/2024/09/seadrif_logo-300x188.jpg","region":"asia"}]'),Yi=/[\p{L}\p{N}]+/gu,Ji=new Map;function qe(n,t){let e=Ji;for(const i of n.toLowerCase().match(Yi)||[])e.has(i)||e.set(i,new Map),e=e.get(i);e.id??=t}for(const n of Z)qe(n.en,n.id);for(const n of Z){const t=n.en.replace(/\s*\([^()]+\)\s*$/,"").trim();t!==n.en&&t.length>3&&qe(t,n.id);for(const e of n.aliases)/^[a-zA-Z0-9 &.'’-]+$/.test(e)&&qe(e,n.id)}function na(n){const t=Array.from(n.matchAll(Yi)),e=[];for(let i=0;i<t.length;i++){let a=Ji,h;const o=t[i].index;for(let r=i;r<t.length&&!(r>i&&!/^[\s\u2010-\u2014&/'’\-]+$/.test(n.slice(t[r-1].index+t[r-1][0].length,t[r].index))||(a=a.get(t[r][0].toLowerCase()),!a));r++)if(a.id){const c=t[r].index+t[r][0].length,s=n.slice(o,c);if(/^(as|art|us)$/i.test(s)&&s!==s.toUpperCase())continue;h={start:o,end:c,id:a.id,last:r}}h&&(e.push(h),i=h.last)}return e}const vi=JSON.parse('[["Better safe than sorry.","Cẩn thận trước vẫn hơn hối tiếc sau.","Tục ngữ Anh"],["An outlier may be your next claim.","Điểm ngoại lệ có thể là vụ bồi thường tiếp theo.","Insurance Mastery"],["Words like “reasonable” need context.","Những từ như “hợp lý” cần có ngữ cảnh.","Insurance Mastery"],["Haste makes waste.","Vội vàng dễ sinh lãng phí.","Tục ngữ Anh"],["Check the scale before judging the slope.","Xem thang đo trước khi nhận xét độ dốc.","Insurance Mastery"],["A familiar word can have a technical meaning.","Từ quen thuộc có thể mang nghĩa chuyên ngành.","Insurance Mastery"],["All that glitters is not gold.","Không phải thứ gì lấp lánh cũng là vàng.","Tục ngữ Anh"],["A better estimate starts with a better question.","Ước tính tốt hơn bắt đầu từ câu hỏi tốt hơn.","Insurance Mastery"],["A good summary points back to the clause.","Bản tóm tắt tốt giúp tìm lại điều khoản gốc.","Insurance Mastery"],["Never judge a book by its cover.","Đừng đánh giá cuốn sách qua bìa.","Tục ngữ Anh"],["Evidence ages faster than paperwork.","Dấu vết có thể mất đi khi giấy tờ còn chưa xong.","Insurance Mastery"],["Reward the first person to report a leak.","Hãy ghi nhận người đầu tiên báo rò rỉ.","Insurance Mastery"],["Make hay while the sun shines.","Hãy tận dụng thời cơ khi điều kiện thuận lợi.","Tục ngữ Anh"],["The first estimate deserves a second look.","Ước tính ban đầu đáng được xem lại.","Insurance Mastery"],["An uneasy question may protect the whole team.","Câu hỏi khó nói có thể bảo vệ cả nhóm.","Insurance Mastery"],["Never count your chickens before they hatch.","Đừng đếm gà khi trứng chưa nở.","Tục ngữ Anh"],["Yesterday’s debris may be tomorrow’s evidence.","Đống đổ nát hôm qua có thể là chứng cứ ngày mai.","Insurance Mastery"],["A checklist is a gift to a tired colleague.","Danh sách kiểm tra là món quà cho đồng nghiệp đang mệt.","Insurance Mastery"],["You reap what you sow.","Gieo gì gặt nấy.","Tục ngữ Anh"],["A denial needs reasons people can read.","Khi từ chối, hãy nêu lý do để người đọc hiểu được.","Insurance Mastery"],["Visit the place where the work is done.","Hãy đến nơi công việc thực sự diễn ra.","Insurance Mastery"],["It is never too late to learn.","Học không bao giờ là muộn.","Tục ngữ Anh"],["Measure the damage before arguing over price.","Hãy đo thiệt hại trước khi tranh luận về giá.","Insurance Mastery"],["Count the cost of a wrong incentive.","Hãy tính cái giá của việc khuyến khích sai hành vi.","Insurance Mastery"],["Price is a number. Value is a comparison.","Giá là một con số. Giá trị cần có sự so sánh.","Insurance Mastery"],["Pay attention to what happens after payment.","Hãy quan tâm cả những gì xảy ra sau khi chi trả.","Insurance Mastery"],["Experience is most useful when shared.","Kinh nghiệm hữu ích nhất khi được chia sẻ.","Insurance Mastery"],["Trust grows between renewals.","Niềm tin lớn lên giữa hai kỳ tái tục.","Insurance Mastery"],["Put the hardest question on the first page.","Hãy đưa câu hỏi khó nhất lên trang đầu.","Insurance Mastery"],["The market has more than one clock.","Mỗi phân khúc thị trường có nhịp riêng.","Insurance Mastery"],["Ask what changed since last year.","Hãy hỏi điều gì đã thay đổi từ năm ngoái.","Insurance Mastery"],["Translate the clause into a real Tuesday.","Hãy giải thích điều khoản bằng chuyện đời thường.","Insurance Mastery"],["Capital moves toward the returns it expects.","Vốn dịch chuyển theo lợi suất kỳ vọng.","Insurance Mastery"],["Listen before naming the risk.","Hãy lắng nghe trước khi gọi tên rủi ro.","Insurance Mastery"],["Start the renewal while there is still a choice.","Hãy bắt đầu tái tục khi vẫn còn lựa chọn.","Insurance Mastery"],["Ask which currency the headline uses.","Hãy xem tiêu đề dùng đồng tiền nào.","Insurance Mastery"],["A careful refusal can earn respect.","Từ chối có cân nhắc cũng có thể khiến người khác nể trọng.","Insurance Mastery"],["The right question can shorten a meeting.","Câu hỏi đúng có thể rút ngắn cuộc họp.","Insurance Mastery"],["Follow the terms as closely as the rates.","Hãy theo sát điều kiện bảo hiểm như theo sát tỷ lệ phí.","Insurance Mastery"],["Good notes outlast good memories.","Ghi chép tốt bền hơn trí nhớ tốt.","Insurance Mastery"],["Price can win a meeting. Service wins the next one.","Giá giúp có cuộc hẹn đầu. Dịch vụ giúp có cuộc hẹn sau.","Insurance Mastery"],["Yesterday’s bargain can become tomorrow’s benchmark.","Giá hời hôm qua có thể thành mốc so sánh ngày mai.","Insurance Mastery"],["Write for the person filing the claim.","Hãy viết cho người sẽ làm hồ sơ bồi thường.","Insurance Mastery"],["Earn the right to ask for sensitive details.","Hãy tạo đủ tin cậy trước khi hỏi chuyện nhạy cảm.","Insurance Mastery"],["A rating has a date and a scope.","Xếp hạng có thời điểm và phạm vi áp dụng.","Insurance Mastery"],["A ship carries many balance sheets.","Một con tàu chở theo tài sản của nhiều doanh nghiệp.","Insurance Mastery"],["A layer has two edges. Test both.","Mỗi lớp bảo vệ có hai ngưỡng. Hãy thử cả hai.","Insurance Mastery"],["Follow the source of the estimate.","Hãy lần về nguồn đưa ra ước tính.","Insurance Mastery"],["The smallest supplier can stop the largest factory.","Nhà cung cấp nhỏ nhất cũng có thể khiến nhà máy lớn nhất ngừng chạy.","Insurance Mastery"],["The second storm tests the reinstatement.","Cơn bão thứ hai thử thách điều khoản tái lập hạn mức.","Insurance Mastery"],["The last mile can undo a perfect voyage.","Chặng giao cuối có thể làm hỏng cả hành trình suôn sẻ.","Insurance Mastery"],["A drill gives mistakes a safe place.","Diễn tập cho ta cơ hội mắc lỗi trong an toàn.","Insurance Mastery"],["One postcode can hold a surprising amount of capital.","Một mã bưu chính có thể tập trung lượng vốn đáng ngạc nhiên.","Insurance Mastery"],["Record the temperature before opening the door.","Hãy ghi nhiệt độ trước khi mở cửa.","Insurance Mastery"],["A locked door can protect or trap.","Cửa khóa có thể bảo vệ hoặc giam giữ.","Insurance Mastery"],["A late recovery still needs financing.","Khoản thu hồi chậm vẫn cần nguồn vốn bù đắp.","Insurance Mastery"],["The handover is part of the journey.","Bàn giao cũng là một phần hành trình.","Insurance Mastery"],["Two servers can share one flood.","Hai máy chủ có thể cùng chìm trong một trận lụt.","Insurance Mastery"],["Cheap capacity can be expensive to replace.","Năng lực nhận bảo hiểm giá rẻ có thể rất tốn kém khi cần thay thế.","Insurance Mastery"],["Check the forecast and the mooring lines.","Hãy xem dự báo thời tiết và kiểm tra dây neo.","Insurance Mastery"],["One loose cable can silence an office.","Một sợi cáp lỏng có thể khiến cả văn phòng ngừng việc.","Insurance Mastery"],["Measure the risk that comes back to you.","Hãy đo phần rủi ro quay trở lại phía mình.","Insurance Mastery"],["Every transfer deserves a timestamp.","Mỗi lần chuyển giao đều nên ghi rõ thời điểm.","Insurance Mastery"],["Borrow with the bad months in mind.","Khi đi vay, hãy tính đến những tháng khó khăn.","Insurance Mastery"],["Life cover begins with the people who depend on you.","Bảo hiểm nhân thọ bắt đầu từ những người sống dựa vào bạn.","Insurance Mastery"],["Ask who still has access.","Hãy hỏi ai vẫn còn quyền truy cập.","Insurance Mastery"],["Profit has a calendar.","Lợi nhuận cũng phụ thuộc vào kỳ tính toán.","Insurance Mastery"],["Plan for the years after the last paycheck.","Hãy chuẩn bị cho những năm sau kỳ lương cuối.","Insurance Mastery"],["A second channel can confirm a costly request.","Hãy xác minh yêu cầu chuyển khoản lớn qua một kênh khác.","Insurance Mastery"],["Know when the money is due.","Hãy biết rõ khi nào tiền đến hạn.","Insurance Mastery"],["Ask which benefits change with the market.","Hãy hỏi quyền lợi nào thay đổi theo thị trường.","Insurance Mastery"],["A shared service can spread a single failure.","Dịch vụ dùng chung có thể khiến một sự cố lan rộng.","Insurance Mastery"],["Savings give tomorrow a vote.","Tiết kiệm là cho tương lai một tiếng nói.","Insurance Mastery"],["Recovery takes time away from work.","Hồi phục có thể đòi hỏi thời gian nghỉ việc.","Insurance Mastery"],["The value of a secret depends on who knows it.","Giá trị của bí mật phụ thuộc vào những ai biết nó.","Insurance Mastery"],["Liquidity matters most on the due date.","Thanh khoản quan trọng nhất vào ngày đến hạn.","Insurance Mastery"],["A plan must fit an ordinary month.","Kế hoạch phải vừa túi tiền trong một tháng bình thường.","Insurance Mastery"],["Ask who checks the automatic answer.","Hãy hỏi ai kiểm tra câu trả lời tự động.","Insurance Mastery"],["A margin can vanish in a single shipment.","Một chuyến hàng có thể xóa sạch biên lợi nhuận.","Insurance Mastery"],["Think in years of income.","Hãy thử quy đổi số tiền thành số năm thu nhập.","Insurance Mastery"],["Read a policy aloud to hear its gaps.","Đọc thành tiếng để nhận ra chỗ thiếu trong hợp đồng.","Insurance Mastery"],["Every percentage needs a denominator.","Mỗi tỷ lệ phần trăm cần một mẫu số.","Insurance Mastery"],["Make the plan easy for someone else to follow.","Hãy lập kế hoạch sao cho người khác có thể làm theo.","Insurance Mastery"],["Learn the verb that goes with the noun.","Hãy học động từ thường đi cùng danh từ.","Insurance Mastery"],["A model remembers what we teach it.","Mô hình ghi nhớ những gì ta dạy nó.","Insurance Mastery"],["A definition can travel across fifty pages.","Một định nghĩa có thể chi phối cả năm mươi trang.","Insurance Mastery"],["The readiness is all.","Điều quan trọng nhất là luôn sẵn sàng.","William Shakespeare"],["Test the result against common sense.","Hãy đối chiếu kết quả với lẽ thường.","Insurance Mastery"],["Dates are part of the cover.","Ngày tháng cũng xác định phạm vi bảo hiểm.","Insurance Mastery"],["Forewarned is forearmed.","Biết trước nguy cơ giúp ta chuẩn bị ứng phó.","Tục ngữ Anh"],["Yesterday’s trend has no contract with tomorrow.","Xu hướng hôm qua chẳng cam kết gì với ngày mai.","Insurance Mastery"],["An amendment should leave a trail.","Mỗi sửa đổi cần có dấu vết để tra lại.","Insurance Mastery"],["Beware of little expenses. A small leak will sink a great ship.","Hãy để ý những khoản chi nhỏ. Một lỗ rò nhỏ cũng có thể làm chìm tàu lớn.","Benjamin Franklin"],["A map is a dated opinion.","Bản đồ phản ánh cách nhìn ở một thời điểm.","Insurance Mastery"],["Read exclusions with a claim in mind.","Hãy hình dung một vụ tổn thất khi đọc loại trừ.","Insurance Mastery"],["Easy come, easy go.","Dễ đến, dễ đi.","Tục ngữ Anh"],["Round the answer after the calculation.","Tính xong rồi hãy làm tròn.","Insurance Mastery"],["Write the answer you would want to receive.","Hãy viết câu trả lời mà chính bạn muốn nhận.","Insurance Mastery"],["Actions speak louder than words.","Hành động có sức nặng hơn lời nói.","Tục ngữ Anh"],["A claim begins with someone’s bad day.","Một hồ sơ bồi thường bắt đầu từ ngày không may của ai đó.","Insurance Mastery"],["A list of duties needs a list of owners.","Mỗi nhiệm vụ cần có người chịu trách nhiệm.","Insurance Mastery"],["Two heads are better than one.","Hai người cùng nghĩ thường hơn một người.","Tục ngữ Anh"],["A receipt tells only part of the story.","Biên lai chỉ kể một phần câu chuyện.","Insurance Mastery"],["Curiosity belongs in every audit.","Mỗi cuộc kiểm toán đều cần sự tò mò.","Insurance Mastery"],["The early bird catches the worm.","Ai nhanh chân sẽ nắm được cơ hội.","Tục ngữ Anh"],["A fair settlement needs a clear calculation.","Bồi thường công bằng cần cách tính minh bạch.","Insurance Mastery"],["Know who can stop the line.","Hãy biết ai có quyền dừng dây chuyền.","Insurance Mastery"],["A bird in the hand is worth two in the bush.","Một con chim trong tay hơn hai con trong bụi.","Tục ngữ Anh"],["Kindness costs no extra paperwork.","Tử tế chẳng cần thêm thủ tục.","Insurance Mastery"],["Give every exception an expiry date.","Hãy ấn định ngày hết hạn cho mỗi ngoại lệ.","Insurance Mastery"],["Honesty is the best policy.","Trung thực là cách xử sự tốt nhất.","Tục ngữ Anh"],["A file number belongs to a person.","Sau mỗi mã hồ sơ là một con người.","Insurance Mastery"],["Check the process on its busiest day.","Hãy kiểm tra quy trình vào ngày bận nhất.","Insurance Mastery"],["A rolling stone gathers no moss.","Đá lăn mãi thì rêu không bám.","Tục ngữ Anh"],["Every estimate has an author.","Ước tính nào cũng có người lập.","Insurance Mastery"],["Good controls survive a busy Friday.","Biện pháp kiểm soát tốt vẫn hiệu quả vào chiều thứ Sáu bận rộn.","Insurance Mastery"],["A promise needs a deadline.","Lời hứa cần một thời hạn.","Insurance Mastery"],["A closed file can open a lesson.","Hồ sơ đã khép lại vẫn có thể mở ra một bài học.","Insurance Mastery"],["An apology needs a repair plan.","Lời xin lỗi cần đi cùng cách khắc phục.","Insurance Mastery"],["A cheap mistake is a good teacher.","Sai lầm ít tốn kém là người thầy tốt.","Insurance Mastery"],["An honest quote shows its boundaries.","Báo giá trung thực nêu rõ các giới hạn.","Insurance Mastery"],["A rate cut can hide a higher deductible.","Phí giảm có thể đi kèm mức khấu trừ tăng.","Insurance Mastery"],["An empty warehouse can still burn.","Kho trống vẫn có thể cháy.","Insurance Mastery"],["Let the client finish the sentence.","Hãy để khách hàng nói hết câu.","Insurance Mastery"],["Cheap money can make risk look small.","Vốn rẻ có thể khiến rủi ro trông nhỏ đi.","Insurance Mastery"],["A good question can change a quote.","Một câu hỏi hay có thể thay đổi cả báo giá.","Insurance Mastery"],["A good comparison uses the same assumptions.","So sánh hợp lý cần cùng giả định.","Insurance Mastery"],["A strong quarter can follow a weak decision.","Một quyết định tồi vẫn có thể đi trước một quý khả quan.","Insurance Mastery"],["Every delay has a cost somewhere.","Mỗi lần chậm trễ đều có người chịu chi phí.","Insurance Mastery"],["Give bad news while choices remain.","Hãy báo tin xấu khi vẫn còn cách xoay xở.","Insurance Mastery"],["A growing book can conceal shrinking margins.","Danh mục tăng trưởng có thể che đi biên lợi nhuận thu hẹp.","Insurance Mastery"],["Protect the income behind the asset.","Hãy bảo vệ cả thu nhập mà tài sản tạo ra.","Insurance Mastery"],["Ambiguity is expensive to defend.","Bảo vệ một cách diễn đạt mơ hồ rất tốn kém.","Insurance Mastery"],["Read the local news behind the global numbers.","Hãy đọc tin địa phương sau những con số toàn cầu.","Insurance Mastery"],["An assumption deserves a date.","Hãy ghi ngày cho mỗi giả định.","Insurance Mastery"],["A promise travels farther in writing.","Cam kết bằng văn bản dễ truyền đạt hơn.","Insurance Mastery"],["Compare forecasts with their earlier editions.","Hãy so dự báo với các phiên bản trước.","Insurance Mastery"],["A quiet port can hide a costly delay.","Bến cảng yên ắng có thể che giấu một sự chậm trễ đắt giá.","Insurance Mastery"],["A portfolio can hide a single point of failure.","Cả danh mục có thể cùng phụ thuộc vào một điểm yếu.","Insurance Mastery"],["A ship in dry dock still faces risk.","Tàu trên ụ vẫn đối mặt với rủi ro.","Insurance Mastery"],["One bridge can connect a thousand risks.","Một cây cầu có thể nối cả nghìn rủi ro.","Insurance Mastery"],["A treaty is only as clear as its definitions.","Hợp đồng tái bảo hiểm rõ đến đâu tùy vào phần định nghĩa.","Insurance Mastery"],["A cold chain breaks at its warmest point.","Chuỗi lạnh đứt ở mắt xích nóng nhất.","Insurance Mastery"],["A warning needs someone awake.","Cảnh báo cần có người thức để nhận.","Insurance Mastery"],["Retention is a decision about survival.","Chọn mức giữ lại là quyết định về khả năng trụ vững.","Insurance Mastery"],["A crane lifts more than the price of its load.","Một lần cẩu đặt nhiều thứ vào rủi ro hơn giá trị kiện hàng.","Insurance Mastery"],["Check what happens when power fails.","Hãy thử xem điều gì xảy ra khi mất điện.","Insurance Mastery"],["Map the risks that share a river.","Hãy lập bản đồ những rủi ro chung một dòng sông.","Insurance Mastery"],["A single port can serve many factories.","Một cảng có thể phục vụ nhiều nhà máy.","Insurance Mastery"],["Distance can be a form of protection.","Khoảng cách cũng có thể là một cách bảo vệ.","Insurance Mastery"],["Write down why you chose that attachment point.","Hãy ghi lại lý do chọn ngưỡng bắt đầu bồi thường đó.","Insurance Mastery"],["A driver’s rest belongs in the timetable.","Lịch trình cần tính cả thời gian nghỉ của tài xế.","Insurance Mastery"],["Prevention often leaves no photograph.","Khi phòng ngừa thành công, thường chẳng có ảnh sự cố để chụp.","Insurance Mastery"],["A capital plan needs a catastrophe chapter.","Kế hoạch vốn cần một phần dành cho thảm họa.","Insurance Mastery"],["A password can protect a warehouse.","Một mật khẩu có thể bảo vệ cả nhà kho.","Insurance Mastery"],["A reserve buys patience.","Khoản dự phòng giúp ta có thể kiên nhẫn.","Insurance Mastery"],["A family budget tells a personal story.","Ngân sách gia đình kể câu chuyện riêng của mỗi nhà.","Insurance Mastery"],["An old account can open a new problem.","Tài khoản cũ có thể gây ra rắc rối mới.","Insurance Mastery"],["Pay attention to the second decimal.","Hãy để ý cả chữ số thập phân thứ hai.","Insurance Mastery"],["A long retirement needs a long view.","Tuổi hưu dài cần tầm nhìn xa.","Insurance Mastery"],["An urgent email deserves a slower read.","Email càng gấp càng nên đọc chậm.","Insurance Mastery"],["A sale is only the start of collection.","Bán được hàng mới là bước đầu của việc thu tiền.","Insurance Mastery"],["Protect the years of unpaid care.","Hãy tính đến giá trị của những năm chăm sóc gia đình không lương.","Insurance Mastery"],["Know the cost of an hour offline.","Hãy biết một giờ mất kết nối tốn bao nhiêu.","Insurance Mastery"],["A windfall deserves a pause.","Có khoản tiền bất ngờ, hãy dừng lại suy nghĩ trước khi tiêu.","Insurance Mastery"],["Count the cost of getting care.","Hãy tính cả chi phí để tiếp cận dịch vụ y tế.","Insurance Mastery"],["A vendor’s downtime can become your downtime.","Nhà cung cấp ngừng việc có thể khiến bạn cũng phải dừng.","Insurance Mastery"],["The purchase price is the first expense.","Giá mua là khoản chi đầu tiên.","Insurance Mastery"],["A benefit is useful when people can claim it.","Quyền lợi hữu ích khi người dân biết cách yêu cầu chi trả.","Insurance Mastery"],["One word learned well can unlock a clause.","Hiểu kỹ một từ có thể giúp đọc thông cả điều khoản.","Insurance Mastery"],["A forecast needs a cash plan.","Dự báo cần đi cùng kế hoạch tiền mặt.","Insurance Mastery"],["Care has a cost even at home.","Ngay cả chăm sóc tại nhà cũng có chi phí.","Insurance Mastery"],["Teach the term to someone outside the industry.","Hãy thử giải thích thuật ngữ cho người ngoài ngành.","Insurance Mastery"],["Ask what the chart leaves out.","Hãy hỏi biểu đồ đã bỏ sót điều gì.","Insurance Mastery"],["A contract has a memory of its own.","Hợp đồng lưu lại những điều con người có thể quên.","Insurance Mastery"],["Ask for the opposite case.","Hãy hỏi thêm tình huống ngược lại.","Insurance Mastery"],["Missing data has a story.","Dữ liệu bị thiếu cũng có câu chuyện riêng.","Insurance Mastery"],["Check the version before quoting the clause.","Kiểm tra phiên bản trước khi trích điều khoản.","Insurance Mastery"],["Look before you leap.","Suy xét kỹ trước khi hành động.","Tục ngữ Anh"],["One observation can start an investigation.","Một quan sát có thể mở đầu cả cuộc điều tra.","Insurance Mastery"],["Midnight needs a time zone.","Nửa đêm cũng cần ghi rõ múi giờ.","Insurance Mastery"],["Knowledge is power.","Tri thức là sức mạnh.","Francis Bacon"],["Change the assumption and watch the answer.","Hãy đổi giả định rồi xem kết quả thay đổi ra sao.","Insurance Mastery"],["The shortest route to clarity is often an example.","Một ví dụ thường là cách nhanh nhất để làm rõ vấn đề.","Insurance Mastery"],["Measure twice, cut once.","Đo hai lần, cắt một lần.","Tục ngữ Anh"],["Two charts can share one mistake.","Hai biểu đồ có thể cùng mắc một lỗi.","Insurance Mastery"],["A translation carries responsibility.","Bản dịch đi kèm trách nhiệm.","Insurance Mastery"],["Practice makes perfect.","Có công mài sắt, có ngày nên kim.","Tục ngữ Anh"],["A dashboard needs a driver.","Bảng theo dõi cần người hành động dựa trên nó.","Insurance Mastery"],["An agreement deserves a shared vocabulary.","Thỏa thuận cần cách hiểu chung về từ ngữ.","Insurance Mastery"],["Where there is a will, there is a way.","Có chí thì nên.","Tục ngữ Anh"],["Explain the next step before hanging up.","Hãy nói rõ bước tiếp theo trước khi gác máy.","Insurance Mastery"],["Always ask which document takes priority.","Luôn hỏi văn bản nào được ưu tiên áp dụng.","Insurance Mastery"],["Rome was not built in a day.","Thành Rome đâu được xây trong một ngày.","Tục ngữ Anh"],["Separate what you saw from what you heard.","Hãy phân biệt điều tận mắt thấy với điều nghe kể.","Insurance Mastery"],["A near miss is a lesson bought at a discount.","Sự cố suýt xảy ra là bài học mua được với giá rẻ.","Insurance Mastery"],["Slow and steady wins the race.","Chậm mà chắc sẽ về đích.","Tục ngữ Anh"],["A repair bill can include an upgrade.","Hóa đơn sửa chữa có thể bao gồm cả phần nâng cấp.","Insurance Mastery"],["An unwritten process leaves with its owner.","Quy trình không ghi lại sẽ ra đi cùng người nắm giữ nó.","Insurance Mastery"],["Necessity is the mother of invention.","Cái khó ló cái khôn.","Tục ngữ Anh"],["Say when you will call back.","Hãy hẹn rõ thời điểm gọi lại.","Insurance Mastery"],["A warning without an owner can wait forever.","Cảnh báo không ai phụ trách có thể bị bỏ mặc mãi.","Insurance Mastery"],["A little knowledge is a dangerous thing.","Biết nửa vời có thể rất nguy hiểm.","Tục ngữ Anh"],["Fast payment starts with clear instructions.","Chi trả nhanh bắt đầu từ hướng dẫn rõ ràng.","Insurance Mastery"],["An unused rule deserves a review.","Quy tắc lâu không dùng đáng được xem lại.","Insurance Mastery"],["Strike while the iron is hot.","Rèn sắt khi còn nóng.","Tục ngữ Anh"],["A second opinion is cheaper than a long dispute.","Thêm một ý kiến chuyên môn có thể rẻ hơn tranh chấp kéo dài.","Insurance Mastery"],["A meeting should end with a name and a date.","Kết thúc cuộc họp cần rõ ai làm và khi nào xong.","Insurance Mastery"],["Every premium buys a particular promise.","Mỗi khoản phí mua một cam kết cụ thể.","Insurance Mastery"],["A broker earns trust by explaining trade-offs.","Môi giới tạo niềm tin bằng cách giải thích được mất.","Insurance Mastery"],["The best procedure is one people can remember under pressure.","Quy trình tốt là quy trình vẫn nhớ được khi chịu áp lực.","Insurance Mastery"],["Count the days a repair will take.","Hãy tính cả số ngày cần để sửa chữa.","Insurance Mastery"],["Good advice survives a change of commission.","Lời khuyên tốt vẫn đứng vững khi hoa hồng thay đổi.","Insurance Mastery"],["Compare renewals on equal terms.","Hãy so sánh tái tục trên cùng điều kiện.","Insurance Mastery"],["The first loss is often time.","Thứ mất đi đầu tiên thường là thời gian.","Insurance Mastery"],["A renewal is a fresh decision.","Tái tục là một quyết định mới.","Insurance Mastery"],["Every market report has a cut-off date.","Mỗi báo cáo thị trường đều có ngày chốt dữ liệu.","Insurance Mastery"],["A limit is where your own plan begins.","Đến hạn mức là lúc cần phương án của riêng bạn.","Insurance Mastery"],["Ask which loss would close the business.","Hãy hỏi tổn thất nào sẽ khiến doanh nghiệp phải đóng cửa.","Insurance Mastery"],["Read the footnotes before sharing the chart.","Đọc chú thích trước khi chia sẻ biểu đồ.","Insurance Mastery"],["Walk the site before pricing it.","Hãy đi khảo sát trước khi định phí.","Insurance Mastery"],["A promise made in haste can last for years.","Lời hứa vội có thể ràng buộc ta nhiều năm.","Insurance Mastery"],["A competitor’s price reflects a different portfolio.","Giá của đối thủ phản ánh một danh mục khác.","Insurance Mastery"],["The best time to test a pump is before a fire.","Hãy thử máy bơm trước khi có cháy.","Insurance Mastery"],["A precise example beats a page of jargon.","Một ví dụ đúng chỗ đáng giá hơn cả trang thuật ngữ.","Insurance Mastery"],["Demand can change faster than capacity.","Nhu cầu có thể đổi nhanh hơn năng lực cung ứng.","Insurance Mastery"],["Follow the goods, then read the cover.","Hãy theo hành trình hàng hóa rồi đọc phạm vi bảo hiểm.","Insurance Mastery"],["Ask what success looks like after a loss.","Hãy hỏi sau tổn thất, thế nào mới được coi là phục hồi.","Insurance Mastery"],["A headline is an invitation to read further.","Tiêu đề là lời mời đọc sâu hơn.","Insurance Mastery"],["Check the roof on a sunny day.","Hãy kiểm tra mái nhà vào ngày nắng.","Insurance Mastery"],["A reinsurer’s promise has a credit risk.","Cam kết của nhà tái bảo hiểm đi kèm rủi ro tín dụng.","Insurance Mastery"],["Cargo needs protection at rest as well as in motion.","Hàng hóa cần được bảo vệ cả lúc lưu kho lẫn khi di chuyển.","Insurance Mastery"],["Water follows gravity, not property lines.","Nước chảy theo trọng lực, bất kể ranh giới tài sản.","Insurance Mastery"],["The clock can change the size of an event.","Cách tính giờ có thể thay đổi quy mô một sự kiện.","Insurance Mastery"],["A seal number can resolve a mystery.","Số niêm phong có thể giúp giải đáp một bí ẩn.","Insurance Mastery"],["Put the emergency number where panic can find it.","Hãy đặt số khẩn cấp ở nơi người đang hoảng cũng tìm thấy.","Insurance Mastery"],["Ask where the next layer begins.","Hãy hỏi lớp bảo vệ tiếp theo bắt đầu ở đâu.","Insurance Mastery"],["A safe route changes with the season.","Tuyến đường an toàn thay đổi theo mùa.","Insurance Mastery"],["A spare part can save a season.","Một phụ tùng dự phòng có thể cứu cả mùa sản xuất.","Insurance Mastery"],["Different policies may share one earthquake.","Nhiều đơn khác nhau có thể cùng chịu một trận động đất.","Insurance Mastery"],["A delay at sea can empty a shelf on land.","Chậm trễ ngoài biển có thể làm trống kệ hàng trên bờ.","Insurance Mastery"],["Ask which valve stops the flow.","Hãy hỏi van nào có thể ngắt dòng chảy.","Insurance Mastery"],["Past losses need today’s prices.","Tổn thất quá khứ cần được tính theo mặt bằng giá hiện nay.","Insurance Mastery"],["A loading bay is a meeting place for risks.","Bến xếp dỡ là nơi nhiều rủi ro gặp nhau.","Insurance Mastery"],["A budget is a list of choices.","Ngân sách là danh sách những lựa chọn.","Insurance Mastery"],["A well-placed limit can protect a whole year.","Hạn mức đặt đúng chỗ có thể bảo vệ thành quả cả năm.","Insurance Mastery"],["Data has a recovery time too.","Dữ liệu cũng cần thời gian phục hồi.","Insurance Mastery"],["Growth needs room for mistakes.","Tăng trưởng cần chừa chỗ cho sai sót.","Insurance Mastery"],["Review the names when life changes.","Khi cuộc sống thay đổi, hãy xem lại tên người thụ hưởng.","Insurance Mastery"],["Test the phone tree with the network down.","Hãy thử chuỗi liên lạc khi mạng bị ngắt.","Insurance Mastery"],["Small fees grow with the years.","Phí nhỏ tích lại thành khoản lớn qua năm tháng.","Insurance Mastery"],["A guarantee is worth reading slowly.","Cam kết bảo đảm đáng để đọc thật chậm.","Insurance Mastery"],["Collect only the data you can protect.","Chỉ thu thập dữ liệu mà bạn có thể bảo vệ.","Insurance Mastery"],["Put a price on waiting.","Hãy tính chi phí của việc chờ đợi.","Insurance Mastery"],["A child’s future has a timetable.","Tương lai của trẻ có những mốc thời gian riêng.","Insurance Mastery"],["A recovery plan needs an offline copy.","Kế hoạch phục hồi cần một bản lưu ngoại tuyến.","Insurance Mastery"],["Inflation works the night shift.","Lạm phát vẫn làm việc khi ta ngủ.","Insurance Mastery"],["A familiar hospital may be outside the network.","Bệnh viện quen thuộc có thể nằm ngoài mạng lưới bảo lãnh.","Insurance Mastery"],["A small update deserves a way back.","Thay đổi nhỏ cũng cần cách quay về trạng thái cũ.","Insurance Mastery"],["Count maintenance before counting savings.","Hãy tính phí bảo trì trước khi tính tiền tiết kiệm.","Insurance Mastery"],["Let your family know where the policy is.","Hãy cho gia đình biết hợp đồng cất ở đâu.","Insurance Mastery"],["Use a new term in a question today.","Hôm nay hãy dùng từ mới để đặt một câu hỏi.","Insurance Mastery"],["Price the promise in tomorrow’s money.","Hãy định giá cam kết theo giá trị tiền trong tương lai.","Insurance Mastery"],["A longer life changes the arithmetic.","Sống lâu hơn làm thay đổi bài toán tài chính.","Insurance Mastery"],["A mistake remembered is a lesson retained.","Nhớ được lỗi sai là giữ được bài học.","Insurance Mastery"],["A straight line can hide a rough year.","Một đường thẳng có thể che đi cả năm biến động.","Insurance Mastery"],["Read the word after “unless”.","Hãy đọc kỹ phần sau cụm “trừ khi”.","Insurance Mastery"],["Understanding grows when you explain your reasoning.","Bạn hiểu sâu hơn khi giải thích cách mình suy luận.","Insurance Mastery"],["The average customer may not exist.","Có thể chẳng có khách hàng nào giống hệt mức trung bình.","Insurance Mastery"],["A blank box invites two interpretations.","Ô bỏ trống dễ khiến mỗi bên hiểu một cách.","Insurance Mastery"],["Lost time is never found again.","Thời gian đã mất không bao giờ lấy lại được.","Benjamin Franklin"],["Count events and count their cost separately.","Hãy đếm sự cố và tính thiệt hại riêng biệt.","Insurance Mastery"],["Name the parties before describing their duties.","Xác định các bên trước khi mô tả nghĩa vụ.","Insurance Mastery"],["A stitch in time saves nine.","Xử lý sớm một việc nhỏ sẽ tránh được nhiều việc về sau.","Tục ngữ Anh"],["Name the uncertainty in your estimate.","Hãy chỉ rõ điều còn bất định trong ước tính.","Insurance Mastery"],["A verbal shortcut can create a written problem.","Nói tắt có thể gây rắc rối khi lập văn bản.","Insurance Mastery"],["Time is money.","Thời gian là tiền bạc.","Tục ngữ Anh"],["The unit belongs beside the number.","Đơn vị cần đứng ngay cạnh con số.","Insurance Mastery"],["Test the wording in both languages.","Hãy thử áp dụng điều khoản ở cả hai ngôn ngữ.","Insurance Mastery"],["A penny saved is a penny earned.","Tiết kiệm được một đồng là kiếm thêm một đồng.","Tục ngữ Anh"],["Measure what you can change.","Hãy đo những gì bạn có thể thay đổi.","Insurance Mastery"],["If two dates matter, label both.","Nếu cả hai ngày đều quan trọng, hãy ghi rõ ý nghĩa từng ngày.","Insurance Mastery"],["Many hands make light work.","Nhiều người chung sức thì việc nhẹ đi.","Tục ngữ Anh"],["A photograph needs a date and a place.","Một bức ảnh cần có ngày và địa điểm.","Insurance Mastery"],["A team learns from the errors it can discuss.","Tập thể học được từ những lỗi có thể cùng bàn luận.","Insurance Mastery"],["There is no smoke without fire.","Không có lửa sao có khói.","Tục ngữ Anh"],["A clear timeline can settle a long argument.","Mốc thời gian rõ ràng có thể khép lại tranh cãi kéo dài.","Insurance Mastery"],["Invite the quietest person to speak.","Hãy mời người ít nói nhất lên tiếng.","Insurance Mastery"],["A chain is only as strong as its weakest link.","Độ bền của dây xích tùy vào mắt xích yếu nhất.","Tục ngữ Anh"],["Ask what can still be saved.","Hãy hỏi xem còn cứu được những gì.","Insurance Mastery"],["A handover needs time for questions.","Bàn giao cần dành thời gian để hỏi đáp.","Insurance Mastery"],["The proof of the pudding is in the eating.","Muốn biết tốt xấu phải thử trong thực tế.","Tục ngữ Anh"],["Silence makes a waiting room larger.","Sự im lặng khiến thời gian chờ như dài thêm.","Insurance Mastery"],["The night shift sees different risks.","Ca đêm nhìn thấy những rủi ro khác.","Insurance Mastery"],["Still waters run deep.","Nước lặng thường sâu.","Tục ngữ Anh"],["A witness remembers details a form may miss.","Nhân chứng có thể nhớ điều biểu mẫu không hỏi.","Insurance Mastery"],["A target can change what people report.","Chỉ tiêu có thể thay đổi cách người ta báo cáo.","Insurance Mastery"],["Waste not, want not.","Biết tiết kiệm thì đỡ thiếu thốn.","Tục ngữ Anh"],["Keep a record of the promises you make.","Hãy ghi lại những gì mình đã hứa.","Insurance Mastery"],["A second pair of eyes can save a contract.","Thêm một người rà soát có thể cứu cả hợp đồng.","Insurance Mastery"],["Read the exceptions twice.","Hãy đọc ngoại lệ hai lần.","Insurance Mastery"],["Compare the wording before the premiums.","So điều khoản trước khi so phí.","Insurance Mastery"],["Read yesterday’s incident report before tomorrow’s shift.","Hãy đọc báo cáo sự cố hôm qua trước ca làm ngày mai.","Insurance Mastery"],["A signature deserves a conversation.","Trước chữ ký nên có một cuộc trò chuyện.","Insurance Mastery"],["A client’s silence is a poor measure of understanding.","Khách hàng im lặng chưa chắc đã hiểu.","Insurance Mastery"],["Losses cross borders faster than regulations.","Tổn thất lan qua biên giới nhanh hơn quy định.","Insurance Mastery"],["A claim puts every word to work.","Khi có tổn thất, từng chữ trong hợp đồng đều có việc để làm.","Insurance Mastery"],["A deadline can change the balance of a negotiation.","Hạn chót có thể thay đổi thế đàm phán.","Insurance Mastery"],["A global average can miss a local crisis.","Bình quân toàn cầu có thể che khuất khủng hoảng địa phương.","Insurance Mastery"],["Clarity is a service.","Giải thích rõ ràng cũng là phục vụ khách hàng.","Insurance Mastery"],["The buyer knows where the business hurts.","Người mua hiểu doanh nghiệp mình dễ tổn thương ở đâu.","Insurance Mastery"],["A prediction is easier to judge with a date.","Dự báo có mốc thời gian dễ đánh giá hơn.","Insurance Mastery"],["A small clause can carry a large loss.","Một điều khoản ngắn có thể quyết định cả khoản bồi thường lớn.","Insurance Mastery"],["Explain the gap before offering the extension.","Hãy chỉ ra phần còn thiếu trước khi đề xuất mở rộng.","Insurance Mastery"],["Ask whether growth came from price or volume.","Hãy hỏi tăng trưởng đến từ giá hay sản lượng.","Insurance Mastery"],["A discount has a reason. Find it.","Giảm giá luôn có lý do. Hãy tìm hiểu.","Insurance Mastery"],["Describe the worst day in plain language.","Hãy mô tả ngày tồi tệ nhất bằng lời dễ hiểu.","Insurance Mastery"],["A record loss deserves an inflation check.","Khi nghe tổn thất kỷ lục, hãy kiểm tra yếu tố lạm phát.","Insurance Mastery"],["Ask who owns the goods at each stop.","Ở mỗi điểm dừng, hãy hỏi ai sở hữu hàng hóa.","Insurance Mastery"],["Reinsurance starts with a question of scale.","Tái bảo hiểm bắt đầu từ câu hỏi về quy mô.","Insurance Mastery"],["A market turns one renewal at a time.","Thị trường đổi chiều qua từng kỳ tái tục.","Insurance Mastery"],["A fence is only as useful as its gate.","Hàng rào có ích đến đâu còn tùy vào cánh cổng.","Insurance Mastery"],["Trace a loss from the ground up.","Hãy lần theo tổn thất từ đồng thiệt hại đầu tiên.","Insurance Mastery"],["A container hides its contents from the weather and the inspector.","Container che hàng khỏi mưa nắng và cả tầm mắt giám định viên.","Insurance Mastery"],["Measure the distance to help.","Hãy đo khoảng cách đến nơi có thể ứng cứu.","Insurance Mastery"],["Test a year with two catastrophes.","Hãy thử kịch bản một năm có hai thảm họa.","Insurance Mastery"],["Good packaging is an investment in arrival.","Đóng gói tốt là đầu tư để hàng đến nơi an toàn.","Insurance Mastery"],["Every exit needs a clear path.","Mọi lối thoát đều cần đường đi thông thoáng.","Insurance Mastery"],["A strong partner matters on settlement day.","Năng lực đối tác thể hiện rõ vào ngày thanh toán.","Insurance Mastery"],["Ask where the cargo waits overnight.","Hãy hỏi hàng hóa nghỉ đêm ở đâu.","Insurance Mastery"],["A backup needs a rehearsal.","Phương án dự phòng cũng cần diễn tập.","Insurance Mastery"],["A soft market rewards a good memory.","Trong thị trường phí thấp, nhớ bài học cũ là một lợi thế.","Insurance Mastery"],["A voyage begins before the vessel sails.","Hành trình bắt đầu trước khi tàu rời bến.","Insurance Mastery"],["Safety travels at the speed of training.","An toàn lan tỏa nhanh đến đâu tùy vào việc đào tạo.","Insurance Mastery"],["The tail deserves its own scenario.","Phần đuôi phân phối cần một kịch bản riêng.","Insurance Mastery"],["A clear label can prevent a costly detour.","Nhãn rõ ràng có thể tránh một chuyến đi vòng tốn kém.","Insurance Mastery"],["Cash gives a decision time to mature.","Tiền mặt cho ta thời gian cân nhắc quyết định.","Insurance Mastery"],["Read the treaty through the eyes of a claims team.","Hãy đọc hợp đồng tái bảo hiểm từ góc nhìn của bộ phận bồi thường.","Insurance Mastery"],["A backup earns its name when it restores.","Bản sao lưu chứng tỏ giá trị khi khôi phục được dữ liệu.","Insurance Mastery"],["A busy shop can still run out of cash.","Cửa hàng đông khách vẫn có thể cạn tiền.","Insurance Mastery"],["An old address can delay good news.","Địa chỉ cũ có thể khiến tin vui đến muộn.","Insurance Mastery"],["A digital outage can stop a physical machine.","Sự cố hệ thống số có thể làm máy móc ngừng chạy.","Insurance Mastery"],["The cheapest loan can have the hardest terms.","Khoản vay rẻ nhất có thể có điều kiện ngặt nghèo nhất.","Insurance Mastery"],["A projection is a possible future.","Minh họa dự phóng là một tương lai có thể xảy ra.","Insurance Mastery"],["Privacy starts with the first question.","Quyền riêng tư cần được tôn trọng từ câu hỏi đầu tiên.","Insurance Mastery"],["A dollar today can meet a bill today.","Đồng tiền có hôm nay trả được hóa đơn hôm nay.","Insurance Mastery"],["A medical bill can arrive after the savings are gone.","Hóa đơn viện phí có thể đến khi tiền tiết kiệm đã cạn.","Insurance Mastery"],["A good log gives time a voice.","Nhật ký tốt giúp kể lại diễn biến theo thời gian.","Insurance Mastery"],["Rebuilding costs change while buildings stand still.","Tòa nhà vẫn đó, chi phí xây lại đã khác.","Insurance Mastery"],["A diagnosis and a definition can differ.","Chẩn đoán y khoa có thể khác định nghĩa trong hợp đồng.","Insurance Mastery"],["Automation repeats mistakes at scale.","Tự động hóa có thể nhân rộng sai sót.","Insurance Mastery"],["An idle machine still costs money.","Máy nằm im vẫn tốn tiền.","Insurance Mastery"],["Debt has a life of its own.","Khoản nợ có thể tồn tại lâu hơn người vay.","Insurance Mastery"],["A doubtful translation deserves a second source.","Bản dịch còn nghi vấn cần thêm nguồn đối chiếu.","Insurance Mastery"],["Before averaging, look at the extremes.","Trước khi lấy trung bình, hãy xem hai đầu cực trị.","Insurance Mastery"],["Protect the person who keeps the household running.","Hãy bảo vệ người quán xuyến gia đình.","Insurance Mastery"],["An example gives a definition a home.","Ví dụ cho định nghĩa một bối cảnh cụ thể.","Insurance Mastery"],["Precision is easy to print.","In ra nhiều chữ số chính xác thì dễ.","Insurance Mastery"],["A comma can change who pays.","Một dấu phẩy có thể thay đổi người phải trả tiền.","Insurance Mastery"],["An ounce of prevention is worth a pound of cure.","Phòng bệnh hơn chữa bệnh.","Benjamin Franklin"],["A sample carries the marks of its selection.","Mẫu dữ liệu mang dấu vết của cách chọn mẫu.","Insurance Mastery"],["Read the schedule beside the wording.","Hãy đối chiếu bảng thông tin với quy tắc bảo hiểm.","Insurance Mastery"],["Do not put all your eggs in one basket.","Đừng bỏ tất cả trứng vào một giỏ.","Tục ngữ Anh"],["A rare event can fill the ledger.","Một sự kiện hiếm gặp có thể chiếm cả sổ chi phí.","Insurance Mastery"],["Small print deserves a large conversation.","Chữ càng nhỏ càng đáng bàn kỹ.","Insurance Mastery"]]'),ki=JSON.parse('[["Hòa vốn có đồng nghĩa không có rủi ro?","Một trò chơi có 50% cơ hội lãi 1 triệu và 50% khả năng lỗ 1 triệu có kỳ vọng bằng 0 nhưng kết quả từng lần vẫn biến động."],["Bảo hiểm mạng có thể bảo vệ cả hai phía.","Chi phí khôi phục dữ liệu của doanh nghiệp thuộc phần tổn thất trực tiếp. Trách nhiệm do làm lộ dữ liệu khách hàng thuộc phần bên thứ ba."],["NAIC ra đời từ thế kỷ XIX.","Hiệp hội các cơ quan quản lý bảo hiểm Hoa Kỳ được thành lập năm 1871 để phối hợp quản lý giữa các bang."],["Bảo hiểm nhóm có thể gắn với việc làm.","Khi nghỉ việc, cần kiểm tra ngày chấm dứt quyền lợi và lựa chọn chuyển đổi sang đơn cá nhân nếu có."],["Có thể thu xếp tái riêng cho một nhà máy?","Facultative reinsurance — hai bên tự quyết định chào và nhận tái bảo hiểm cho từng rủi ro riêng lẻ."],["Tỷ lệ kết hợp được tính thế nào?","Cộng tỷ lệ tổn thất và tỷ lệ chi phí. Ví dụ 68% cộng 29% cho tỷ lệ kết hợp 97%."],["Gia hạn báo cáo có kéo dài thời gian thực hiện công việc?","Điều khoản này thường cho thêm thời gian báo cáo khiếu nại về hành vi trước đó, không bảo vệ hành vi mới sau khi hết đơn."],["Vì sao bên nhượng có thể phải gánh thêm tổn thất?","Khoảng tổn thất bên nhượng tự chịu — khoảng tỷ lệ tổn thất mà bên nhượng tự chịu thêm một phần hoặc toàn bộ tổn thất."],["Giá trị kỳ vọng có thể không bao giờ xảy ra.","Nếu chỉ có hai khả năng mất 0 hoặc 100 triệu đồng, kỳ vọng có thể là 10 triệu dù chẳng có vụ nào đúng mức đó."],["Mất dữ liệu và rò rỉ dữ liệu khác nhau.","Tệp có thể bị xóa mà chưa bị đọc trộm. Ngược lại, tệp vẫn còn nguyên nhưng đã bị sao chép trái phép."],["Ai điều hành NAIC?","Thành viên quản lý gồm lãnh đạo cơ quan bảo hiểm của 50 bang, Đặc khu Columbia và 5 vùng lãnh thổ Mỹ."],["Ai đứng tên hợp đồng bảo hiểm nhóm?","Doanh nghiệp có thể là bên mua hợp đồng chung, còn từng nhân viên đủ điều kiện là người được bảo hiểm."],["Cách nào giúp thu xếp tái cho cả danh mục?","Treaty reinsurance — thỏa thuận nhận tái cho một nhóm rủi ro theo các điều kiện đã định trước."],["Tỷ lệ kết hợp trên 100% vẫn có thể có lãi?","Có. Kết quả đầu tư có thể bù lỗ nghiệp vụ, tùy các khoản thu và chi khác."],["Một thư đòi tiền có thể là khiếu nại?","Tùy định nghĩa claim, yêu cầu bồi thường bằng văn bản có thể đã đủ, không nhất thiết phải chờ đơn kiện."],["Một phần phí nhượng có thể được giữ lại để làm gì?","Khoản ký gửi phí bảo hiểm — khoản giữ lại từ phí nhượng để bảo đảm nghĩa vụ của nhà tái."],["Xác suất 1% mỗi năm có phải đúng 100 năm mới xảy ra?","Không. Biến cố vẫn có thể xảy ra hai năm liên tiếp. Chu kỳ lặp lại là một đại lượng thống kê."],["Gián đoạn hệ thống có luôn do tấn công mạng?","Lỗi cập nhật cũng có thể làm hệ thống ngừng hoạt động. Một số đơn tách lỗi hệ thống khỏi sự cố an ninh mạng."],["Động đất San Francisco năm 1906 tốn bao nhiêu?","Aon ước tính tổn thất được bảo hiểm là 235 triệu USD lúc đó, tương đương khoảng 8,5 tỷ USD năm 2024."],["Người thụ hưởng dự phòng có vai trò gì?","Nếu người thụ hưởng chính không thể nhận quyền lợi, người dự phòng có thể được xét theo chỉ định hợp lệ."],["Trong tái bảo hiểm, cedant là bên nào?","Bên nhượng tái bảo hiểm — doanh nghiệp chuyển giao rủi ro cho nhà tái bảo hiểm."],["Từ 80% lên 90% là tăng bao nhiêu?","Tỷ lệ tăng 10 điểm phần trăm. Nếu tính tương đối so với mức ban đầu, mức tăng là 12,5%."],["Thông báo tình huống khác thông báo khiếu nại.","Một số đơn cho báo sớm tình huống có thể dẫn đến khiếu nại. Cần nêu đủ thông tin theo yêu cầu."],["Khoản ký gửi nào bảo đảm cho bồi thường tồn đọng?","Khoản ký gửi dự phòng bồi thường — khoản ký gửi bảo đảm cho phần trách nhiệm bồi thường còn tồn đọng."],["Rủi ro 1% mỗi năm tích lũy ra sao?","Giả sử các năm độc lập và xác suất không đổi, khả năng xảy ra ít nhất một lần trong 30 năm là khoảng 26%."],["Thời gian chờ trong bảo hiểm gián đoạn mạng là gì?","Nếu đơn áp dụng khấu trừ thời gian 8 giờ, sự cố kéo dài 12 giờ có thể chỉ còn 4 giờ để tính thiệt hại."],["Vì sao giới bảo hiểm nhớ Northridge?","Trận động đất ngày 17/1/1994 ở California gây tổn thất được bảo hiểm ước tính 15,3 tỷ USD theo giá thời điểm đó."],["Quyền lợi thương tật có thể trả theo bảng tỷ lệ.","Nếu mức chi trả quy định là 30% của số tiền bảo hiểm 200 triệu đồng thì quyền lợi là 60 triệu đồng."],["Sum insured cho biết điều gì?","Số tiền bảo hiểm — số tiền các bên thỏa thuận làm căn cứ xác định quyền lợi hoặc giới hạn chi trả theo hợp đồng."],["Thu phí cả năm có được hưởng hết ngay không?","Nếu rủi ro phân bổ đều, sau 3 tháng của đơn 12 tháng có phí 12 triệu đồng, phần phí được hưởng là 3 triệu đồng."],["Người được bảo hiểm bổ sung được bảo vệ đến đâu?","Quyền lợi của additional insured có thể chỉ giới hạn ở trách nhiệm phát sinh từ công việc cụ thể của bên được bảo hiểm chính."],["Chuyển danh mục phí là chuyển phần nào?","Chuyển giao danh mục phí bảo hiểm — chuyển phần phí tương ứng thời gian bảo hiểm chưa hết cùng trách nhiệm liên quan."],["Bảo hiểm tử kỳ có luôn hoàn tiền khi đáo hạn?","Loại tử kỳ thuần túy thường chỉ trả khi người được bảo hiểm tử vong trong thời hạn và đáp ứng điều kiện. Hoàn phí cần có thỏa thuận riêng."],["Nhà cung cấp đám mây gặp sự cố có thể ảnh hưởng nhiều đơn.","Nhiều doanh nghiệp dùng chung một dịch vụ có thể cùng ngừng hoạt động. Đây là một dạng tích tụ rủi ro mạng."],["Loma Prieta chưa chạm mốc một tỷ USD năm 1989.","Aon ước tính tổn thất được bảo hiểm 960 triệu USD. Quy theo giá năm 2024, con số vượt 2,4 tỷ USD."],["Không làm được nghề cũ có phải mất mọi khả năng lao động?","Tiêu chí không thể làm nghề hiện tại và không thể làm bất kỳ nghề phù hợp nào là hai cách định nghĩa khác nhau."],["Môi giới bảo hiểm làm công việc gì?","Môi giới bảo hiểm — bên trung gian giúp khách hàng tìm kiếm và thu xếp bảo hiểm."],["Phí chưa được hưởng nằm ở đâu?","Phần phí ứng với thời gian bảo hiểm còn lại gắn với nghĩa vụ bảo hiểm tương lai. Theo cách tính truyền thống, đó là cơ sở lập dự phòng phí."],["Giấy chứng nhận có tự sửa hợp đồng không?","Giấy chứng nhận thường xác nhận bảo hiểm đang có. Muốn thay đổi quyền lợi cần kiểm tra đơn hoặc văn bản sửa đổi hợp lệ."],["Tổn thất cũ có thể được chuyển giao?","Chuyển giao danh mục tổn thất — chuyển trách nhiệm đối với tổn thất đã xảy ra nhưng chưa giải quyết hết."],["Bảo hiểm trọn đời khác tử kỳ ở đâu?","Bảo hiểm trọn đời hướng đến bảo vệ suốt đời nếu hợp đồng được duy trì. Tử kỳ chỉ bảo vệ trong thời gian xác định."],["Mất tiền do email giả mạo có chắc thuộc đơn mạng?","Một số đơn xử lý lừa đảo chuyển tiền ở phần tội phạm hoặc điều khoản riêng, với hạn mức và yêu cầu xác minh cụ thể."],["Động đất lớn của Mỹ có xảy ra ngoài California?","Có. Trận Nisqually ở bang Washington năm 2001 gây tổn thất được bảo hiểm ước tính 315 triệu USD lúc đó."],["Đơn vị quỹ cho biết gì?","Với 2.000 đơn vị quỹ có giá 15.000 đồng mỗi đơn vị, giá trị tương ứng là 30 triệu đồng trước điều chỉnh."],["Hết hạn đơn mà muốn tiếp tục bảo hiểm thì sao?","Tái tục bảo hiểm — việc tiếp tục bảo hiểm cho kỳ mới theo các điều kiện được chấp thuận."],["Tần suất bồi thường có thể trên 100%?","Có. Nếu 100 xe được bảo hiểm cả năm phát sinh 120 vụ, bình quân là 1,2 vụ trên mỗi xe-năm."],["Bảo hiểm vượt mức có thể phụ thuộc vào lớp cơ sở.","Đơn excess thường quy định lớp bảo hiểm bên dưới và điều kiện để được coi là đã dùng hết lớp đó."],["Bảng kê tái bảo hiểm thường ghi những gì?","Bảng thanh toán tái bảo hiểm — các bảng kê phí, hoa hồng, bồi thường và số dư giữa hai bên."],["Quyền lợi sinh kỳ trả khi nào?","Điều kiện cốt lõi là người được bảo hiểm còn sống đến thời điểm thỏa thuận trong hợp đồng."],["Khôi phục dữ liệu và điều tra sự cố là hai loại chi phí.","Khôi phục giúp hoạt động trở lại. Điều tra kỹ thuật giúp xác định nguyên nhân, thời điểm và phạm vi ảnh hưởng."],["Một thảm họa có thể mang hai tên hiểm họa.","Aon ghi chung động đất và sóng thần Tōhoku ngày 11/3/2011 ở Nhật Bản với tổn thất được bảo hiểm khoảng 35 tỷ USD năm đó."],["Minh họa lãi suất cao có phải cam kết?","Cần phân biệt phần bảo đảm và phần minh họa. Kịch bản đầu tư giả định có thể khác kết quả thực tế."],["Vì sao hợp đồng đã có hiệu lực mà một quyền lợi vẫn phải chờ?","Thời gian chờ — khoảng thời gian phải qua trước khi một quyền lợi cụ thể có hiệu lực."],["Mức độ tổn thất bình quân tính ra sao?","Nếu 8 vụ có tổng thiệt hại 400 triệu đồng, mức bình quân là 50 triệu đồng mỗi vụ."],["Bảo hiểm umbrella có gì đặc biệt?","Ngoài hạn mức bổ sung, một số đơn umbrella còn nhận một số rủi ro lớp cơ sở không bảo vệ, kèm mức tự chịu riêng."],["Làm sao xác định bên nào phải trả tiền khi quyết toán?","Bảng kê tài khoản — bảng tổng hợp ghi nợ và ghi có để xác định số tiền cần thanh toán trong kỳ."],["Bảo hiểm hỗn hợp kết hợp gì?","Sản phẩm kết hợp quyền lợi tử vong trong thời hạn với quyền lợi sống đến đáo hạn theo điều kiện hợp đồng."],["RTO trả lời câu hỏi nào?","Recovery Time Objective là mục tiêu thời gian đưa dịch vụ trở lại sau gián đoạn."],["Thảm họa nào ở châu Á nằm trong ba vụ đắt nhất?","Theo Aon, Tōhoku đứng thứ ba thế giới về tổn thất thiên tai được bảo hiểm giai đoạn 1900–2025, tính theo giá năm 2025."],["Ai chịu rủi ro đầu tư trong bảo hiểm liên kết đơn vị?","Bên mua chịu biến động giá trị của các quỹ đã chọn. Quyền lợi bảo hiểm được xác định riêng theo hợp đồng."],["Sau bồi thường, ai có thể đòi bên gây thiệt hại?","Subrogation — sau khi bồi thường, doanh nghiệp bảo hiểm có thể thay người được bảo hiểm đòi bên có trách nhiệm hoàn trả trong phạm vi được phép."],["Phí thuần có thể ước tính bằng hai đại lượng.","Tần suất 0,1 vụ mỗi năm nhân mức tổn thất bình quân 20 triệu đồng cho chi phí kỳ vọng 2 triệu đồng mỗi năm."],["Tự chịu đầu tiên có giống khấu trừ?","Với self-insured retention, người được bảo hiểm có thể phải tự xử lý và trả phần đầu trước khi nhà bảo hiểm tham gia."],["Mức ưu tiên được áp dụng ra sao trong per-risk XL?","Per-risk excess of loss — áp dụng mức ưu tiên riêng cho từng rủi ro theo định nghĩa hợp đồng."],["Niên kim đảo chiều dòng tiền ra sao?","Người tham gia đóng một lần hoặc nhiều lần để nhận chuỗi khoản chi trả định kỳ theo thỏa thuận."],["RPO khác RTO thế nào?","Recovery Point Objective xác định mốc dữ liệu cần phục hồi, thể hiện lượng dữ liệu có thể chấp nhận mất theo thời gian."],["Bão Katrina gây bao nhiêu tổn thất được bảo hiểm?","Aon ước tính khoảng 65 tỷ USD năm 2005, gồm cả bảo hiểm tư nhân và các chương trình do chính phủ hỗ trợ."],["Đơn mọi rủi ro có bảo hiểm mọi thứ?","Vẫn phải xét tài sản, địa điểm, thời hạn, loại tổn thất và các điều khoản loại trừ."],["Tài sản hư hỏng vẫn còn giá trị?","Tài sản thu hồi — phần tài sản còn giá trị sau khi bị tổn thất."],["Nhiều vụ hơn chưa chắc làm tổng thiệt hại tăng.","Nếu số vụ tăng 20% còn chi phí bình quân giảm 20%, tổng chi phí bằng 96% ban đầu."],["Trách nhiệm chéo xét các bên cùng đơn ra sao?","Điều khoản cross liability có thể xét trách nhiệm giữa các bên được bảo hiểm như có đơn riêng, nhưng vẫn dùng hạn mức chung."],["Nhiều đơn cùng chịu một trận bão thì tính per-event XL thế nào?","Per-event excess of loss — cộng tổn thất thuộc cùng một sự kiện trước khi trừ mức ưu tiên."],["Niên kim trả ngay có trả hết một lần?","Chữ “ngay” chỉ việc bắt đầu chuỗi chi trả sớm sau khi mua. Tiền vẫn được trả theo kỳ."],["Có bản sao lưu đã đủ chứng minh khả năng phục hồi?","Cần thử khôi phục để biết dữ liệu có sử dụng được và thời gian thực tế có đáp ứng mục tiêu hay không."],["Riêng bảo hiểm lũ đã chi bao nhiêu cho Katrina?","Chương trình bảo hiểm lũ quốc gia Mỹ (NFIP) ghi nhận khoảng 168.200 hồ sơ được trả, tổng cộng 16,33 tỷ USD năm 2005."],["Đơn liệt kê hiểm họa khác gì?","Nguyên nhân gây thiệt hại phải thuộc danh sách hiểm họa được nhận bảo hiểm và thỏa các điều kiện khác."],["Tổn thất chưa thanh toán được tính đến ra sao?","Dự phòng — khoản ước tính cho nghĩa vụ bảo hiểm phải thực hiện, chẳng hạn các khoản bồi thường chưa thanh toán."],["Tại sao hai xe chỉ tạo ra một xe-năm?","Hai xe cùng tham gia bảo hiểm 6 tháng tạo ra tổng thời gian phơi nhiễm bằng một xe tham gia 12 tháng."],["Từ bỏ thế quyền có lợi cho ai?","Điều khoản này có thể hạn chế việc doanh nghiệp bảo hiểm truy đòi một bên được nêu tên sau khi đã bồi thường."],["Cat XL bảo vệ trước loại tổn thất nào?","Tái bảo hiểm vượt mức tổn thất thảm họa — bảo vệ phần tổn thất tích tụ do một sự kiện thảm họa vượt mức ưu tiên."],["Niên kim hoãn lại dành thời gian cho việc gì?","Có một giai đoạn chờ hoặc tích lũy trước khi các khoản chi trả định kỳ bắt đầu."],["Một sự cố suýt xảy ra có đáng ghi nhận?","Near miss chưa gây thiệt hại thực tế nhưng có thể cho thấy điểm yếu trước khi sự cố tương tự gây hậu quả nghiêm trọng."],["Sandy và Harvey có cùng mức tổn thất?","Theo Aon, mỗi cơn gây khoảng 30 tỷ USD tổn thất được bảo hiểm tại Mỹ theo giá lúc xảy ra, nhưng hai cơn cách nhau 5 năm."],["Giá xây lại nhà khác giá mua nhà.","Giá mua có thể gồm đất và lợi thế vị trí. Chi phí tái xây dựng chủ yếu xét công trình và chi phí liên quan."],["Trong tái tỷ lệ, phí và tổn thất chia thế nào?","Proportional reinsurance — hai bên chia phí và tổn thất theo cùng tỷ lệ đã thỏa thuận cho từng rủi ro."],["Phí tăng dù tỷ lệ phí giảm?","Giá trị bảo hiểm tăng từ 1 lên 2 tỷ đồng trong khi tỷ lệ phí giảm từ 0,2% xuống 0,15%. Phí vẫn tăng từ 2 lên 3 triệu đồng."],["Giải quyết ngoài tòa có cần hỏi nhà bảo hiểm?","Nhiều đơn trách nhiệm yêu cầu chấp thuận trước khi thừa nhận trách nhiệm hoặc tự thỏa thuận bồi thường với bên thứ ba."],["Nhiều vụ nhỏ có thể cùng kích hoạt aggregate XL?","Tái bảo hiểm vượt tổng mức tổn thất — bảo vệ phần tổng tổn thất trong kỳ vượt ngưỡng tiền đã định."],["Rủi ro sống lâu là gì?","Với người về hưu, đó là khả năng sống lâu hơn thời gian mà nguồn tiền tích lũy đủ trang trải."],["Rủi ro vốn có và rủi ro còn lại khác nhau.","Rủi ro vốn có được xét trước biện pháp kiểm soát. Rủi ro còn lại được đánh giá sau khi các biện pháp đã áp dụng."],["Cơn nào có ít hồ sơ hơn mà tổng chi trả cao hơn?","NFIP chi khoảng 9,02 tỷ USD cho Harvey với 77.100 hồ sơ, so với 8,97 tỷ cho Sandy với 132.800 hồ sơ, theo giá từng năm."],["Giá trị thay thế có trừ hao mòn?","Cơ sở thay thế mới thường không trừ khấu hao nếu đáp ứng điều kiện thay thế, nhưng vẫn chịu hạn mức và quy định của đơn."],["Trong tái bắt buộc, hai bên được chọn từng rủi ro không?","Obligatory reinsurance — hai bên phải nhượng và nhận các rủi ro thuộc phạm vi đã cam kết."],["Một phần nghìn khác một phần trăm thế nào?","Với số tiền bảo hiểm 10 tỷ đồng, phí 1‰ là 10 triệu đồng, còn phí 1% là 100 triệu đồng."],["Bảo lãnh thực hiện hợp đồng thường có ba bên.","Bên có nghĩa vụ, bên nhận bảo lãnh và bên bảo lãnh có vai trò khác nhau. Bên bảo lãnh có thể được quyền yêu cầu hoàn trả."],["Stop loss bảo vệ kết quả cả danh mục ra sao?","Tái bảo hiểm vượt tỷ lệ tổn thất — bảo vệ kết quả danh mục khi tổng tổn thất vượt ngưỡng, thường tính theo tỷ lệ phí."],["Tuổi bảo hiểm có thể khác tuổi tròn.","Một số sản phẩm tính tuổi theo ngày sinh nhật gần nhất, số khác tính theo sinh nhật đã qua. Cần xem định nghĩa của từng đơn."],["Phòng ngừa và giảm nhẹ khác nhau ở đâu?","Kiểm tra dây dẫn có thể giảm khả năng cháy. Hệ thống phun nước giúp hạn chế mức thiệt hại khi cháy đã xảy ra."],["Ba cơn bão lớn cùng đến trong năm 2017.","Harvey, Irma và Maria đều nằm trong 10 cơn gây tổn thất được bảo hiểm cao nhất ở Mỹ theo bảng Aon quy về giá năm 2025."],["ACV khác chi phí thay mới thế nào?","Một cách xác định giá trị tiền mặt thực tế là lấy chi phí thay mới trừ khấu hao. Cách áp dụng còn tùy hợp đồng và pháp luật."],["Fac-oblig cho bên nào quyền lựa chọn?","Facultative obligatory reinsurance — bên nhượng được chọn rủi ro để nhượng, bên nhận phải nhận nếu đủ điều kiện."],["Một điểm cơ bản lớn bao nhiêu?","100 điểm cơ bản bằng 1 điểm phần trăm. Tỷ lệ phí từ 0,30% lên 0,35% là tăng 5 điểm cơ bản."],["Bảo hiểm thân tàu có bảo vệ hàng của chủ hàng?","Thân tàu và hàng hóa là hai đối tượng khác nhau. Chủ hàng cần kiểm tra bảo hiểm hàng hóa của mình."],["Subject premium income dùng để làm gì?","Doanh thu phí thuộc phạm vi hợp đồng — phần doanh thu phí được chọn làm cơ sở tính phí tái."],["Thời hạn đóng phí có thể ngắn hơn thời hạn bảo vệ.","Một hợp đồng có thể quy định đóng phí 10 năm nhưng bảo vệ 20 năm nếu đáp ứng các điều kiện duy trì."],["Né tránh rủi ro khác chuyển giao.","Dừng hẳn hoạt động nguy hiểm có thể loại bỏ phơi nhiễm từ hoạt động đó. Mua bảo hiểm chuyển giao một phần hậu quả tài chính."],["Bão Andrew năm 1992 và bài toán lạm phát.","Tổn thất được bảo hiểm tại Mỹ khoảng 16 tỷ USD khi xảy ra. Aon quy đổi thành gần 36,9 tỷ USD theo giá năm 2025."],["Máy cũ ngừng sản xuất thì định giá thế nào?","Khi không còn mẫu tương tự, cần kiểm tra hợp đồng có cho dùng thiết bị tương đương về chức năng hay không."],["Tỷ lệ nhượng trong quota share có đổi theo từng đơn?","Quota share treaty — một tỷ lệ nhượng cố định áp dụng cho mọi rủi ro đủ điều kiện."],["Tổn thất dưới mức khấu trừ thì sao?","Nếu khấu trừ tuyệt đối 5 triệu đồng mỗi vụ, thiệt hại thuộc phạm vi 3 triệu đồng sẽ do người được bảo hiểm tự chịu."],["P&I bảo vệ phần nào của chủ tàu?","Protection and Indemnity thường bảo vệ trách nhiệm với bên thứ ba như thương tật thuyền viên hoặc ô nhiễm, theo quy tắc hội."],["Vì sao cần đọc kỹ định nghĩa GNPI?","Gross net premium income — phí gốc thuộc phạm vi sau các khoản giảm trừ cụ thể ghi trong hợp đồng."],["Phí đóng một lần có nghĩa chỉ bảo vệ một năm?","Không. Phương thức đóng phí cho biết lịch thanh toán, còn thời hạn bảo hiểm quy định thời gian được bảo vệ."],["Giữ lại rủi ro có thể là chủ động.","Doanh nghiệp có thể tự tài trợ những tổn thất nhỏ, thường xuyên và mua bảo hiểm cho phần vượt khả năng chịu đựng."],["Bão Ian gây tổn thất ở quy mô nào?","Ước tính 54 tỷ USD tổn thất được bảo hiểm tại Mỹ năm 2022. Đây là số liệu bảo hiểm, không bao gồm mọi thiệt hại kinh tế."],["Cải tạo có thể làm tăng số tiền cần bảo hiểm.","Thêm tầng hoặc lắp hệ thống mới làm thay đổi chi phí xây lại. Hạn mức cũ có thể không còn đủ."],["Vì sao hai đơn trong cùng hợp đồng mức dôi có tỷ lệ nhượng khác nhau?","Surplus treaty — tỷ lệ nhượng thay đổi theo phần số tiền bảo hiểm vượt mức giữ lại của từng rủi ro."],["Khấu trừ mỗi vụ khác khấu trừ cả năm.","Hai vụ 8 triệu đồng, khấu trừ 5 triệu mỗi vụ thì nhận tổng 6 triệu. Nếu chỉ khấu trừ 5 triệu cho cả năm, nhận 11 triệu khi đủ điều kiện."],["Hội P&I có thể hoạt động theo nguyên tắc tương hỗ.","Các thành viên cùng đóng góp để chia sẻ trách nhiệm phát sinh từ hoạt động khai thác tàu theo quy tắc của hội."],["EPI có phải doanh thu thực tế đã chốt?","Doanh thu phí ước tính — doanh thu phí ước tính cho kỳ tới, dùng khi chào và định phí."],["Phí đóng hằng tháng có luôn bằng phí năm chia 12?","Tổng phí có thể khác nhau theo định kỳ đóng phí và biểu phí của từng sản phẩm."],["Khẩu vị rủi ro khác sức chịu đựng tài chính.","Mức doanh nghiệp sẵn lòng chấp nhận có thể thấp hơn mức tối đa mà nguồn lực của họ cho phép."],["Một cơn bão có thể vượt nhiều thị trường.","Bảng toàn cầu của Aon tính cả Mỹ và vùng Caribe cho Irma năm 2017. Chỉ tính riêng Mỹ sẽ cho con số thấp hơn."],["Dọn đống đổ nát cũng là một khoản chi.","Sau cháy, chi phí tháo dỡ và vận chuyển phế thải có thể chịu hạn mức riêng hoặc nằm trong giới hạn chung."],["Khi nào dùng đến second surplus?","Mức dôi thứ hai — phần mức dôi tiếp theo khi đã dùng hết năng lực mức dôi thứ nhất."],["Mức khấu trừ 10% tối thiểu 2 triệu tính thế nào?","Nếu tính trên tổn thất 15 triệu đồng, 10% là 1,5 triệu. Vì có mức sàn nên khoản khấu trừ là 2 triệu đồng."],["Hàng nguyên vẹn vẫn có thể phải đóng góp tổn thất chung.","Nếu có hy sinh hoặc chi phí đặc biệt hợp lý để cứu hành trình khỏi hiểm nguy chung, các quyền lợi được cứu có thể phải đóng góp."],["Minimum and deposit premium có hai vai trò gì?","Phí tối thiểu và đặt cọc — phí nộp trước đồng thời là mức sàn khi tính lại phí cuối kỳ."],["Khoản phí đầu tiên có tự động bảo đảm mọi quyền lợi?","Cần xem điều kiện chấp nhận, thời điểm hiệu lực và thỏa thuận bảo hiểm tạm thời nếu có."],["Ma trận rủi ro có hai trục quen thuộc.","Một trục biểu diễn khả năng xảy ra, trục kia biểu diễn hậu quả. Cách chia mức cần phù hợp với mục tiêu đánh giá."],["Bão Ida cách Katrina bao lâu?","Hai cơn cách nhau 16 năm. Tổn thất được bảo hiểm tại Mỹ do Ida năm 2021 ước tính khoảng 36 tỷ USD theo giá khi đó."],["Nâng cấp theo quy chuẩn có được trả tự động?","Chi phí xây lại theo tiêu chuẩn mới có thể vượt chi phí khôi phục nguyên trạng. Cần xem điều khoản về quy chuẩn xây dựng."],["Số thành và mức dôi có thể kết hợp?","Hợp đồng tái bảo hiểm kết hợp — một hợp đồng kết hợp nhiều cơ chế nhượng, chẳng hạn số thành và mức dôi."],["Vượt mức miễn thường có thể được trả toàn bộ?","Với miễn thường không khấu trừ, nếu thiệt hại vượt ngưỡng thì không trừ ngưỡng này khỏi số tiền bồi thường."],["Ném hàng xuống biển có luôn là tổn thất chung?","Cần xem hành động có chủ ý, hợp lý và nhằm an toàn chung trước hiểm nguy thực sự hay không."],["Vì sao sau tổn thất có thể phải nộp thêm phí tái?","Phí tái lập mức trách nhiệm — phí để khôi phục phần hạn mức đã bị tổn thất sử dụng."],["Bảo hiểm tạm thời có thể giới hạn nguyên nhân nào?","Trong lúc xét hồ sơ, một số hợp đồng chỉ bảo vệ tử vong do tai nạn và giới hạn số tiền chi trả."],["Hai rủi ro cùng điểm có thể cần xử lý khác nhau.","Rủi ro hiếm nhưng thảm khốc có thể bằng điểm rủi ro nhỏ xảy ra thường xuyên. Nhu cầu vốn và biện pháp ứng phó vẫn khác."],["Bão nhiệt đới chưa thành hurricane vẫn có thể rất đắt.","NFIP đã chi khoảng 1,11 tỷ USD cho thiệt hại lũ do bão nhiệt đới Allison tháng 6/2001."],["Hư hại do khói có thể xa nơi bốc cháy.","Khói đi theo đường thông gió có thể làm bẩn hàng hóa ở phòng khác dù lửa không lan tới đó."],["Đọc con số năng lực hợp đồng cần lưu ý gì?","Treaty capacity — năng lực tối đa có thể thu xếp theo hợp đồng, cần xem có tính cả mức giữ lại hay không."],["Hạn mức mỗi vụ có thể cao hơn số tiền còn được nhận.","Nếu hạn mức năm 1 tỷ đồng đã dùng 850 triệu, phần còn lại chỉ 150 triệu dù hạn mức mỗi vụ là 300 triệu và không có tái lập."],["Tổn thất riêng khác tổn thất chung thế nào?","Tổn thất riêng gắn với quyền lợi bị thiệt hại và không được phân bổ cho cả hành trình theo cơ chế tổn thất chung."],["Tái lập miễn phí có đồng nghĩa với không giới hạn?","Free reinstatement — hạn mức được tái lập mà không thu thêm phí trong số lần cho phép."],["Thời gian cân nhắc dùng để làm gì?","Bên mua có thể xem lại hợp đồng đã nhận và thực hiện quyền từ chối tiếp tục trong thời hạn, theo điều kiện áp dụng."],["Kiểm soát phát hiện khác kiểm soát phòng ngừa.","Đối chiếu tài khoản giúp tìm sai lệch đã phát sinh. Phân quyền phê duyệt có thể chặn giao dịch sai từ trước."],["Lũ lớn không nhất thiết gắn với bão có tên.","Mưa bão và lũ ở Louisiana tháng 8/2016 khiến NFIP chi khoảng 2,52 tỷ USD theo giá năm đó."],["Nước chữa cháy cũng có thể gây tổn thất.","Khi giám định, cần ghi nhận riêng thiệt hại do lửa, khói và nước để xác định phạm vi và cách khắc phục."],["Gross retention được xác định ở bước nào?","Mức giữ lại gộp — phần doanh nghiệp dự kiến giữ trước khi áp dụng các bảo vệ tái bổ sung."],["Hạn mức phụ có cộng thêm vào hạn mức chính?","Nếu ghi rõ nằm trong hạn mức chung 1 tỷ đồng, hạn mức phụ 100 triệu không làm tổng bảo vệ tăng thành 1,1 tỷ đồng."],["Vì sao chủ hàng được yêu cầu bảo đảm trước khi nhận hàng?","Khi tuyên bố tổn thất chung, chủ tàu có thể đòi bảo đảm cho phần đóng góp trước khi giao hàng."],["Mẫu số khi tính rate on line là gì?","Tỷ lệ phí trên hạn mức trách nhiệm — tỷ lệ giữa phí của lớp bảo vệ và hạn mức lớp đó."],["Thời gian gia hạn đóng phí khác thời gian chờ.","Gia hạn cho thêm thời gian nộp phí đến hạn. Thời gian chờ liên quan đến thời điểm bắt đầu một quyền lợi."],["Phân tích độ nhạy thay đổi điều gì?","Người phân tích có thể lần lượt thay đổi tỷ lệ lạm phát hoặc tần suất tổn thất để xem kết quả phụ thuộc vào yếu tố nào."],["Bão Helene và bảo hiểm lũ năm 2024.","NFIP ghi nhận khoảng 57.800 hồ sơ được chi trả với tổng giá trị hơn 5,8 tỷ USD theo giá thời điểm xảy ra."],["Hàng tồn kho thay đổi theo mùa thì sao?","Đơn theo cơ chế khai báo có thể yêu cầu báo giá trị định kỳ để điều chỉnh phí theo tồn kho thực tế."],["Net line cho biết phần nào còn lại?","Phần trách nhiệm giữ lại thuần — phần trách nhiệm của doanh nghiệp trên một rủi ro sau các khoản nhượng áp dụng."],["Bảo hiểm dưới giá trị có thể ảnh hưởng cả tổn thất nhỏ.","Nếu điều khoản tỷ lệ áp dụng, tài sản trị giá 10 tỷ chỉ bảo hiểm 8 tỷ thì tổn thất 1 tỷ có thể được tính 800 triệu trước khấu trừ."],["Cứu hộ hàng hải khác lai dắt thông thường.","Cứu hộ liên quan đến tài sản đang gặp nguy hiểm trên biển. Lai dắt theo kế hoạch không mặc nhiên là hoạt động cứu hộ."],["Payback period trong báo giá tái cho biết gì?","Payback period — số năm phí tương đương một lần trả hết hạn mức nếu phí không đổi."],["Hợp đồng mất hiệu lực có thể được khôi phục?","Tùy quy tắc, bên mua có thể phải nộp phí còn thiếu, khai lại sức khỏe và được doanh nghiệp chấp thuận."],["Kiểm tra sức chịu đựng ngược bắt đầu ở đâu?","Bắt đầu từ kết quả không thể chấp nhận, ví dụ thiếu vốn, rồi tìm tổ hợp tình huống có thể dẫn đến kết quả đó."],["Mùa bão Đại Tây Dương kéo dài bao lâu?","Mùa chính thức từ tháng 6 đến hết tháng 11. Bão vẫn có thể hình thành ngoài khoảng này."],["Đơn gộp nhiều địa điểm khác hạn mức riêng.","Một hạn mức chung có thể bảo vệ nhiều cơ sở. Cần xem thêm giới hạn cho từng địa điểm hoặc từng loại tài sản."],["Hợp đồng nào là cơ sở của giao dịch tái?","Đơn bảo hiểm gốc — hợp đồng giữa bên mua và doanh nghiệp bảo hiểm gốc, làm cơ sở cho việc tái bảo hiểm."],["Mua hai đơn có nhận gấp đôi thiệt hại?","Với bảo hiểm tài sản theo nguyên tắc bồi thường, các bên có thể phân bổ trách nhiệm. Tổng bồi thường thường bị giới hạn bởi thiệt hại được bảo hiểm."],["Tổn thất toàn bộ có nhất thiết là hàng biến mất?","Nếu chi phí cứu và phục hồi vượt ngưỡng áp dụng, có thể phát sinh tổn thất toàn bộ ước tính dù tài sản còn tồn tại."],["Ultimate net loss có tính đến khoản thu hồi?","Tổn thất thuần cuối cùng — tổn thất cuối cùng sau các khoản thu hồi và điều chỉnh được quy định trong hợp đồng."],["Giá trị hoàn lại có bằng tổng phí đã đóng?","Không nhất thiết. Giá trị này phụ thuộc sản phẩm, thời gian duy trì và các khoản khấu trừ, có thể rất thấp trong những năm đầu."],["Đa dạng hóa theo địa chỉ có thể chưa đủ.","Hai nhà máy ở xa nhau vẫn có thể cùng phụ thuộc một nhà cung cấp linh kiện hoặc một cảng xuất hàng."],["Khi nào bão Đại Tây Dương được gọi là hurricane?","Ngưỡng gió duy trì là 74 dặm/giờ, xấp xỉ 119 km/giờ. Đây là mức bắt đầu cấp 1 trên thang Saffir–Simpson."],["Bảo hiểm gián đoạn kinh doanh bảo vệ điều gì?","Sau sự cố thuộc phạm vi, đơn có thể bù phần lợi nhuận gộp mất đi và chi phí tăng thêm theo cách tính đã thỏa thuận."],["Original premium là phí ở cấp nào?","Phí bảo hiểm gốc — phí tính cho bên mua theo hợp đồng gốc trước khi phân bổ cho tái bảo hiểm."],["Tỷ lệ đồng bảo hiểm chia khoản bồi thường thế nào?","Nếu hai hãng nhận 60% và 40%, với trách nhiệm chung 500 triệu đồng, phần của từng hãng là 300 và 200 triệu đồng."],["Rỉ sét có luôn được bảo hiểm hàng hóa chi trả?","Cần xác định nguyên nhân như nước biển xâm nhập, bao gói không phù hợp hay đặc tính tự nhiên của hàng."],["Phân lớp chương trình tái là gì?","Phân lớp trách nhiệm — chia chương trình thành nhiều khoảng trách nhiệm nối tiếp nhau."],["Số tiền bảo hiểm có phải số dư tài khoản?","Số tiền bảo hiểm dùng tính quyền lợi bảo vệ. Giá trị tài khoản phản ánh phần tích lũy theo quy tắc sản phẩm."],["Vì sao tích trữ thêm hàng có thể tạo rủi ro mới?","Hàng dự phòng giúp giảm nguy cơ đứt nguồn cung nhưng làm tăng giá trị tài sản tập trung trong kho."],["Cấp bão có cho biết độ sâu ngập?","Thang Saffir–Simpson dựa vào gió. Muốn đánh giá ngập cần xem thêm mưa và nước dâng do bão."],["Thời hạn bồi thường có thể vượt ngày hết hạn đơn.","Nếu sự cố xảy ra khi đơn còn hiệu lực, giai đoạn phục hồi được xem xét có thể kéo dài sang sau ngày hết hạn."],["Ai trực tiếp chịu trách nhiệm theo đơn gốc?","Doanh nghiệp bảo hiểm gốc — doanh nghiệp trực tiếp cấp đơn và chịu trách nhiệm với người được bảo hiểm."],["Nhượng số thành 30% chia phí ra sao?","Phí gốc 100 triệu đồng thì phí nhượng là 30 triệu đồng trước hoa hồng và các điều chỉnh khác."],["Nội tỳ của hàng hóa là gì?","Đó là nguy cơ hư hỏng xuất phát từ bản chất hàng, chẳng hạn trái cây tự chín quá mức trong điều kiện vận chuyển bình thường."],["Khi nào một lớp bảo vệ bắt đầu trả tiền?","Ngưỡng bắt đầu trách nhiệm — mốc tổn thất mà trên đó lớp bảo vệ bắt đầu chi trả."],["Quyền lợi tử vong có thể tính theo hai cách.","Tùy lựa chọn, hợp đồng có thể trả số lớn hơn giữa hai giá trị hoặc trả tổng số tiền bảo hiểm và giá trị tài khoản."],["Rủi ro đạo đức có liên quan đến hành vi.","Khi một phần hậu quả tài chính được chuyển cho bên khác, động cơ phòng ngừa của người được bảo vệ có thể thay đổi."],["Nhiều bão ngoài khơi có nghĩa là nhiều bão đổ bộ?","Năm 2000 ghi nhận 8 hurricane ở Đại Tây Dương nhưng không cơn nào đổ bộ Mỹ khi còn ở cấp hurricane."],["Sửa xong nhà máy là hết gián đoạn?","Doanh thu có thể phục hồi chậm hơn máy móc. Cần xem định nghĩa thời kỳ bồi thường trong hợp đồng."],["Outward reinsurance là góc nhìn của ai?","Nhượng tái bảo hiểm — phần rủi ro doanh nghiệp chuyển cho nhà tái, nhìn từ phía bên nhượng."],["Nhượng số thành có làm giảm quyền lợi khách hàng?","Việc doanh nghiệp nhượng 40% rủi ro cho nhà tái không tự làm giảm 40% quyền lợi theo đơn gốc."],["Giao hàng muộn có tự động được bồi thường?","Điều khoản hàng hóa tiêu chuẩn thường loại trừ tổn thất do chậm trễ, kể cả khi hành trình gặp hiểm họa được bảo hiểm."],["Exhaustion point đánh dấu điều gì?","Ngưỡng hết trách nhiệm — mốc tổn thất làm sử dụng hết hạn mức của lớp."],["Tạm ứng từ giá trị hợp đồng có thể ảnh hưởng quyền lợi.","Dư nợ và lãi chưa trả có thể bị trừ khi thanh toán quyền lợi theo thỏa thuận."],["Lựa chọn bất lợi xuất hiện khi nào?","Người có rủi ro cao biết nhiều hơn về mình và có thể tích cực mua bảo hiểm hơn nếu phí chưa phản ánh sự khác biệt."],["Mỹ trải qua bao nhiêu đợt đổ bộ năm 2005?","Theo thống kê của Triple-I, 5 trong 15 hurricane mùa đó đổ bộ Mỹ khi còn ở cấp hurricane."],["Chi phí tăng thêm có thể giúp giảm bồi thường.","Thuê máy tạm thời có thể giảm mất doanh thu. Một số đơn giới hạn chi phí được trả theo tổn thất tránh được."],["Inward reinsurance là giao dịch gì?","Nhận tái bảo hiểm — phần rủi ro doanh nghiệp nhận từ bên nhượng, nhìn từ phía bên nhận."],["Hoa hồng nhượng tái tính trên khoản nào?","Giả sử phí nhượng là 200 triệu đồng, hoa hồng bằng 25% phí nhượng thì bên nhượng nhận 50 triệu đồng."],["Bảo hiểm từ kho đến kho có giới hạn thời gian?","Có. Phạm vi gắn với quá trình vận chuyển thông thường và có thể kết thúc khi lưu kho vì mục đích khác hoặc đến mốc quy định."],["Mức khấu trừ có thể thay đổi theo bậc?","Mức khấu trừ theo bậc — mức khấu trừ thay đổi theo các bậc quy định trong hợp đồng."],["Rút tiền một phần khác chấm dứt hợp đồng.","Một số sản phẩm cho rút một phần giá trị tài khoản và tiếp tục bảo vệ nếu phần còn lại đáp ứng điều kiện."],["Luật số lớn có xóa được rủi ro thảm họa?","Gộp nhiều rủi ro độc lập giúp ổn định kết quả bình quân. Một trận bão có thể khiến nhiều rủi ro cùng tổn thất."],["Vì sao hai bảng thống kê cùng một vụ lại khác số?","Ước tính thay đổi theo ngày chốt dữ liệu, phạm vi địa lý và loại bảo hiểm được tính. Hãy kiểm tra chú thích dưới bảng."],["Lợi nhuận gộp bảo hiểm có trùng báo cáo kế toán?","Cách phân loại chi phí biến đổi trong đơn gián đoạn kinh doanh có thể khác cách tính của kế toán."],["Vì sao bên nhượng lại nhận hoa hồng?","Hoa hồng nhượng tái bảo hiểm — khoản bên nhận trả cho bên nhượng để bù một phần chi phí khai thác và quản lý."],["Hợp đồng mức dôi 4 lines nhận tối đa bao nhiêu?","Nếu một line bằng 2 tỷ đồng giữ lại, 4 lines nhận tối đa 8 tỷ đồng. Cộng mức giữ lại là 10 tỷ đồng."],["ICC(A) rộng hơn ICC(C) ở điểm nào?","Điều kiện hàng hóa ICC(A) nhận mọi rủi ro mất mát, hư hỏng trừ loại trừ. ICC(C) liệt kê những hiểm họa được nhận."],["Vì sao nhiều kho cùng nằm bên một con sông đáng chú ý?","Risk accumulation — nhiều rủi ro cùng có thể chịu tổn thất từ một biến cố."],["Giảm số tiền bảo hiểm có thể giúp duy trì hợp đồng?","Một số hợp đồng cho chuyển sang bảo hiểm giảm với quyền lợi thấp hơn mà không phải tiếp tục đóng phí định kỳ."],["Tương quan bằng 0 có chắc là độc lập?","Không. Hai biến có thể phụ thuộc theo cách phi tuyến mà hệ số tương quan tuyến tính vẫn bằng 0."],["NFIP là viết tắt của gì?","National Flood Insurance Program là chương trình bảo hiểm lũ quốc gia của Mỹ, do FEMA quản lý."],["Nhà cung cấp cháy, nhà máy mình vẫn nguyên vẹn.","Mở rộng gián đoạn kinh doanh phụ thuộc có thể bảo vệ phần thiệt hại do cơ sở của nhà cung cấp đủ điều kiện bị tổn thất."],["Ai kết nối doanh nghiệp bảo hiểm với thị trường tái?","Môi giới tái bảo hiểm — trung gian hỗ trợ thu xếp điều kiện và tìm năng lực nhận tái."],["Với mức giữ lại 2 tỷ, đơn 5 tỷ nhượng bao nhiêu?","Trong tái mức dôi đủ năng lực, nếu giữ đúng 2 tỷ thì nhượng 3 tỷ, tương đương 60% rủi ro."],["Chiến tranh có nằm sẵn trong ICC(A)?","Điều kiện hàng hóa ICC(A) tiêu chuẩn có loại trừ chiến tranh. Muốn bảo vệ cần xem điều khoản chiến tranh riêng."],["Pure burning cost đã bao gồm lợi nhuận chưa?","Tỷ lệ tổn thất quá khứ thuần — tỷ lệ tổn thất lịch sử thuộc lớp trên phí cơ sở trước khi cộng chi phí và lợi nhuận."],["Miễn đóng phí khác hoàn phí ở điểm nào?","Miễn đóng phí áp dụng cho những kỳ phải đóng sau sự kiện đủ điều kiện. Hoàn phí là trả lại khoản đã thu theo thỏa thuận."],["Trung vị có thể khác xa trung bình.","Ba vụ tổn thất 1, 2 và 90 triệu đồng có trung vị 2 triệu, trong khi trung bình lên đến 31 triệu đồng."],["Ở Mỹ, bảo hiểm nhà tiêu chuẩn có bao gồm lũ?","Đơn tiêu chuẩn cho chủ nhà và người thuê thường loại trừ lũ. Có thể mua riêng qua NFIP hoặc doanh nghiệp tư nhân."],["Một con đường bị phong tỏa có thể gây mất doanh thu.","Quyền lợi cản trở tiếp cận, nếu có, thường nêu nguyên nhân, khoảng cách và thời gian chờ cụ thể."],["Nhà môi giới dùng gì để chào một rủi ro tái?","Bản chào tái bảo hiểm — bản tóm tắt rủi ro và điều kiện dùng khi chào thu xếp tái bảo hiểm."],["Cách đọc lớp 5 triệu xs 2 triệu?","Lớp này trả tối đa 5 triệu cho phần tổn thất vượt 2 triệu. Nếu tổn thất đủ điều kiện là 6 triệu thì lớp trả 4 triệu."],["CIF và CIP yêu cầu mức bảo hiểm giống nhau?","Theo Incoterms 2020, mặc định CIF yêu cầu mức tương đương ICC(C), còn CIP yêu cầu ICC(A), trừ thỏa thuận khác."],["Vì sao phải điều chỉnh burning cost theo chỉ số?","Indexed burning cost — tỷ lệ tổn thất quá khứ đã quy đổi theo chỉ số để so sánh trên cùng mặt bằng."],["Quyền lợi bổ trợ có thể hết trước hợp đồng chính.","Ví dụ, quyền lợi tai nạn có thể dừng ở một độ tuổi nhất định dù sản phẩm chính vẫn còn hiệu lực."],["Rủi ro cơ sở trong bảo hiểm tham số là gì?","Mức chi theo chỉ số có thể thấp hoặc cao hơn thiệt hại thực tế. Chênh lệch đó tạo ra rủi ro cơ sở."],["Bảo hiểm lũ Mỹ có thị trường tư nhân không?","Có. Năm 2018, phí bảo hiểm lũ tư nhân giữ lại tại Mỹ đạt khoảng 541 triệu USD theo thống kê của Triple-I."],["Máy móc có thể hỏng từ bên trong.","Sự cố cơ khí hoặc điện bất ngờ có thể cần bảo hiểm đổ vỡ máy móc. Hãy phân biệt với hao mòn dần."],["Một chương trình tái có thể gồm nhiều hợp đồng?","Chương trình tái bảo hiểm — tổng thể các hợp đồng tái được phối hợp để bảo vệ danh mục của doanh nghiệp."],["Hai lớp liên tiếp chia tổn thất ra sao?","Với lớp 3 tỷ vượt 2 tỷ và lớp 5 tỷ vượt 5 tỷ, tổn thất 7 tỷ dùng hết lớp đầu và 2 tỷ lớp sau."],["Ai trả cước có luôn chịu rủi ro đến đích?","Với CIF, người bán trả cước đến cảng đích nhưng rủi ro chuyển khi hàng đã ở trên tàu tại cảng xếp."],["Lịch sử bồi thường của chính khách hàng có ích gì?","Định phí theo kinh nghiệm tổn thất — dùng lịch sử tổn thất của chính đối tượng để tính phí."],["Bệnh hiểm nghèo có luôn thanh toán theo hóa đơn?","Nhiều sản phẩm trả một khoản ấn định khi đáp ứng định nghĩa bệnh, không căn cứ trực tiếp vào tổng viện phí."],["Trái phiếu thảm họa chuyển rủi ro cho ai?","Nhà đầu tư có thể mất một phần hoặc toàn bộ vốn gốc nếu điều kiện kích hoạt được đáp ứng, qua đó tài trợ cho bên được bảo vệ."],["Người nhận thấy nguy cơ lũ có luôn mua bảo hiểm?","Trong khảo sát Triple-I và Munich Re năm 2023, 78% chủ nhà Mỹ tự nhận có nguy cơ lũ cho biết đã mua bảo hiểm lũ."],["Hỏng kho lạnh khác hỏng hàng trong kho.","Bảo hiểm sửa máy lạnh và bảo hiểm hàng hư do thay đổi nhiệt độ có thể là hai phần bảo vệ riêng."],["Khi chọn nhà tái, security nói đến điều gì?","Reinsurance security — mức độ tin cậy về khả năng thực hiện nghĩa vụ tài chính của nhà tái."],["Tổn thất vượt cả chương trình tái thì sao?","Nếu lớp duy nhất là 4 tỷ vượt 1 tỷ và tổn thất 7 tỷ, bên nhượng chịu 1 tỷ đầu và 2 tỷ trên đỉnh lớp."],["FOB có quy định bên nào phải mua bảo hiểm?","Incoterms 2020 không buộc bên nào mua bảo hiểm theo FOB. Hai bên vẫn cần xem ai chịu rủi ro từng chặng."],["Exposure rating dựa vào dữ liệu nào?","Định phí theo mức độ phơi nhiễm — ước tính phí từ đặc điểm rủi ro và phân bố giá trị được bảo hiểm."],["Vì sao cần đọc cả giai đoạn của bệnh?","Một số quyền lợi chia bệnh theo mức độ. Cùng tên chẩn đoán nhưng giai đoạn khác nhau có thể dẫn đến mức trả khác nhau."],["Vốn thay thế trong tái bảo hiểm đến từ đâu?","Ngoài bảng cân đối của nhà tái truyền thống, thị trường vốn có thể tham gia qua trái phiếu thảm họa và tái bảo hiểm có tài sản bảo đảm."],["NFIP dùng ngưỡng nào trong bảng xếp hạng sự kiện lớn?","Trong bảng thống kê do Triple-I công bố, sự kiện lũ đáng kể cần có ít nhất 1.500 tổn thất được chi trả."],["Chậm khai trương có thể mua bảo hiểm?","Bảo hiểm DSU có thể bù thiệt hại tài chính khi dự án chậm vận hành do tổn thất vật chất thuộc phạm vi."],["Contract certainty đòi hỏi gì khi giao kết?","Contract certainty — các bên thống nhất đầy đủ điều khoản khi giao kết và lập văn bản kịp thời."],["Một trận bão gây thiệt hại cho ba kho.","Nếu được gộp thành một sự kiện, ba khoản 2 tỷ đồng vượt mức ưu tiên 4 tỷ đồng tổng cộng 2 tỷ, trước giới hạn lớp."],["Vận đơn sạch có chứng minh hàng bên trong nguyên vẹn?","Vận đơn sạch không ghi tình trạng xấu rõ ràng của hàng hoặc bao bì. Hư hại ẩn bên trong vẫn có thể tồn tại."],["Mô hình thảm họa cần những thành phần gì?","Mô hình thảm họa — mô hình ước tính thiệt hại từ hiểm họa, tài sản phơi nhiễm và mức dễ tổn thương."],["Thời gian sống thêm được tính từ lúc nào?","Nếu có điều kiện này, người được bảo hiểm phải sống thêm một thời gian sau mốc chẩn đoán hoặc sự kiện quy định."],["Sau khi nhượng tái, doanh nghiệp còn chịu bao nhiêu rủi ro?","Mức giữ lại — phần rủi ro mà doanh nghiệp bảo hiểm tự giữ lại sau khi nhượng tái bảo hiểm."],["Hai vụ cháy đầu năm 2025 ở California lớn đến đâu?","Aon ước tính tổn thất được bảo hiểm của Palisades và Eaton cộng lại khoảng 40,5 tỷ USD."],["CAR trong xây dựng không phải xe hơi.","Contractors’ All Risks là bảo hiểm mọi rủi ro xây dựng, thường có phần thiệt hại vật chất và trách nhiệm bên thứ ba."],["Muốn biết đơn áp dụng ở nước nào, xem mục gì?","Phạm vi lãnh thổ — quy định vùng địa lý mà hợp đồng nhận bảo vệ."],["Stop loss 110% có nghĩa gì?","Với phí cơ sở 10 tỷ, ngưỡng là 11 tỷ đồng. Nếu tổn thất 12 tỷ thì phần vượt là 1 tỷ trước khi xét giới hạn."],["Số niêm phong container có ích khi nào?","Đối chiếu số niêm phong qua từng lần bàn giao giúp xác định chặng có dấu hiệu mở hoặc thay niêm phong."],["Mô hình danh mục khác xem riêng từng rủi ro ở đâu?","Mô hình hóa danh mục bảo hiểm — mô phỏng kết quả của nhiều rủi ro kết hợp trong một danh mục."],["Bệnh có sẵn được xác định chỉ bằng ngày chẩn đoán?","Có hợp đồng còn xét triệu chứng, tư vấn hoặc điều trị trước ngày hiệu lực trong khoảng thời gian quy định."],["Vì sao có tổn thất mà khách hàng vẫn tự trả một phần?","Mức khấu trừ — phần tổn thất thuộc phạm vi bảo hiểm mà người được bảo hiểm tự chịu trước khi doanh nghiệp bảo hiểm chi trả."],["Vụ cháy Palisades đứng ở đâu trong lịch sử bảo hiểm Mỹ?","Theo bảng Aon đến năm 2025, Palisades đứng đầu về tổn thất cháy rừng được bảo hiểm tại Mỹ, khoảng 23 tỷ USD."],["EAR trong bảo hiểm kỹ thuật là gì?","Erection All Risks tập trung vào rủi ro khi lắp đặt máy móc, thiết bị và có thể gồm giai đoạn chạy thử."],["Biết ngày hết hạn hợp đồng tái đã đủ chưa?","Thời hạn hợp đồng tái bảo hiểm — khoảng thời gian hiệu lực, cần đọc cùng cơ sở xác định rủi ro hay tổn thất thuộc kỳ."],["Rate on line 5% ứng với mức phí nào?","Hạn mức lớp 20 tỷ đồng nhân 5% cho phí 1 tỷ đồng. Mức ưu tiên không cộng vào mẫu số."],["Vì sao cần tải dữ liệu nhiệt độ container lạnh?","Đồ thị nhiệt độ giúp xác định thời điểm và thời lượng lệch nhiệt, hỗ trợ điều tra nguyên nhân hư hỏng."],["Điều gì được giữ cố định trong mô hình tất định?","Phương pháp tất định — dùng đầu vào cố định để tính kết quả của một kịch bản xác định."],["Nằm viện có thể được trả tiền theo ngày.","Nếu trợ cấp là 500.000 đồng mỗi ngày và có 4 ngày đủ điều kiện, khoản trả là 2 triệu đồng trước các giới hạn khác."],["Điều gì quyết định việc nhận bảo hiểm?","Thẩm định bảo hiểm — quá trình đánh giá rủi ro để quyết định có nhận bảo hiểm hay không, với mức phí và điều kiện nào."],["Camp Fire năm 2018 vượt mốc nào?","Tổn thất được bảo hiểm ước tính 10 tỷ USD năm 2018, tương đương gần 12,9 tỷ USD theo giá năm 2025."],["Vì sao ngày chạy thử cần ghi trong hồ sơ?","Khi thiết bị bắt đầu chịu tải, mức độ rủi ro thay đổi. Hợp đồng có thể giới hạn thời gian và phạm vi thử nghiệm."],["Cash loss trong hợp đồng tái là gì?","Cash loss — khoản tổn thất đủ điều kiện để yêu cầu nhà tái thanh toán sớm ngoài kỳ quyết toán."],["Rate on line có phải xác suất tổn thất?","Không. Tỷ lệ này phản ánh giá mua hạn mức, có thể bao gồm chi phí, lợi nhuận và giá vốn của nhà tái."],["Hàng chuyển tải có thêm rủi ro nào?","Mỗi lần dỡ và xếp lại tạo thêm khả năng va đập, nhầm kiện hoặc lưu tại cảng ngoài dự kiến."],["Mô phỏng ngẫu nhiên cho biết điều gì?","Phương pháp ngẫu nhiên — dùng biến ngẫu nhiên để ước lượng phân bố các kết quả có thể xảy ra."],["Bảo lãnh viện phí có nghĩa bệnh viện miễn phí?","Bên bảo hiểm thanh toán trực tiếp phần được chấp thuận. Người bệnh vẫn có thể phải trả phần ngoài phạm vi."],["Ai bảo hiểm cho doanh nghiệp bảo hiểm?","Tái bảo hiểm — thỏa thuận trong đó nhà tái bảo hiểm nhận một phần rủi ro của doanh nghiệp bảo hiểm."],["Hawaii cũng có cháy rừng gây tổn thất hàng tỷ USD.","Vụ cháy Maui năm 2023 gây tổn thất được bảo hiểm khoảng 4,3 tỷ USD theo giá năm xảy ra, theo Aon."],["Bàn giao từng phần có thể đổi phạm vi bảo vệ.","Khi một hạng mục được bàn giao hoặc đưa vào sử dụng, bảo hiểm xây dựng cho phần đó có thể kết thúc trước cả dự án."],["Tranh chấp có thể được giải quyết ngoài tòa án?","Điều khoản trọng tài — quy định cách đưa tranh chấp ra hội đồng trọng tài."],["Khôi phục nửa hạn mức có mất nửa phí?","Nếu phí tái lập bằng 100% phí gốc tính theo phần hạn mức đã dùng và không xét thời gian thì dùng 50% sẽ trả thêm nửa phí."],["Một hạn mức mỗi phương tiện có thể áp dụng cho nhiều lô.","Nếu cùng chuyến tàu chở nhiều lô thuộc một hợp đồng bao, cần kiểm tra tổng giá trị tích tụ trên tàu."],["Risks attaching căn cứ vào ngày nào?","Risks attaching basis — xét ngày bắt đầu bảo hiểm của rủi ro gốc để xác định hợp đồng tái áp dụng."],["Bệnh viện trong mạng lưới có bảo đảm mọi dịch vụ?","Mạng lưới cho biết nơi có thỏa thuận phục vụ. Từng dịch vụ vẫn phải đáp ứng điều kiện và hạn mức."],["Claim là yêu cầu hay quyết định chi trả?","Yêu cầu bồi thường — đề nghị doanh nghiệp bảo hiểm chi trả quyền lợi khi xảy ra sự kiện được bảo hiểm."],["Cháy rừng ở California đã gây tổn thất lớn từ lâu.","Vụ cháy Oakland năm 1991 gây tổn thất được bảo hiểm ước tính 1,7 tỷ USD, tương đương khoảng 4 tỷ USD năm 2025."],["Thời kỳ bảo trì có bảo vệ mọi hư hỏng?","Có điều khoản chỉ bảo vệ thiệt hại do hoạt động bảo trì, có loại mở rộng cho nguyên nhân phát sinh trong thời gian thi công."],["Điều khoản jurisdiction xác định điều gì?","Điều khoản thẩm quyền xét xử — xác định tòa án có thẩm quyền giải quyết tranh chấp."],["Một lần tái lập đủ có thể tăng tổng chi trả năm.","Lớp 10 tỷ có một lần tái lập toàn bộ có thể trả tổng 20 tỷ cho nhiều sự kiện, nhưng vẫn chỉ tối đa 10 tỷ mỗi sự kiện."],["Hợp đồng bao hàng hóa có cần khai báo từng chuyến?","Nhiều hợp đồng yêu cầu khai báo lô hàng và giá trị theo lịch nhất định để tính phí và quản lý hạn mức."],["Losses occurring căn cứ vào ngày nào?","Losses occurring basis — xét ngày xảy ra tổn thất để xác định kỳ tái bảo hiểm áp dụng."],["Phê duyệt trước có thay thế hồ sơ bồi thường?","Chấp thuận trước một thủ thuật có thể là một bước. Hóa đơn, chẩn đoán và chứng từ thực tế vẫn có thể cần thiết."],["Ai có nghĩa vụ đóng phí theo hợp đồng?","Bên mua bảo hiểm — cá nhân hoặc tổ chức giao kết hợp đồng với doanh nghiệp bảo hiểm và có nghĩa vụ đóng phí."],["Cùng năm với Camp Fire còn vụ cháy lớn nào?","Woolsey ở California năm 2018 gây tổn thất được bảo hiểm khoảng 4,2 tỷ USD theo giá năm đó."],["Bảo hành của nhà sản xuất khác bảo hiểm máy móc.","Bảo hành dựa vào cam kết của nhà sản xuất. Bảo hiểm xét sự cố và thiệt hại theo điều kiện của đơn."],["Follow the fortunes có ý nghĩa gì?","Follow the fortunes — nhà tái chia sẻ kết quả của các quyết định nghiệp vụ thiện chí của bên nhượng trong phạm vi hợp đồng."],["Tỷ lệ tổn thất có tính hồ sơ chưa trả?","Có thể có. Khi dùng tổn thất phát sinh, người tính xét cả biến động dự phòng, không chỉ tiền đã chi."],["Điều khoản phân cấp tàu dùng để làm gì?","Đơn hàng hóa có thể đặt yêu cầu về cấp và tuổi tàu. Tàu ngoài tiêu chuẩn có thể cần chấp thuận hoặc phí bổ sung."],["Lloyd’s bắt đầu từ một quán cà phê ở London.","Năm 1688, đây là nơi các thương nhân và chủ tàu gặp nhau để trao đổi tin tức hàng hải."],["Ngoại trú có nhất thiết là khám ngoài bệnh viện?","Không. Người bệnh có thể đến bệnh viện khám và điều trị mà không nhập viện nội trú."],["Ai thực sự được bảo vệ theo đơn?","Người được bảo hiểm — cá nhân hoặc tổ chức có quyền lợi được bảo vệ theo hợp đồng bảo hiểm."],["Phần lớn cháy rừng ở Mỹ bắt nguồn từ đâu?","Theo dữ liệu liên bang được Cục Công viên Quốc gia Mỹ dẫn lại, con người gây ra khoảng 85% số vụ cháy rừng tại Mỹ."],["Bảo hiểm trách nhiệm bảo vệ ai?","Khi người được bảo hiểm có nghĩa vụ bồi thường cho bên thứ ba, đơn có thể chi trả trách nhiệm đó trong phạm vi đã nhận."],["Nhà tái có chấp nhận cách dàn xếp của bên nhượng?","Follow the settlements — nhà tái chấp nhận quyết định dàn xếp bồi thường của bên nhượng nếu thỏa điều kiện áp dụng."],["Bồi thường đã trả tăng mà chi phí phát sinh không tăng?","Chi 100 triệu đồng cho hồ sơ đã dự phòng đúng 100 triệu làm giảm dự phòng tương ứng, nếu ước tính cuối cùng không đổi."],["Trách nhiệm người vận chuyển có bằng giá trị hàng?","Trách nhiệm có thể bị giới hạn theo kiện hoặc trọng lượng theo chế độ pháp lý áp dụng. Giá trị hàng có thể cao hơn nhiều."],["Tái bảo hiểm cũng có thể được bảo hiểm.","Khi nhà tái bảo hiểm chuyển tiếp một phần rủi ro cho bên khác, nghiệp vụ này gọi là nhượng tái bảo hiểm (retrocession)."],["Điều trị trong ngày có phải ngoại trú?","Một số hợp đồng tách riêng thủ thuật cần cơ sở điều trị nhưng không phải ở lại qua đêm."],["Điều gì thu hẹp phạm vi bảo hiểm?","Điều khoản loại trừ — quy định xác định những trường hợp hợp đồng không bảo hiểm."],["Diện tích cháy có cho biết số tiền bồi thường?","Không thể suy ra chỉ từ diện tích. Mật độ nhà cửa, giá trị tài sản và tỷ lệ tham gia bảo hiểm cũng ảnh hưởng kết quả."],["Bên thứ ba có nhất thiết là một cá nhân?","Một công ty khác bị thiệt hại tài sản cũng có thể là bên thứ ba, tùy định nghĩa trong hợp đồng."],["Vì sao nhiều hồ sơ bão cần ghi cả giờ xảy ra?","Điều khoản giới hạn số giờ — giới hạn khoảng thời gian có thể gộp các tổn thất thành một sự kiện theo nguyên nhân quy định."],["Bồi thường theo năm tai nạn xếp vào năm nào?","Một vụ xảy ra tháng 12 nhưng khai báo tháng 1 năm sau vẫn thuộc năm xảy ra tai nạn nếu dùng cơ sở accident year."],["Bảo hiểm hàng không có những phần nào?","Bảo hiểm thân máy bay xử lý thiệt hại vật chất. Trách nhiệm với hành khách và bên thứ ba thuộc các phần riêng."],["IBNR có thể xuất hiện trước khi có hồ sơ yêu cầu bồi thường.","IBNR là tổn thất đã xảy ra nhưng chưa được báo cho doanh nghiệp bảo hiểm. Chuyên gia định phí ước tính dự phòng cho phần này."],["Đồng chi trả 20% tính thế nào?","Nếu chi phí đủ điều kiện sau khấu trừ là 5 triệu đồng thì người bệnh chịu 1 triệu, giả sử chưa chạm hạn mức."],["Muốn bổ sung một kho hàng vào đơn thì dùng gì?","Điều khoản sửa đổi bổ sung — văn bản thay đổi hoặc bổ sung nội dung của đơn bảo hiểm."],["Một vụ sét đánh có thể tốn bao nhiêu?","Năm 2025, chi phí bình quân mỗi hồ sơ bảo hiểm nhà do sét tại Mỹ là 26.616 USD theo Triple-I."],["Sản phẩm lỗi tự hỏng và gây hại cho người khác là hai việc.","Trách nhiệm sản phẩm thường tập trung vào thiệt hại cho bên thứ ba. Chi phí thay chính sản phẩm lỗi cần xem riêng."],["Khi nào nhà tái có quyền kiểm soát bồi thường?","Điều khoản kiểm soát bồi thường — trao cho nhà tái quyền kiểm soát một số bước giải quyết bồi thường."],["Vì sao bảng phát triển tổn thất có dạng tam giác?","Năm tổn thất càng gần hiện tại càng có ít kỳ quan sát. Các ô tương lai còn trống tạo thành hình tam giác."],["Máy bay đỗ trên mặt đất vẫn có thể gặp tổn thất.","Mưa đá, xe phục vụ mặt đất va chạm hoặc hư hỏng khi kéo máy bay đều là tình huống cần xem xét."],["“Premium” có nghĩa là phí bảo hiểm.","Trong hợp đồng bảo hiểm, từ này chỉ khoản phí bên mua phải đóng, dù trong quảng cáo nó thường mang nghĩa “cao cấp”."],["Đồng chi trả có thể là một số tiền cố định.","Ví dụ, mỗi lần khám đủ điều kiện người bệnh trả 100.000 đồng, khác với cách tính theo phần trăm hóa đơn."],["Dây điện hở được gọi là gì khi đánh giá rủi ro cháy?","Nguy cơ — điều kiện làm tăng khả năng xảy ra tổn thất hoặc khiến thiệt hại nặng hơn."],["Chi phí do sét ở Texas có giống bình quân Mỹ?","Năm 2025, mức bình quân mỗi hồ sơ bảo hiểm nhà do sét ở Texas là 60.382 USD, hơn gấp đôi bình quân toàn quốc."],["Thu hồi sản phẩm có thể cần bảo hiểm riêng.","Thông báo, vận chuyển và tiêu hủy hàng lỗi có thể tốn tiền trước cả khi phát sinh thương tích cho khách hàng."],["Điều khoản hợp tác bồi thường yêu cầu gì?","Claims cooperation clause — yêu cầu thông báo, chia sẻ hồ sơ và phối hợp xử lý khi phát sinh bồi thường."],["Run-off có nghĩa là hết trách nhiệm?","Một danh mục có thể ngừng nhận đơn mới nhưng vẫn còn nhiều năm xử lý hồ sơ cũ."],["Xe của mình hỏng có thuộc trách nhiệm dân sự với bên thứ ba?","Thông thường cần bảo hiểm vật chất xe cho thiệt hại của chính xe. Trách nhiệm dân sự hướng đến thiệt hại gây cho người khác."],["Bảo hiểm tham số có thể chi trả dựa vào lượng mưa.","Ví dụ, hợp đồng có thể quy định chi trả khi lượng mưa tại một trạm đo cụ thể thấp hơn 50 mm trong cả tháng."],["Hạn mức phòng bệnh tính theo ngày hay cả đợt?","Hợp đồng có thể dùng cả hai. Giới hạn mỗi ngày và số ngày tối đa đều có thể ảnh hưởng khoản được trả."],["Trong một vụ cháy, ngọn lửa đóng vai trò gì?","Hiểm họa — tác nhân trực tiếp gây ra tổn thất, chẳng hạn như cháy hoặc bão."],["Số vụ tăng ít mà chi phí tăng nhiều có thể xảy ra?","Ở Mỹ năm 2025, số hồ sơ bảo hiểm nhà do sét tăng 11,6% so với 2024, còn tổng giá trị tăng khoảng 59%."],["Sai sót tư vấn có thể gây thiệt hại thuần túy về tiền.","Bảo hiểm trách nhiệm nghề nghiệp có thể đáp ứng khi lỗi chuyên môn gây thiệt hại tài chính cho khách hàng."],["Hợp đồng tái xử lý sai sót vô ý ra sao?","Điều khoản sai sót và bỏ sót — quy định cách sửa sai sót vô ý để bảo toàn quyền lợi theo điều kiện đã thỏa thuận."],["Tổn thất danh nghĩa khác tổn thất thực thế nào?","Chi phí 100 triệu tăng thành 110 triệu trong khi giá chung tăng 10% thì chi phí quy về sức mua ban đầu vẫn là 100 triệu."],["Mất cắp phụ tùng có giống mất toàn bộ xe?","Đơn có thể quy định riêng mất cắp bộ phận và mất toàn bộ xe, với điều kiện và giới hạn khác nhau."],["Một rủi ro có thể được nhiều công ty cùng bảo hiểm.","Trong đồng bảo hiểm, mỗi doanh nghiệp nhận một phần trách nhiệm theo tỷ lệ thỏa thuận."],["Một gia đình có thể chia sẻ một hạn mức.","Nếu cả nhà dùng chung 200 triệu đồng một năm và một người đã dùng 80 triệu thì còn 120 triệu cho cả nhóm."],["Vì sao bồi thường tài sản thường gắn với thiệt hại thực tế?","Bồi thường thiệt hại — nguyên tắc bù đắp thiệt hại thực tế trong phạm vi hợp đồng, tránh để người được bảo hiểm hưởng lợi từ tổn thất."],["Bão đối lưu có thể gây những hiểm họa nào?","Không khí ấm ẩm bốc lên có thể tạo dông sét, mưa đá, gió giật thẳng hoặc lốc xoáy tùy điều kiện khí quyển."],["D&O viết tắt cho những ai?","Directors and Officers chỉ thành viên hội đồng quản trị và người quản lý. Đơn D&O xét khiếu nại liên quan đến vai trò điều hành."],["Nếu bên nhượng mất khả năng thanh toán thì sao?","Điều khoản mất khả năng thanh toán — quy định việc thanh toán trách nhiệm tái khi bên nhượng mất khả năng thanh toán."],["Tỷ giá có thể làm khoản bồi thường tăng?","Khoản phải trả 10.000 USD tăng từ 240 lên 250 triệu đồng nếu tỷ giá quy đổi tăng từ 24.000 lên 25.000 đồng mỗi USD."],["Thủy kích khác ngập nội thất ô tô.","Thủy kích liên quan đến chất lỏng lọt vào xi lanh gây hư hỏng khi piston nén. Quyền lợi động cơ cần được kiểm tra riêng."],["Mức khấu trừ có thể tính theo tỷ lệ.","Ví dụ, nếu mức khấu trừ là 1% số tiền bảo hiểm 2 tỷ đồng thì mức khấu trừ là 20 triệu đồng."],["Số tiền tối đa mỗi bệnh khác tối đa mỗi năm.","Người bệnh có thể dùng hết hạn mức cho một bệnh trong khi vẫn còn hạn mức năm cho bệnh khác."],["Nghĩa vụ bồi thường cho người khác thuộc loại trách nhiệm nào?","Trách nhiệm pháp lý — nghĩa vụ theo pháp luật, chẳng hạn nghĩa vụ bồi thường thiệt hại cho bên thứ ba."],["Khi nào một cột khí xoáy được gọi là lốc xoáy?","Theo NOAA, cột khí xoáy mạnh phải nối từ cơn dông xuống đến mặt đất. Phễu mây nhìn thấy chưa chắc đã chạm đất."],["Chi phí luật sư có thể làm giảm hạn mức.","Nếu chi phí bào chữa nằm trong giới hạn 1 tỷ đồng và đã dùng 200 triệu, tối đa còn 800 triệu cho các khoản khác cùng giới hạn."],["Hoa hồng cố định có phụ thuộc tỷ lệ tổn thất?","Hoa hồng cố định — tỷ lệ hoa hồng ấn định trước, không điều chỉnh theo tỷ lệ tổn thất."],["Vì sao phải chiết khấu khoản chi tương lai?","Với lãi suất 5% một năm, 105 triệu đồng nhận sau một năm có giá trị hiện tại 100 triệu đồng theo giả định đó."],["Vì sao hồ sơ xe thường hỏi mục đích sử dụng?","Xe kinh doanh vận tải và xe gia đình có tần suất hoạt động khác nhau, có thể được phân vào nhóm phí khác nhau."],["Người thụ hưởng có thể khác người được bảo hiểm.","Chẳng hạn, cha mẹ có thể chỉ định con nhận quyền lợi khi mình qua đời theo hợp đồng bảo hiểm nhân thọ."],["Vì sao thay đổi nghề nghiệp có thể ảnh hưởng phí?","Mức độ tiếp xúc với nguy cơ tai nạn khác nhau giữa các nghề. Một số sản phẩm phân nhóm nghề khi thẩm định."],["Tái bảo hiểm vượt mức bồi thường hoạt động ra sao?","Excess of loss — nhà tái bảo hiểm chịu phần tổn thất vượt ngưỡng thỏa thuận, tối đa bằng giới hạn của lớp bảo vệ."],["Thang EF dùng cho hiện tượng nào?","Enhanced Fujita dùng để xếp cường độ lốc xoáy dựa trên dấu vết thiệt hại, khác với thang cấp gió bão Saffir–Simpson."],["Occurrence và claims-made khác nhau ở mốc nào?","Đơn occurrence xét thời điểm biến cố thuộc phạm vi. Claims-made chú trọng khi khiếu nại lần đầu được đưa ra và điều kiện thông báo."],["Hoa hồng trượt thay đổi theo yếu tố nào?","Sliding-scale commission — tỷ lệ hoa hồng thay đổi theo kết quả tổn thất trong giới hạn đã định."],["Lãi kép khác lãi đơn sau hai năm ra sao?","Vốn 100 triệu, lãi 10% mỗi năm. Sau hai năm, nhập lãi vào vốn được 121 triệu, còn lãi đơn được 120 triệu."],["Giảm phí do không yêu cầu bồi thường là gì?","No-claim discount là ưu đãi theo lịch sử yêu cầu bồi thường đủ điều kiện. Cách tính thay đổi theo sản phẩm."],["“Hull” trong bảo hiểm hàng hải nghĩa là gì?","Hull là thân tàu. Bảo hiểm thân tàu thường bảo vệ cả máy móc của tàu theo điều khoản hợp đồng."],["Thẩm định đơn giản có nghĩa là bỏ qua sức khỏe?","Hồ sơ có thể dùng bảng câu hỏi ngắn thay cho khám y khoa. Các câu trả lời vẫn cần chính xác."],["PML có phải mức tổn thất chắc chắn?","PML — ước tính tổn thất lớn nhất có cơ sở dự kiến theo các giả định cụ thể của mô hình đánh giá."],["Tỷ lệ tổn thất 60% nói lên điều gì?","Nếu phí được hưởng là 10 tỷ đồng và tổn thất phát sinh là 6 tỷ đồng trên cùng cơ sở, tỷ lệ tổn thất là 60%."],["Ngày hồi tố có tác dụng gì?","Trong nhiều đơn claims-made, hành vi xảy ra trước ngày hồi tố bị loại dù khiếu nại phát sinh trong thời hạn bảo hiểm."],["Bên nhượng có thể được chia lợi nhuận?","Hoa hồng lợi nhuận — khoản chia cho bên nhượng từ lợi nhuận hợp đồng sau các khoản khấu trừ quy định."]]'),ta=()=>Math.floor((Date.now()+7*36e5)/864e5);function ea(){const n=ta(),[t,e,i]=vi[n%vi.length],[a,h]=ki[n%ki.length];return`<div class="slider" data-day="${n}">
+ <article><div class="label"><b aria-hidden="true">“</b> Quotes</div>
+ <p lang="en">${t}</p><div class="vn">${e}</div><footer>${i}</footer></article>
+ ${vo()}
+ <article><div class="label"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9zM10 22h4"/></svg>Bạn có biết?</div>
+ <p>${a}</p><div class="vn">${h}</div></article></div>
+ <div class="dots"><button aria-label="Quotes" class="active"></button><button aria-label="Chứng khoán"></button><button aria-label="Bạn có biết"></button></div>`}const xo="https://raw.githubusercontent.com/duytrungnguyen06-blip/insurance-glossary/news-data/news.json",bt="im-news-v2",Mo=["khoabaohiem.neu.edu.vn","taichinhbaohiem.vn","insuranceasia.com","www.businessinsurance.com","www.carriermanagement.com","www.reinsurancene.ws","www.artemis.bm","www.insurancejournal.com"];function $o(n){return ia(n)||typeof n=="string"&&(n.startsWith("https://t.ex-cdn.com/taichinhbaohiem.vn/")||n.startsWith("https://www.cmgassets.com/"))}function ia(n){try{const t=new URL(n);return t.protocol==="https:"&&Mo.includes(t.hostname)}catch{return!1}}function aa(n){return Array.isArray(n)?n.filter(t=>t&&(["vn","asia"].includes(t.region)||t.region==="global"&&t.analysis===!0)&&ia(t.url)&&(!t.job||Number.isFinite(t.expires)&&(!t.city||typeof t.city=="string"))&&Number.isFinite(t.date)&&typeof t.title=="string"&&typeof t.source=="string").sort((t,e)=>e.date-t.date):[]}let Vn=mt;try{const n=aa(JSON.parse(localStorage.getItem(bt)));(n[0]?.date>mt[0].date||n[0]?.date===mt[0].date&&n.length>=mt.length)&&(Vn=n)}catch{}const To=new Intl.DateTimeFormat("vi-VN",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"Asia/Ho_Chi_Minh"});function Io(n){return To.format(n*1e3)}function Co(n,t){let e="",i=0;for(const{id:a,start:h,end:o}of na(n))e+=t(n.slice(i,h))+`<button class="hit" data-open="${t(a)}">${t(n.slice(h,o))}</button>`,i=o;return e+t(n.slice(i))}function Ao(n,t){const e=i=>Math.floor((t-i.date)/604800);return[...n].sort((i,a)=>e(i)-e(a)||+(a.region==="vn")-+(i.region==="vn")||+(i.region==="global")-+(a.region==="global")||+!!(a.analysis&&a.company)-+!!(i.analysis&&i.company)||a.date-i.date)}function kt(n){const t=history.state?.view==="news",e=t?history.state?.limit||20:3,i=history.state?.area||"vn",a=t?`<div class="news-tabs" role="group" aria-label="Chuyên mục">${[["vn","Trong nước"],["world","Quốc tế"],["jobs","Tuyển dụng"]].map(([s,l])=>`<button data-action="area${s}" aria-pressed="${i===s}">${l}</button>`).join("")}</div>`:"";if(t&&i==="jobs"){const s=["Tất cả khu vực","Hà Nội","TP.HCM","Đà Nẵng","Khu vực khác","Chưa rõ địa điểm"],l=Number(history.state.city)||0,y=Vn.filter(d=>d.job&&d.expires>Date.now()/1e3&&(!l||(d.city?Math.max(0,s.indexOf(d.city))||4:5)===l)),m=d=>new Date(d*1e3).toLocaleDateString("vi-VN",{timeZone:"Asia/Ho_Chi_Minh"});return`<section class="news">${a}
+    <select id="job-city" aria-label="Lọc theo địa điểm">${s.map((d,p)=>`<option value="${p}" ${l===p?"selected":""}>${d}</option>`).join("")}</select>
+    ${y.map(d=>`<a class="vacancy" href="${n(d.url)}" target="_blank" rel="noopener noreferrer"><small>${n(d.source)} · ${m(d.date)} ↗</small><b>${n(d.title)}</b><span>${n(d.city||"Chưa rõ địa điểm")} · ${d.deadline?"Hạn "+m(d.expires-1):"Xem hạn tại nguồn"}</span></a>`).join("")||"<p>Chưa có tin tuyển dụng phù hợp.</p>"}
+    <p>Tin chưa rõ hạn hiển thị tối đa 14 ngày. Kiểm tra hạn nộp tại nguồn.</p>
+    <h3>Trang tuyển dụng chính thức</h3>
+    ${[["Khoa Bảo hiểm NEU","khoabaohiem.neu.edu.vn/vi/viec-lam-1797"],["Manulife","careers.manulife.com/global/en"],["Swiss Re","careers.swissre.com/"],["Marsh","careers.marsh.com/global/en"]].map(([d,p])=>`<a class="career" target="_blank" rel="noopener noreferrer" href="https://${p}">${d} ↗</a>`).join("")}</section>`}const h=Vn.filter(s=>!s.job&&(!t||s.region==="vn"==(i==="vn"))),o=h.filter(s=>s.date>=Date.now()/1e3-30*86400),r=t&&history.state?.analysis===!0,c=Ao(o.length?o:h.slice(0,3),Date.now()/1e3).filter(s=>!r||s.analysis);return`<section class="news">${a}${t?`<div class="news-filters" role="group" aria-label="Loại tin">
+  <button data-action="allNews" aria-pressed="${!r}">Tất cả</button><button data-action="analysisNews" aria-pressed="${r}">Phân tích</button></div>
+  <p>${r?"Nhận định thị trường trong 30 ngày qua. Ưu tiên bài có đề cập đến nhà tái bảo hiểm và môi giới.":"Tin trong 30 ngày qua."} Chạm vào từ tô màu để tra nghĩa hoặc vào phần còn lại để đọc bài gốc.</p>`:'<h2>Tin tức ngành<button data-action="news">Xem thêm ›</button></h2>'}
+ ${r&&!c.length?"<p>Chưa có bài phân tích phù hợp.</p>":h.length?o.length?"":"<p>Chưa có tin mới. Đang hiển thị bản lưu.</p>":"<p>Chưa có tin phù hợp.</p>"}
+ ${c.slice(0,e).map(s=>`<div class="story">
+ <div class="thumb" aria-hidden="true">${n(s.source[0]||"")}${$o(s.img)?`<img loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" src="${n(s.img)}" alt="">`:""}</div>
+ <div lang="${s.region==="vn"?"vi":"en"}">${Co(s.title,n)}
+ <a target="_blank" rel="noopener noreferrer" href="${n(s.url)}" aria-label="${n(s.title)}"><small>${s.analysis&&!r?"Phân tích · ":""}${n(s.source)} · ${Io(s.date)} <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10"/></svg></small></a></div></div>`).join("")}
+ ${t&&c.length>e?'<button class="more-recent" data-action="moreNews">Xem thêm</button>':""}</section>`}let Wn=0,ve=!1,Qe=!1;try{Vn!==mt&&(Wn=Math.min(Date.now(),Number(localStorage.getItem(bt+":checked"))||0))}catch{}function ha(n){const t=document.querySelector(".slider");if(t){ko(t.querySelector(".market"));const e=document.querySelectorAll(".dots button");t.onscroll=()=>e.forEach((i,a)=>i.classList.toggle("active",Math.round(t.scrollLeft/t.clientWidth)===a)),e.forEach((i,a)=>i.onclick=()=>t.scrollTo({left:a*t.clientWidth,behavior:"smooth"}))}Qe&&oa(n),!(ve||!document.querySelector(".news")||Date.now()-Wn<9e5)&&(ve=!0,Wi(()=>{ve=!1,vt()&&document.querySelector(".news")&&qo(n)}))}function oa(n){const t=document.querySelector(".news");!t||!vt()||t.getBoundingClientRect().top<0||(Qe=!1,t.outerHTML=kt(n))}function qo(n){Wn=Date.now(),Ui(xo,12e3).then(t=>{const e=aa(t);if(!e.length||e[0].date<Vn[0].date)return;const i=JSON.stringify(e);if(JSON.stringify(Vn)===i){localStorage.setItem(bt+":checked",String(Wn));return}Vn=e,Qe=!0,oa(n),localStorage.setItem(bt,i),localStorage.setItem(bt+":checked",String(Wn))}).catch(()=>{Wn=0})}function _e(n){if(document.hidden||!document.querySelector(".news"))return;const t=document.querySelector(".slider");t&&Number(t.dataset.day)!==ta()&&(t.nextElementSibling.remove(),t.outerHTML=ea()),ha(n)}const Oe={skipOrganizations:ln.organizations,skipDesignations:ln.designations};function An(n){const t=new Set;for(const[e,i]of Object.entries(Oe))if(n[e])for(const a of i.terms)t.add(a.id);return e=>!t.has(e)}function En(n,t,e,i=[]){const a=Gt(n.filter(An(e)),{...e,size:0},i),h=e.size||a.length;if(t!=="mixed"||!e.shuffle)return a.slice(0,h);const o=new Set;for(const r of Gt(Object.keys(ln),{shuffle:!0})){const c=new Set(ln[r].terms.map(l=>l.id)),s=a.find(l=>c.has(l)&&!o.has(l));if(s&&o.add(s),o.size>=h)break}return[...o,...a.filter(r=>!o.has(r))].slice(0,h)}function So(n,t){if(n.index&&n.index>=n.ids.length)return;const e=An(t),i=n.ids[n.index],a=n.ids.slice(0,n.index);if(n.retry){n.retryPool??=n.ids;const h=new Set(a);n.ids=[...a,...n.retryPool.filter(o=>e(o)&&!h.has(o))]}else if(!n.index)n.ids=En(n.pool,n.source,t,n.seen),!n.ids.length&&n.seen?.length&&n.pool.some(e)&&(n.seen=[],n.ids=En(n.pool,n.source,t));else{const h=n.ids.slice(n.index).filter(e),o=n.roundSize??t.size,r=o?Math.max(0,o-a.length-h.length):1/0,c=r?En(n.pool,n.source,{...t,size:o},[...n.seen||[],...a,...h]).slice(0,r):[];n.ids=[...a,...h,...c]}i!==n.ids[n.index]&&(n.revealed=!1)}const $=document.querySelector("#page"),Ho=Vh($),ut=document.querySelector("nav"),S=document.querySelector("dialog"),ke=document.querySelector("#toast"),sa=matchMedia("(prefers-color-scheme: dark)"),g={theme:"system",recent:[],saved:[],lists:[],progress:{},notes:{},study:null};try{Object.assign(g,JSON.parse(localStorage.getItem(Pn)))}catch{}g.options={size:10,reverse:!1,shuffle:!0,audio:!1,examples:!0,animate:!0,skipOrganizations:!1,skipDesignations:!1,...g.options};for(const[n,t]of Object.entries(g.progress))t.grade||(g.progress[n]=Ve(null,t.known?"know":"miss",t.time));g.study&&!g.study.grades&&(g.study.grades=g.study.ids.slice(0,g.study.index).map(n=>g.progress[n]?.grade||"miss"));let wi;function kn(n){ke.textContent=n,ke.classList.add("shown"),clearTimeout(wi),wi=setTimeout(()=>ke.classList.remove("shown"),1800)}let zt;function tn(n=!0,t=!1){if(clearTimeout(zt),zt=null,!n&&!t){zt=setTimeout(()=>tn(!1,!0),60);return}try{localStorage.setItem(Pn,JSON.stringify(g)),n&&Qa(g)}catch{kn("Trình duyệt không thể lưu thay đổi trên thiết bị.")}}function ra(){zt!=null&&tn(!1,!0)}window.addEventListener("pagehide",ra);document.addEventListener("visibilitychange",()=>{document.hidden&&ra()});function he(){const n=g.theme==="system"?sa.matches:g.theme==="dark";document.documentElement.dataset.theme=n?"dark":"light",document.querySelector('meta[name="theme-color"]').content=n?"#0c0e10":"#ffffff"}he();tn();sa.addEventListener("change",he);const xi=new Map;function b(n,t=24,e="none"){let i=xi.get(n);i||xi.set(n,i=new Map);const a=t+"/"+e;if(i.has(a))return i.get(a);const h=Xa(n,{width:t,height:t,fill:e,"stroke-width":1.85,"aria-hidden":"true"}).outerHTML;return i.set(a,h),h}const T=n=>n.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;"),ft={lookup:["Tra cứu",De],learn:["Học từ",bn],saved:["Đã lưu",Ni]},G=()=>Object.hasOwn(ft,history.state?.tab)?history.state.tab:"lookup",wn=()=>nt.get(location.hash.slice(1)),_n=n=>g.saved.includes(n),at=n=>n.map(t=>nt.get(t)).filter(Boolean),F={learn:"",lookup:"",saved:"",...history.state?.queries};function et(n){const t=_n(n.id);return`<button data-save="${n.id}" class="icon bookmark" aria-pressed="${t}" aria-label="${t?"Bỏ lưu":"Lưu"} ${n.en}">${b(Ni,24,t?"currentColor":"none")}</button>`}function it(n){return n.categories&&!Ot(n.id)?`<button class="icon speaker" data-ipa="${n.id}" aria-label="Xem phiên âm ${n.en}">${b(wh,21)}</button>`:`<button data-say="${n.id}" class="icon speaker" aria-label="Nghe phát âm ${n.en}">${b(Ri,23)}</button>`}function Lo(n){return`<h1 class="term" lang="en" style="--letters:${Math.min(15,n.en.length)}">${n.en}</h1>`}function ca(n){return n.example?`<div class="example"><i lang="en">${n.example.replace(new RegExp(n.en.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"ig"),e=>`<strong>${e}</strong>`)}</i><span>${n.translation}</span></div>`:`<p>${n.topic}</p>`}function Xe(n){const t=F[G()];return`<div class="search">${b(De,25)}
+  <input id="query" type="search" value="${T(t)}" aria-label="${n}" placeholder="${n}" enterkeyhint="search" autocapitalize="off" autocomplete="off" spellcheck="false">
+  <button data-action="clear" class="icon" aria-label="Xóa từ khóa" ${t?"":"hidden"}>${b(On,20)}</button></div>`}function Zt(n,t="normal"){return t==="saved"?`<div class="row saved">${G()!=="lookup"?Xo(n):""}
+    <div class="pair"><div class="inline">
+      <button data-open="${n.id}" class="saved-title"><b lang="en">${n.en}</b></button>${it(n)}
+    </div><span>${n.vi}</span></div>${et(n)}</div>`:`<div class="row ${t}">
+    <button data-open="${n.id}" class="open">
+      ${t==="history"?b(gh,23):""}
+      <span class="pair"><b lang="en">${n.en}</b><span>${n.vi}</span></span>
+      ${b(sn,21)}
+    </button>
+
+  </div>`}function Pt(n,t,e=vh){return`<div class="empty"><span class="emptyart">${b(e===Li?bn:e,58)}${b(kh,20)}</span><h2>${n}</h2><p>${t}</p></div>`}function la(){return`<header class="brand"><span>${Ua}Insurance Mastery</span>
+    <button class="icon" style="margin-left:auto;color:var(--accent)" aria-label="Bảng xếp hạng" data-action="ranking">${b(ie,24)}</button>
+    <button class="icon" aria-label="Cài đặt" data-action="settings">${b(Ei,27)}</button></header>`}function Rn(n){return`<header class="heading"><button class="icon" data-action="back" aria-label="Quay lại">${b(Ct,28)}</button><h1>${n}</h1></header>`}const R=()=>history.state?.view;function wt(){const n=history.state?.group;if(ln[n])return ln[n];const t=g.lists.find(e=>e.id===n);if(t)return{name:t.name,terms:at(t.ids)}}const xt=()=>({lang:R()==="search"?history.state?.filters?.lang==="vi"?"vi":"en":"all",count:history.state?.filters?.count??0});let cn="",yt=!1;function No(){const n=Rn("Tra cứu Wording");if(!yt)return n+`<section class="wording"><h2>Dán điều khoản</h2><p>Tra nhanh thuật ngữ trong văn bản tiếng Anh.</p>
+ <textarea id="clause" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Nội dung điều khoản" placeholder="Nhập hoặc dán nội dung tại đây…">${T(cn)}</textarea>
+ <div class="wordtools"><button data-action="pasteText">${b(ah,19)} Dán văn bản</button><button data-action="eraseText">Xóa</button></div>
+ <button class="wide primary" data-action="detectWords">Tra cứu</button>
+ <small>${b(Ne,18)} Xử lý trên thiết bị · Không lưu văn bản</small></section>`;const t=na(cn);let e=0;const i=t.map(({start:a,end:h,id:o})=>{const r=T(cn.slice(e,a))+`<button data-open="${o}" class="hit">${T(cn.slice(a,h))}</button>`;return e=h,r}).join("")+T(cn.slice(e));return n+`<section class="wording"><h2>${t.length?"Phát hiện "+new Set(t.map(a=>a.id)).size+" thuật ngữ":"Chưa tìm thấy thuật ngữ"}</h2>
+ ${t.length?"<p>Chạm vào từ được tô màu để xem chi tiết.</p>":""}
+ <div lang="en" class="passage">${i}</div>
+ <button class="wide soft editword" data-action="editWords">${b(Pi,18)} Sửa văn bản</button></section>`}const Ge={life:uh,general:Ne,re:ee,organizations:nh,designations:Hi,management:je,other:Ya};function ua(n){return n.categories||Object.keys(ln).filter(t=>ln[t].terms.includes(n))}function jo(n){return n.topic.split(" · ").map((t,e)=>`<span class="tag" data-kind="${ua(n)[e]||"other"}">${t}</span>`).join(" ")}function Do(){if(R()==="streak")return Rn("Chuỗi học")+Ie(Te(g),b,!0);if(R()==="news")return Rn("Tin tức ngành")+kt(T);if(R()==="wording")return No();if(R()==="search"){const{lang:n,count:t}=xt();return`${Rn("Tìm kiếm")}${Xe(n==="vi"?"Tìm từ tiếng Việt":"Tìm từ tiếng Anh")}
+    <div class="languages">${Object.entries({en:"Tiếng Anh",vi:"Tiếng Việt"}).map(([e,i])=>`<button data-lang="${e}" aria-pressed="${n===e}">${i}</button>`).join("")}</div>
+    <div class="length-bar">
+      <button class="filter" data-action="count" aria-controls="length-options" aria-expanded="false">
+        ${b(Be,17)} Số chữ${t?`<span>· ${t===4?"4+":t}</span>`:""} ${b(sn,16)}
+      </button>
+      <div id="length-options" role="group" aria-label="Số từ trong thuật ngữ tiếng ${n==="vi"?"Việt":"Anh"}" hidden>
+       ${["Tất cả","1","2","3","4+"].map((e,i)=>`<button data-count="${i}" aria-pressed="${t===i}" aria-label="${["Tất cả","1 từ","2 từ","3 từ","4 từ trở lên"][i]}">${e}</button>`).join("")}
+      </div>
+    </div>
+    <section id="results"></section>`}return`${la()}<button class="search launch" data-action="search">${b(De,25)}Tìm từ Anh hoặc Việt</button>
+  <button class="wordlink" data-action="wording">${b(Bi,22)} Tra cứu Wording ${b(sn,19)}</button>
+  <button class="daily" data-action="mixed">
+   <span><b>Học ${b(It,21)}</b></span>
+   <svg class="orbits" viewBox="0 0 360 175" fill="none" aria-hidden="true">
+   <g stroke="#a4f9dc" stroke-width=".6">
+   ${[0,1,2,3,4].map(n=>`<path opacity="${.72-n*.1}" d="M370 ${35+n*8} Q${226+n*17} ${-52+n*17} 166 86 C${98-n*4} ${188-n*18} ${231+n*7} ${151+n*14} 370 ${113+n*11}"/>`).join("")}
+   </g><g fill="white"><circle cx="166" cy="86" r="3.5"/><circle cx="222" cy="21" r="3.4"/><circle cx="205" cy="149" r="3.4"/></g></svg>
+   <span class="ring"></span>
+  </button>
+  ${Ie(Te(g),b)}<div class="study-links"><button data-action="otherModes">${b(bn,17)} Chọn cách học</button><button data-action="insights">${b(je,16)} Tiến độ học</button></div>${ea()}${kt(T)}`}let Mi=J(),we=!1;async function oe(n){if(!(document.hidden||we||!navigator.onLine)){we=!0;try{n&&await _a(g).catch(()=>{});const t=await Cn("im_study_days");if(!Array.isArray(t?.days)||!Array.isArray(t.ids))return;g.confirmedStudy=t,se(!0),localStorage.setItem(Pn,JSON.stringify(g))}catch{}finally{we=!1}}}function se(n=!1){if(n===!0||Mi!==J()){Mi=J();const i=$.querySelector(".streak-page, .streak-link");i&&(i.outerHTML=Ie(Te(g),b,i.matches(".streak-page")))}const t=$.querySelector(".ring");if(!t)return;const e=Gh(g.progress,new Date,g.confirmedStudy);t.classList.toggle("goal",e>=10),t.innerHTML=`<svg viewBox="0 0 100 100" fill="none" stroke-width="7" aria-hidden="true">
+ <circle cx="50" cy="50" r="44" stroke="#bdf7e68c"/>
+ <circle cx="50" cy="50" r="44" stroke="white" pathLength="10" transform="rotate(-90 50 50)" stroke-dasharray="${Math.min(e,10)} 10" stroke-linecap="${e?"round":"butt"}"/></svg><strong>${Math.min(e*10,100)}%</strong>`,t.setAttribute("aria-label",`Hôm nay đã học ${e} từ, mục tiêu 10 từ`)}document.addEventListener("visibilitychange",se);document.addEventListener("visibilitychange",oe);window.addEventListener("online",oe);function ga(){const n=(J()+1)*864e5-252e5;setTimeout(()=>{se(),oe(),ga()},Math.max(1,n-Date.now()))}ga();function Bo(){return`<div id="mine">${g.lists.map(n=>`<div class="personal-list">
+ <button class="list-item" data-group="${n.id}">${b(rh,23)}<span>${T(n.name)}<small>${n.ids.length} thuật ngữ</small></span>${b(sn,18)}</button>
+ <button class="icon" data-edit-list="${n.id}" aria-label="Sửa ${T(n.name)}">${b(Pi,19)}</button></div>`).join("")||"<p>Bạn chưa có danh sách riêng.<br>Nhấn + để tạo danh sách đầu tiên.</p>"}</div>`}function Se(n){history.replaceState({...history.state,mine:n},""),V()}function da(n){const t=new Set(n?.ids);jn(n?"Sửa danh sách":"Tạo danh sách",`
+ <label for="listname">Tên danh sách</label>
+ <input id="listname" placeholder="Ví dụ: Bồi thường tài sản" maxlength="42" value="${T(n?.name||"")}">
+ <h3>Thêm thuật ngữ <span id="count" aria-live="polite"></span></h3>
+ <input id="listquery" aria-label="Tìm từ Anh hoặc Việt" placeholder="Tìm từ Anh hoặc Việt" type="search">
+ <div id="choose"></div>
+ <button id="commit">${n?"Lưu thay đổi":"Tạo danh sách"}</button>
+ ${n?'<button id="remove-list">Xóa danh sách</button>':""}`),S.className="list-editor";const e=S.querySelector("#listname"),i=S.querySelector("#listquery"),a=S.querySelector("#choose"),h=S.querySelector("#commit"),o=()=>{S.querySelector("#count").textContent="Đã chọn "+t.size,h.disabled=!e.value.trim()};let r,c;function s(){a.querySelector("[data-next]")?.remove();const m=r.slice(c,c+40);c+=m.length,a.insertAdjacentHTML("beforeend",m.map(d=>`<button class="list-item" data-pick="${d.id}" aria-pressed="${t.has(d.id)}"><span>${T(d.en)}<small>${T(d.vi)}</small></span><i>${t.has(d.id)?b(Jn,16):""}</i></button>`).join("")),c<r.length&&a.insertAdjacentHTML("beforeend",'<button class="wide" data-next>Xem thêm</button>')}function l(){r=Ee(i.value),i.value.trim()||r.sort((m,d)=>Number(t.has(d.id))-Number(t.has(m.id))),c=0,a.textContent=r.length?"":"Không tìm thấy thuật ngữ.",a.scrollTop=0,s()}a.onclick=m=>{const d=m.target.closest("button");if(!d)return;if(d.hasAttribute("data-next"))return s();const p=d.dataset.pick;t.has(p)?t.delete(p):t.add(p),d.setAttribute("aria-pressed",t.has(p)),d.querySelector("i").innerHTML=t.has(p)?b(Jn,16):"",o()},i.oninput=l,e.oninput=o;function y(){tn(),S.close(),Se(!0)}h.onclick=()=>{const m={name:e.value.trim(),ids:[...t]};m.name&&(n?Object.assign(n,m):g.lists.unshift({...m,id:"list-"+crypto.randomUUID()}),y())},n&&(S.querySelector("#remove-list").onclick=()=>{confirm("Xóa danh sách “"+n.name+"”? Tiến độ học của từng từ vẫn được giữ lại.")&&(g.lists=g.lists.filter(m=>m!==n),y())}),l(),o()}const pa={flash:[bn,"Flashcard","Lật thẻ và tự đánh giá"],cases:[Ja,"Tình huống nghiệp vụ","Chọn từ theo tình huống"],fill:[Bi,"Điền từ vào điều khoản","Hoàn thành câu tiếng Anh"],listen:[lh,"Nghe và chọn nghĩa","Nghe và chọn nghĩa tiếng Việt"],quick:[bh,"Trắc nghiệm nhanh","Từ tiếng Việt sang tiếng Anh"]};let L;function xe(n){const t=n==="mixed"?Z:ka();t.length&&In({tab:"learn",view:"modes",source:n,pool:t.map(e=>e.id),label:wt()?.name||Qn[n]||(n==="mixed"?"Tất cả chủ đề":"Đã lưu")})}function Fe(n,t){const e=g.study;return e&&e.source===n&&e.index<e.ids.length&&e.pool?.join()===t.join()}function Yt(n,t){return`<header class="learn-head"><button class="icon" data-action="back" aria-label="Quay lại">${b(t?On:Ct,23)}</button><h1>${n}</h1>${t||`<button class="icon" data-action="preferences" aria-label="Cài đặt Flashcard">${b(Be,22)}</button>`}</header>`}function ma(n){const t=g.progress[n.id],e=Ft(t),i=t?.due?t.due<=Date.now()?"Đã đến hạn ôn":"Ôn lại "+new Date(t.due).toLocaleDateString("vi-VN",{day:"2-digit",month:"2-digit",year:"numeric",timeZone:"Asia/Ho_Chi_Minh"}):"";return`<div class="mastery"><div><b>${Gi[e]}</b><span>${e}/5</span></div><div class="steps">${Array.from({length:5},(a,h)=>`<i class="${h<e?"lit":""}"></i>`).join("")}</div><small>${i}</small></div>`}function zo(){const n=mi(Z,g.progress),t=Object.entries(ln).map(([h,o])=>({key:h,name:o.name,...mi(o.terms,g.progress)})),e=t.filter(h=>h.attempts>=3&&h.accuracy<80).sort((h,o)=>h.accuracy-o.accuracy)[0],i=100*n.learned/Z.length,a=h=>h.toLocaleString("vi-VN");return Rn("Tiến độ học")+`<section class="practice insights">
+ <div class="study-total">
+   <div><small>THUẬT NGỮ ĐÃ HỌC</small><b>${a(n.learned)} <span>/ ${a(Z.length)}</span></b></div>
+   <div class="study-dial" style="--progress:${i}%"><strong>${i>0&&i<1?"&lt;1":Math.floor(i)}%</strong></div>
+   <footer><span>${b(Hi,17)} ${a(n.mastered)} thành thạo</span><span>${a(n.hits)}/${a(n.attempts)} câu đúng</span></footer>
+ </div>
+ ${e?`<button class="smart-row" data-focus="${e.key}"><i>${b(ee,20)}</i><span><b>Luyện thêm</b><small>${T(e.name)} · ${e.accuracy}% đúng</small></span>${b(sn,18)}</button>`:""}
+ <h3>Độ chính xác <small>Theo chuyên ngành</small></h3>
+ <div class="mode-list">${t.map(h=>`<button class="area-row" data-focus="${h.key}">
+   <i>${b(Ge[h.key]||bn,18)}</i>
+   <span>${T(h.name)}<small>${h.attempts?a(h.hits)+"/"+a(h.attempts)+" câu đúng":"Chưa có câu trả lời"}</small></span>
+   <b>${h.attempts?h.accuracy+"%":"—"}</b>${b(sn,15)}
+   <progress aria-label="Độ chính xác ${T(h.name)}" max="100" value="${h.accuracy||0}"></progress>
+ </button>`).join("")}</div>
+ <small>Chạm vào một nhóm để luyện tập. Một từ có thể thuộc nhiều nhóm. Độ chính xác chỉ tính các câu được chấm từ bản cập nhật này.</small>
+ <details><summary>6 mức độ thành thạo</summary>${Gi.map((h,o)=>`<p>${o} · ${h}</p>`).join("")}Để đạt mức 5, cần nhớ đúng ít nhất 3 ngày khác nhau, dùng ít nhất 2 cách học và có 3 lượt đúng liên tiếp.</details></section>`}function Po(n){const t=n.t;return`<div class="mini-card"><h2 lang="en">${T(t.en)}</h2>${it(t)}
+ ${n.shown?`<h3>${T(t.vi)}</h3><p>${T(t.explanation||"")}</p>${ma(t)}`:`<button class="go-card" data-action="revealMini">Lật thẻ ${b(ee,17)}</button>`}</div>
+ ${n.shown&&n.correct===void 0?'<div class="ratings"><button class="miss" data-self="miss">Chưa nhớ</button><button class="hard" data-self="hard">Khó</button><button class="know" data-self="know">Đã nhớ</button></div>':""}`}function ba(n){return Yt(n)+Pt("Không còn từ để học","Tất cả từ trong danh sách này đều thuộc nhóm bạn đang bỏ qua.",bn)+'<button class="soft wide" data-action="preferences">Đổi cài đặt</button>'}function fa(){const{label:n,pool:t}=history.state,e=at(t.filter(An(g.options)));if(!e.length)return ba("Chọn cách học");const i=Fe(history.state.source,t),a=i?g.study.index:0,h=i?g.study.ids.length:Math.min(e.length,g.options.size||e.length);return Yt("Chọn cách học")+`<section class="practice">
+    <div class="course-bar"><div class="course-name">${b(Ge[history.state.source]||bn,17)}<span>${T(n)}</span></div>
+    <button class="insight-link" data-action="insights">${b(je,17)} Tiến độ</button></div>
+    <button class="mode mode-flash" data-mode="flash"><span>
+      <em>${i?"Đang học":"Bộ thẻ mới"}</em><b>Flashcard</b>
+      <span class="learn-line"><span style="width:${100*a/h}%"></span></span>
+      <small>${i?"Đã học "+a+" / "+h+" thẻ":h+" thẻ · "+e.length.toLocaleString("vi-VN")+" thuật ngữ"}</small>
+      <span class="go-card">${i?"Tiếp tục":"Bắt đầu"} ${b(It,17)}</span>
+    </span><span class="card-art" aria-hidden="true"><img src="./logo.svg" alt=""></span></button>
+    <button class="smart-row" data-mode="blend"><i>${b(ee,20)}</i><span><b>Học tổng hợp</b><small>${Math.min(10,e.length)} từ · ${e.length>1?"Nhiều dạng bài":"Flashcard"}</small></span>${b(sn,18)}</button>
+    <h3>Luyện tập <small>Tối đa ${Math.min(e.length,5)} câu/lượt</small></h3>
+    <div class="mode-list"><div class="mode type-choices"><i>${b(dh,21)}</i>
+    <span><b>Gõ từ</b><span class="directions">${Object.entries(tt).map(([o,{direction:r}])=>`<button data-mode="${o}">${r}</button>`).join("")}</span></span></div>`+Object.entries(pa).filter(([o])=>o!=="flash").map(([o,[r,c,s]])=>{const l=e.some(y=>Ut(y,o,Ot));return`<button class="mode mode-${o}" data-mode="${o}" ${l?"":"disabled"}><i>${b(r,21)}</i><span><b>${c}</b><small>${l?s:"Danh sách này chưa có nội dung phù hợp"}</small></span>${b(sn,18)}</button>`}).join("")+"</div></section>"}function Jt(n,t,e=history.state){const{pool:i,source:a}=e;if(n==="flash")return Wo(a,i);const h=n==="smart"||n==="blend",o=An(g.options),r=t?t.filter(l=>o(l.id)):at(i.filter(o));if(!r.length)return In({tab:"learn",view:"modes",pool:i,source:a,label:e.label});const c=Z.filter(l=>o(l.id));let s;if(h){const l=Gt(r,{shuffle:!0}),y=t?r.map(m=>({t:m,reason:"Ôn lại"})):n==="smart"?Qh(l,g.progress):l.slice(0,10).map(m=>({t:m,reason:"Học tổng hợp"}));s=Yh(y,c,Ot,t?r.map(m=>L.items.find(d=>d.t.id===m.id).method):[])}else s=Fi(r,c,n,Ot);if(!s.length)return kn("Chưa có câu hỏi phù hợp.");L={mode:n,items:s,index:0,missed:[],token:Date.now()},t?(history.replaceState({...history.state,token:L.token},""),V()):In({tab:"learn",view:"practice",pool:i,source:a,label:e.label,token:L.token}),$.querySelector("#typed")?.focus({preventScroll:!0})}function Vo(n,t){return n.correct!==void 0?`<div class="mode typed-result ${n.correct?"right":"wrong"}">
+      ${b(n.correct?Jn:On,20)}<span>${T(n.typed||"Chưa nhớ")}</span>
+    </div>`:`<form id="type-answer">
+    <label for="typed">${t.title}<span role="status">${n.hint||""}</span></label>
+    <textarea id="typed" rows="2" lang="${t.answer}" maxlength="240" placeholder="Nhập đáp án…" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" required>${T(n.draft||"")}</textarea>
+    <div><button type="button" data-action="skipTyped">${n.hint?"Xem đáp án":"Gợi ý"}</button>
+    <button type="submit" class="primary" ${n.draft?.trim()?"":"disabled"}>Kiểm tra ${b(Jn,18)}</button></div>
+  </form>`}function Eo(n){const t=Array.from({length:41},(e,i)=>`<i style="height:${Math.round(7+42*Math.abs(Math.sin(i*.52)*Math.cos(i*.23)))}px;animation-delay:-${i%9*.073}s"></i>`).join("");return`<button class="sound-prompt" data-say="${n.id}"><small>Nghe thuật ngữ</small><span class="wave-bars" aria-hidden="true">${t}</span><span class="go-card">${b(Ri,18)} <span>Nghe phát âm</span></span></button><h3>Chọn nghĩa tiếng Việt</h3>`}function Ro(n,t){const{t:e,correct:i,picked:a}=n,h=r=>`<strong lang="en">${T(r.en)}</strong><span>${T(r.vi)}</span>`,o=!i&&a&&a!==e;return`<div class="feedback" role="status"><b>${b(o?mh:i?Jn:bn,17)}${o?"Phân biệt nhanh":i?"Chính xác!":"Đáp án đúng"}</b>
+ <p>${h(e)}</p>${o?`<p>${h(a)}</p>`:""}
+ <p class="answer-detail">${T(e.explanation||e.definition||"")}</p>${t==="fill"?`<p lang="en">${T(e.example)}</p>`:""}</div>`}function Ko(){if(L?.token!==history.state.token)return fa();const{items:n,index:t,missed:e}=L,i=n[t]?.method||L.mode,a=tt[i],h=a?"Gõ từ":pa[i]?.[1]||"Học tổng hợp",o=(n[t]?Yt(h,et(n[t].t)):Yt("Kết quả","<span></span>"))+'<section class="practice">';if(t===n.length)return o+`<div class="practice-score"><div style="--score:${100*(t-e.length)/t}%"><b>${t-e.length}/${t}</b></div><h2>${e.length||n.some(m=>m.method==="flash")?"Hoàn thành lượt học":"Đúng tất cả!"}</h2><small>${T(history.state.label)}</small><footer>${n.map(m=>`<span class="${m.correct?"hit":"miss"}">${m.correct?"✓":"×"}</span>`).join("")}</footer></div>
+ ${e.length?`<h3>${e.length} từ cần ôn lại</h3><div class="review-errors">${e.map(m=>`<div>${it(m)}<span><strong>${T(m.en)}</strong><small>${T(m.vi)}</small></span>${et(m)}</div>`).join("")}</div>`:""}
+ ${e.length?'<button class="primary" data-action="retryPractice">Ôn lại '+e.length+" từ</button>":""}
+ <button class="insight-link" data-action="insights">Xem tiến độ học →</button>
+ <button class="${e.length?"mode":"primary"}" data-action="${L.mode==="smart"?"otherModes":"back"}">Chọn cách học khác ${b(sn)}</button></section>`;const{t:r,prompt:c,options:s,picked:l,correct:y}=n[t];return y===void 0&&At.begin(r.id),o+`<div class="practice-meta" aria-label="Tiến độ luyện tập">${n.map((m,d)=>`<i class="${d<=t?"active":""}"></i>`).join("")}<b>${t+1} / ${n.length}</b></div>
+ ${n[t].method?`<div class="smart-meta"><b>${L.mode==="smart"?"Học thông minh":"Học tổng hợp"}</b><span>${n[t].reason==="Học tổng hợp"?T(history.state.label):n[t].reason}</span></div>`:""}
+ ${i==="flash"?Po(n[t]):i==="listen"?Eo(r):`<div class="question"><small>${a?a.direction:T(history.state.label)}</small>${T(c)}</div>`}
+ ${i==="flash"?"":a?Vo(n[t],a):s.map((m,d)=>`<button data-answer="${d}" class="mode ${l?m===r?"right":m===l?"wrong":"":""}" ${l?"disabled":""}><b>${"ABCD"[d]}</b><span>${T(i==="listen"?m.vi:m.en)}</span>${l&&m===r?"✓":l===m?"✕":""}</button>`).join("")}
+ ${y!==void 0?`${i==="flash"?"":Ro(n[t],i)}
+ <button class="primary" data-action="nextPractice">${t+1===n.length?"Xem kết quả":"Câu tiếp theo"} ${b(It,18)}</button>`:""}</section>`}function Qo(n){const t=L.items[L.index];!t?.options?.[n]||t.correct!==void 0||(t.picked=t.options[n],We(t,t.picked===t.t))}function Ue(n=!1){const t=$.querySelector("#typed");if(!t||L?.token!==history.state.token)return;const e=L.items[L.index];if(!e?.accepted||e.correct!==void 0)return;if(n&&!e.hint){const a=tt[e.method||L.mode],h=e.t[a.answer].normalize("NFC").trim(),o=h.split(/\s+/).length,r=h.match(new RegExp("\\p{L}","gu"))?.length||0;e.hint=o+" từ · "+r+" chữ cái",t.form.querySelector('[role="status"]').textContent=e.hint,t.form.querySelector('[data-action="skipTyped"]').textContent="Xem đáp án";return}const i=t.value.trim();!n&&!i||(e.typed=n?"":i,We(e,!n&&Uh(e,i)))}function We(n,t,e=t?"know":"miss"){n.correct=t,t||L.missed.push(n.t),ya(n.t.id,e,n.method||L.mode),tn(),V(window.scrollY,!1);const i=$.querySelector(".feedback");if(i){const a=i.getBoundingClientRect().top,h=$.querySelector("[data-action=nextPractice]").getBoundingClientRect().bottom,o=Math.min(a-12,Math.max(0,h-innerHeight+12));o&&window.scrollBy(0,o)}}function ya(n,t,e="flash"){Eh(g.xpLog??={},n,!!g.progress[n]),At.record(n,kn),g.progress[n]=Kh(g.progress[n],t,e)}let _o;function Oo(){if(R()==="insights")return zo();if(R()==="modes")return fa();if(R()==="practice")return Ko();if(R()==="study"&&g.study)return Yo();if(wt())return`${Rn(T(wt().name))}${Xe("Tìm trong danh sách")}<section id="results"></section>
+ <div class="dock"><button class="primary" data-action="study">${b(bn,22)} Học</button></div>`;const n=!!history.state?.mine;return`${la()}<div class="titleline"><h1>Học từ</h1><button id="plus" aria-label="Tạo danh sách" data-action="newList">${b(Vi)}</button></div>
+  <div id="challenges"></div>
+  ${qh}
+  <div class="switcher"><button data-action="topics" aria-pressed="${!n}">Chủ đề</button><button data-action="myLists" aria-pressed="${n}">Của tôi</button></div>
+ ${n?Bo():_o??=Object.entries(ln).map(([t,e])=>`<button class="category" data-group="${t}">${Fa(t)}<span>${e.name}<small>${e.terms.length} ${["organizations","designations"].includes(t)?"mục":"thuật ngữ"}</small></span>${b(sn,21)}</button>`).join("")}`}function $i(n){history.replaceState({...history.state,filters:{...xt(),...n},queries:F},""),V()}const pn=()=>history.state?.review,Mt=n=>at(Xi(g.progress,n));function ne(n){return`<i class="dot ${n||""}" role="img" aria-label="${Qn[n]||"Chưa học"}"></i>`}function Xo(n){const t=g.progress[n.id]?.grade;return t&&!pn()?`<button class="dotfilter" data-grade="${t}" aria-label="Lọc theo trạng thái ${Qn[t]}">${ne(t)}</button>`:ne(t)}function Go(){const n=pn();return(n?Rn(Qn[n]):`<header><h1>Đã lưu</h1><button class="icon" data-action="settings" aria-label="Cài đặt">${b(Ei)}</button></header>
+ <h2>Ôn tập</h2><div class="reviews">${Object.entries(Qn).map(([e,i])=>`<button data-list="${e}"><span>${e==="due"?b(ji,21):ne(e)}</span>${i}<small>${Mt(e).length}</small>${b(sn,18)}</button>`).join("")}</div>`)+`<div class="savedhead"><h2>${n?Mt(n).length+" từ":"Từ đã lưu ("+g.saved.length+")"}</h2><button class="primary" data-action="review">Học</button></div>${Xe(n?"Tìm trong danh sách":"Tìm trong từ đã lưu")}<section id="results"></section>`}function va(){if(G()!=="saved"||wn()||document.hidden)return;const n=Mt("due").length,t=$.querySelector("[data-list=due] small");if(t&&(t.textContent=n),pn()==="due"&&$.querySelector(".savedhead h2")){const e=$.querySelector(".savedhead h2");e.textContent=n+" từ",Number(e.dataset.count)!==n&&(e.dataset.count=n,re(rn?.offset))}}setInterval(va,3e4);document.addEventListener("visibilitychange",va);function ka(){const{lang:n,count:t}=xt(),e=G()==="saved"?pn()?Mt(pn()):at(g.saved):wt()?.terms??Z,i=Ee(F[G()],history.state?.grade?e.filter(a=>g.progress[a.id]?.grade===history.state.grade):e,n,t);return G()!=="saved"&&!F[G()].trim()&&i.sort((a,h)=>a.en.localeCompare(h.en)),i}function Fo(){const n=at(g.recent);if(!n.length)return"";const t=history.state?.moreRecent??!1;return`<section id="recent"><h2>Tra cứu gần đây</h2>
+    ${n.slice(0,5).map(e=>Zt(e,"history")).join("")}
+   ${n.length>5?`<div id="older" ${t?"":"hidden"}>${n.slice(5).map(e=>Zt(e,"history")).join("")}</div>
+   <button class="more-recent" data-action="moreRecent" aria-expanded="${t}" aria-controls="older">${t?"Thu gọn":"Xem thêm"} ${b(th,18)}</button>`:""}</section>`}let rn;const $t=30,He=typeof IntersectionObserver=="function"?new IntersectionObserver(n=>{n.some(t=>t.isIntersecting&&t.target===rn?.more)&&Ze()},{rootMargin:"450px 0px"}):null;function wa(){He?.disconnect(),rn=null}function Ze(n=$t){if(!rn||!rn.node.isConnected)return;const{node:t,list:e,offset:i,more:a}=rn;He?.disconnect(),a?.remove();const h=e.slice(i,i+n);t.insertAdjacentHTML("beforeend",h.map(o=>Zt(o,"saved")).join("")),rn.offset+=h.length,rn.offset<e.length&&(t.insertAdjacentHTML("beforeend",'<button class="more-recent" data-action="moreTerms">Xem thêm</button>'),rn.more=t.lastElementChild,He?.observe(rn.more))}function re(n=$t){wa();const t=G()==="saved",e=F[G()],i=$.querySelector("#results");if($.querySelector('[data-action="clear"]').hidden=!e,R()==="search"&&!e.trim()){const{lang:r,count:c}=xt(),s=c?Ee("",Z,r,c).length:Z.length;i.innerHTML=`<h2 role="status">${s.toLocaleString("vi-VN")} thuật ngữ</h2>${Fo()}`;return}$.querySelector(".resetgrade")?.remove(),history.state?.grade&&i.insertAdjacentHTML("beforebegin",`<button class="resetgrade" data-grade="">${ne(history.state.grade)}${Qn[history.state.grade]} ${b(On,16)}</button>`);const a=ka(),h=$.querySelector('[data-action="study"],[data-action="review"]');if(h&&(h.disabled=!a.length),!a.length){i.innerHTML=t&&pn()&&!e.trim()?Pt(pn()==="due"?"Chưa có từ đến hạn":"Chưa có từ trong nhóm này","Học flashcard để cập nhật lịch ôn.",pn()==="due"?oh:bn):t&&!pn()&&!g.saved.length?Pt("Chưa có từ đã lưu","Chạm biểu tượng đánh dấu ở trang tra cứu để lưu từ vào đây.",Li)+'<button data-tab="lookup" class="primary wide">Tra cứu ngay</button>':Pt("Không tìm thấy từ","Thử từ khóa khác hoặc thay đổi bộ lọc.");return}const o=t?"":`<h2>${a.length} ${e.trim()||xt().count?"kết quả":["organizations","designations"].includes(history.state?.group)?"mục":"thuật ngữ"}</h2>`;i.innerHTML=o,rn={node:i,list:a,offset:0},Ze(Math.max($t,n||0))}function Uo(n){const t=n.en===n.en.toUpperCase(),e=n.links.map(i=>Oh.get(i)).filter(Boolean);return`<header class="detailbar">
+    <button data-action="back">${b(Ct,26)}${ft[G()][0]}</button>${et(n)}
+  </header>
+  <div class="inline">${Lo(n)}${it(n)}</div>
+  <div class="pron">/${n.ipa}/ <span>${n.categories?"IPA · Mỹ":t?"Viết tắt":n.en.includes(" ")?"Cụm danh từ":"Danh từ"}</span></div>
+  ${(t||n.categories)&&n.aliases.length?`<p lang="en">${n.aliases[0]}</p>`:""}
+  ${jo(n)}
+  ${ma(n)}
+  <section class="meaning"><h2><mark>${n.vi}</mark></h2><p>${n.explanation||""}</p></section>
+  ${n.definition?`<section class="block" lang="en"><h3>Definition</h3><p>${n.definition}</p></section>
+  ${n.example?`<section class="block"><h3>Ví dụ</h3>${ca(n)}</section>`:""}
+  ${e.length?`<section class="block"><h3>${e[0]?.en.toLowerCase().includes(n.en.toLowerCase())?"Cụm từ thường gặp":"Từ liên quan"}</h3>
+    ${e.map(i=>Zt(i)).join("")}</section>`:""}`:""}
+  <button class="note" data-action="note">${b(yh,20)}${g.notes[n.id]?"Sửa ghi chú":"Thêm ghi chú"}</button>
+  <p class="memo">${T(g.notes[n.id]||"")}</p>`}function Ye(n,t,e,i=[]){g.study={ids:n,source:t,pool:e,seen:i,roundSize:g.options.size,index:0,again:[],revealed:!1,grades:[]},tn()}function Wo(n,t){t.length&&(Fe(n,t)||Ye(En(t,n,g.options),n,t),In({tab:"learn",view:"study"}),Tt())}function Tt(){const n=$.querySelector(".cardface [data-say]");g.options.audio&&n&&!g.study.revealed&&qa(n)}function Zo(){const n=g.study,t=R()==="study"?n.retry?n.retryPool??n.ids:n.pool:history.state.pool;jn("Flashcard",`<label class="pref">Số thẻ mỗi lượt<select id="quantity">${[5,10,20,0].map(a=>`<option value="${a}" ${g.options.size===a?"selected":""}>${a||"Tất cả"}</option>`).join("")}</select></label>
+ ${Object.entries({reverse:"Tiếng Việt ở mặt trước",shuffle:"Xáo trộn thẻ",audio:"Tự động phát âm",examples:"Hiện ví dụ",animate:"Hiệu ứng lật thẻ"}).map(([a,h])=>`<label class="pref">${h}<input type="checkbox" data-pref="${a}" ${g.options[a]?"checked":""}></label>`).join("")}
+ <section class="study-skips" aria-labelledby="skip-title">
+   <div><h3 id="skip-title">Bỏ qua khi học</h3><output id="study-count" aria-live="polite"></output></div>
+   ${Object.entries(Oe).map(([a,h])=>`<label class="pref">${T(h.name)}<input type="checkbox" data-pref="${a}" ${g.options[a]?"checked":""}></label>`).join("")}
+ </section>
+ <p>Áp dụng cho mọi cách học. Bạn vẫn tra cứu được các từ này.${n?.index&&n.index<n.ids.length?" Số thẻ và thứ tự áp dụng từ lượt tiếp theo.":""}</p>
+ <button class="primary wide" data-action="applyCards">Xong</button>`);const e=S.querySelector(".study-skips");function i(){const a=t.filter(An(xa())).length,h=e.querySelector("output");h.textContent=a?"Còn "+a.toLocaleString("vi-VN")+" từ":"Hết từ để học",h.classList.toggle("none-left",!a)}e.addEventListener("change",i),i()}function xa(){const n={...g.options,size:Number(S.querySelector("#quantity").value)};for(const t of S.querySelectorAll("[data-pref]"))n[t.dataset.pref]=t.checked;return n}function Yo(){const{ids:n,index:t,again:e,revealed:i,grades:a=[]}=g.study;if(!n.length)return ba("Flashcard");const h=nt.get(n[t]);if(!h){const o=e.filter(An(g.options));return`<section class="done">${b(ih,60)}<h2>Hoàn thành lượt học</h2><h1>${t}/${n.length}</h1>
+ <p>Đã nhớ ${a.filter(r=>r==="know").length} · Khó ${a.filter(r=>r==="hard").length} · Chưa nhớ ${a.filter(r=>r==="miss").length}</p>
+ ${o.length?`<button class="primary wide" data-action="again">Ôn lại ${o.length} từ cần luyện</button>`:""}
+ <button class="soft wide" data-action="next">Học tiếp</button><button class="wide" data-action="back">Hoàn tất</button></section>`}return At.begin(h.id),Le(h,t,n,i)}const Fn=new Map;function Le(n,t,e,i){const a=g.options,h=JSON.stringify([n.id,t,e.length,i,a.reverse,a.examples,_n(n.id),g.progress[n.id]?.streak]);if(Fn.has(h))return Fn.get(h);const o=Ve(g.progress[n.id],"know",0).due/864e5,r=`<header><button class="icon" data-action="back" aria-label="Thoát">${b(On)}</button><b>Flashcard</b><button class="icon" data-action="preferences" aria-label="Tùy chỉnh flashcard">${b(Be,22)}</button></header>
+ <div class="practice-meta flash-progress"><div class="track"><i style="width:${100*(t+1)/e.length}%"></i></div><b>${t+1} / ${e.length}</b></div>
+ <article class="cardface ${i?"reverse":""}">
+ ${et(n)}
+ ${i?"":'<span class="water">'+b(Ge[ua(n)[0]]||Ne,128)+"</span>"}
+ ${i?`<span class="topic">${T(n.topic)}</span>
+ <div class="term-side"><h2>${T(n.en)}</h2>${n.ipa?`<small>/${T(n.ipa)}/</small>`:""}${it(n)}</div><h2 class="translation">${n.vi}</h2>
+ <p>${n.explanation}</p>${a.examples&&n.example?`<div class="case-example"><small>Ví dụ</small>${ca(n)}</div>`:""}
+ <button class="fulltext" data-open="${n.id}">Xem chi tiết ${b(It,18)}</button>`:`<div class="prompt"><h1>${a.reverse?n.vi:n.en}</h1>${a.reverse?"":`<p>/${n.ipa}/</p>`}${it(n)}</div>
+ <span class="topic">${n.topic}</span>`}
+ <button class="turn" data-action="flip">${i?"Lật lại":"Chạm để lật thẻ"}</button></article>
+ ${i?`<div class="recall-title">Bạn nhớ từ này đến đâu?</div><div class="ratings">${[["miss","Chưa nhớ","10 phút"],["hard","Khó","1 ngày"],["know","Đã nhớ",o+" ngày"]].map(([c,s,l])=>`<button class="${c}" data-action="${c}">${s}<small>${l}</small></button>`).join("")}</div>`:""}`;return Fn.set(h,r),Fn.size>8&&Fn.delete(Fn.keys().next().value),r}let Ti;function Jo(){clearTimeout(Ti),!(wn()||!["study","practice"].includes(R()))&&(Ti=setTimeout(()=>{if(!(document.hidden||wn())){if(R()==="study"&&g.study){const{ids:n,index:t}=g.study;for(let e=t;e<Math.min(t+3,n.length);e++){const i=nt.get(n[e]);i&&(Le(i,e,n,!1),Le(i,e,n,!0))}g.options.audio&&si(n[t+1])}else if(R()==="practice"&&L&&L.token===history.state.token){const t=L.items.slice(L.index,L.index+3).find(e=>(e.method||L.mode)==="listen");t&&si(t.t.id)}}},100))}function Vt(n){const t=g.study;if(!t?.revealed||t.index>=t.ids.length)return;navigator.vibrate?.(12);const e=t.ids[t.index++];ya(e,n),t.grades.push(n),n!=="know"&&t.again.push(e),t.revealed=!1,tn(),V(),Tt()}function ns(){const n=g.study;let t=n.pool;if(n.source==="saved"&&(t=t.filter(_n)),Qn[n.source]){const a=new Set(Xi(g.progress,n.source));t=t.filter(h=>a.has(h))}if(!t.some(An(g.options))){kn("Đã ôn xong nhóm này"),le.back();return}let e=[...n.seen||[],...n.ids],i=En(t,n.source,g.options,e);i.length||(e=[],i=En(t,n.source,g.options)),Ye(i,n.source,t,e),V(),Tt()}let on,ce,Je=0;$.addEventListener("pointerdown",n=>{if(!n.isPrimary||!n.target.closest(".cardface")||n.target.closest("button"))return;const t=g.study;on={x:n.clientX,y:n.clientY},ce=setTimeout(()=>{on=null,Je=Date.now()+400,Ia(t.ids[t.index])},600)});function ni(){const n=$.querySelector(".cardface");n&&(n.style.transform="",n.style.borderColor="",n.style.background="")}$.addEventListener("pointermove",n=>{if(on&&g.study.revealed&&g.options.animate&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const t=Math.max(-115,Math.min(115,n.clientX-on.x)),e=$.querySelector(".cardface");if(e&&Math.abs(t)>Math.abs(n.clientY-on.y)){e.style.transform="translateX("+t*.4+"px) rotate("+t/22+"deg)";const i=t>0?"#12bf83":"#e75155";e.style.borderColor=i,e.style.background="color-mix(in srgb,"+i+" "+Math.abs(t)/9+"%,var(--panel))"}else ni()}on&&Math.hypot(n.clientX-on.x,n.clientY-on.y)>10&&clearTimeout(ce)});$.addEventListener("pointercancel",()=>{ni(),clearTimeout(ce),on=null});document.addEventListener("pointerup",n=>{if(clearTimeout(ce),!on)return;ni();const t=n.clientX-on.x,e=n.clientY-on.y;on=null,Math.abs(t)>60&&Math.abs(t)>Math.abs(e)*1.5&&g.study.revealed&&(Je=Date.now()+300,Vt(t>0?"know":"miss"))});$.addEventListener("click",n=>{if(n.detail&&Date.now()<Je){n.stopPropagation();return}n.target.closest(".cardface")&&!n.target.closest("button")&&le.flip()});let Me=0;function V(n=0,t=!0){const e=$.querySelector(".slider");e?.clientWidth&&(Me=Math.round(e.scrollLeft/e.clientWidth)),te&&(_t(),Et()),R()!=="wording"&&(cn="",yt=!1);const i=G(),a=wn();if($.className=a?"detail":wt()?"group-list":R()==="study"?"cards":i==="learn"?"categories":i,$.innerHTML=a?Uo(a):{learn:Oo,lookup:Do,saved:Go}[i](),wa(),$.querySelector("#results")){const h=$.querySelector(".savedhead h2");h&&pn()==="due"&&(h.dataset.count=Mt("due").length),re(n?history.state?.shown||Math.ceil(n/48)+$t:$t)}se(),$.querySelector(".news")&&ha(T),$.querySelector("#challenges")&&Rt.mount(),ut.hidden=!a&&["insights","streak","news","search","study","wording","modes","practice"].includes(R()),ut.style.setProperty("--tab-index",Object.keys(ft).indexOf(i)),ut.childElementCount||(ut.innerHTML=Object.entries(ft).map(([h,[o,r]])=>`<button data-tab="${h}" ${i===h?'aria-current="page"':""}>${b(r,25)}${o}</button>`).join(""));for(const h of ut.querySelectorAll("[data-tab]"))h.dataset.tab===i?h.setAttribute("aria-current","page"):h.removeAttribute("aria-current");if(document.title=(a?a.en:ft[i][0])+" · Insurance Mastery · Nội bộ",Me){const h=$.querySelector(".slider");h&&h.scrollTo({left:Me*h.clientWidth,behavior:"instant"})}window.scrollTo(0,n),Ho(),Jo(),t&&!n&&!$.classList.contains("cards")&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&$.animate([{opacity:.55},{opacity:1}],{duration:170,easing:"ease-out"})}const Ma=new Map;function $a(){const{group:n,mine:t,review:e,grade:i,y:a,shown:h}=history.state;Ma.set(G(),{group:n,mine:t,review:e,grade:i,y:a,shown:h,q:F[G()]})}function Kn(){history.replaceState({...history.state,tab:G(),queries:F,y:window.scrollY,shown:rn?.offset},"")}function In(n){Kn(),history.pushState({...n,queries:F,fromApp:!0},"",location.pathname+location.search),V()}function Ta(n){Kn();const t=G();!wn()&&!R()&&$a();const e=n!==t&&Ma.get(n),i=e?{...e}:{};i.group&&!ln[i.group]&&!g.lists.some(h=>h.id===i.group)&&(delete i.group,i.y=0,i.q=""),F[n]=i.q||"";const a=location.pathname+location.search;(i.review||i.group)&&(history.pushState({tab:n,mine:i.mine,queries:{...F,[n]:""}},"",a),i.fromApp=!0),history.pushState({...i,tab:n,queries:F},"",a),V(i.y||0)}function Ia(n){Kn(),R()||$a(),R()!=="wording"&&(g.recent=[n,...g.recent.filter(t=>t!==n)].slice(0,10)),tn(!1),history.pushState({...history.state,y:0,shown:void 0,fromApp:!0},"","#"+n),V()}history.scrollRestoration="manual";window.addEventListener("popstate",()=>{S.open&&S.close(),Object.assign(F,{lookup:"",saved:"",learn:""},history.state?.queries),V(history.state?.y)});$.addEventListener("submit",n=>{n.target.id==="type-answer"&&(n.preventDefault(),Ue())});$.addEventListener("mousedown",n=>{n.target.closest('[data-action="clear"]')&&document.activeElement?.id==="query"&&n.preventDefault()});$.addEventListener("input",n=>{if(n.target.id==="typed"){L.items[L.index].draft=n.target.value,n.target.form.querySelector('[type="submit"]').disabled=!n.target.value.trim();return}n.target.id==="clause"&&(cn=n.target.value),n.target.id==="query"&&(F[G()]=n.target.value,re())});$.addEventListener("keydown",n=>{if(n.target.id==="typed"&&n.key==="Enter"&&!n.isComposing&&n.keyCode!==229){n.preventDefault(),Ue();return}n.target.id==="query"&&n.key==="Enter"&&!n.isComposing&&(n.preventDefault(),F[G()].trim()&&$.querySelector(".row [data-open]")?.click())});function jn(n,t){S.className="",S.innerHTML=`<header><h2 id="dialog-title">${n}</h2><button class="icon" data-action="close" aria-label="Đóng">${b(On)}</button></header>${t}`,S.showModal()}Va(Kn);async function ts(){const n=S.querySelector('[data-action="update"]'),t=S.querySelector("#update-status");n.disabled=!0,t.textContent="Đang kiểm tra phiên bản…";try{await Ea()?S.close():t.textContent="Bạn đang dùng phiên bản mới nhất."}catch{t.textContent=navigator.onLine?"Chưa thể kiểm tra. Vui lòng thử lại.":"Hãy kết nối Internet để cập nhật."}finally{n.disabled=!1}}function es(){jn("Đổi mật khẩu",`<form id="change-password">
+    <label>Mật khẩu hiện tại<input name="old" type="password" autocomplete="current-password" required></label>
+    <label>Mật khẩu mới<input name="next" type="password" autocomplete="new-password" required minlength="8" placeholder="Ít nhất 8 ký tự"></label>
+    <label>Nhập lại mật khẩu mới<input name="repeat" type="password" autocomplete="new-password" required minlength="8"></label>
+    <p role="status"></p><button class="primary wide" type="submit">Lưu mật khẩu</button></form>`);const n=S.querySelector("form");n.onsubmit=async t=>{t.preventDefault();const e=new FormData(n),i=e.get("next"),a=n.querySelector("p"),h=n.querySelector("button");if(i!==e.get("repeat")){a.textContent="Hai mật khẩu mới chưa trùng nhau.";return}h.disabled=!0,a.textContent="Đang cập nhật…";try{const{error:o}=await Yn.auth.updateUser({current_password:e.get("old"),password:i});if(o)throw o;n.reset(),n.isConnected&&S.open&&S.close(),kn("Đã đổi mật khẩu.")}catch{a.textContent="Chưa thể đổi mật khẩu. Kiểm tra mật khẩu hiện tại hoặc đăng nhập lại."}finally{h.disabled=!1}}}function Ca(n){const t=n.split(/\s+/);return t.filter((e,i)=>!i||i===t.length-1).map(e=>[...e][0]).join("").toLocaleUpperCase("vi")}function is(){jn("Đổi tên hiển thị",`<form id="rename">
+ <div class="name-row"><i></i><span><small>Xem trước</small><strong></strong></span></div>
+ <label for="nickname">Tên mới <small id="name-count"></small></label>
+ <input id="nickname" autocomplete="nickname" required disabled aria-describedby="name-help">
+ <p id="name-help" role="status">Đang kiểm tra thời hạn…</p>
+ <button class="primary wide" disabled>Lưu thay đổi</button></form>`);const n=S.querySelector("#rename"),t=n.querySelector("input"),e=n.querySelector("button"),i=n.querySelector("p"),a=()=>t.value.normalize("NFC").trim().replace(/\s+/g," "),h="Bạn chỉ có thể đổi tên một lần mỗi 30 ngày.",o=()=>{const s=a(),l=[...s].length;n.querySelector("#name-count").textContent=l+" / 24",n.querySelector("strong").textContent=s||"—",n.querySelector("i").textContent=Ca(s);const y=!l||l>24||/[<>\p{Cc}\p{Cf}]/u.test(s);e.disabled=t.disabled||y||s===Qt,t.disabled||(i.textContent=y?"Nhập từ 1 đến 24 ký tự hợp lệ.":h)};t.value=Qt,t.oninput=o,o();let r=!1;async function c(s){r=!1,e.disabled=t.disabled=!0;try{const l=await Oa(s);if((l.changed||l.next)&&At.refreshNames(),!n.isConnected||!S.open)return;if(t.value=l.name,t.disabled=!!l.next,o(),l.next){const y=new Date(l.next).toLocaleString("vi-VN",{timeZone:"Asia/Ho_Chi_Minh"});i.textContent=(l.changed?"Đã đổi tên. ":"")+"Bạn có thể đổi tên tiếp từ "+y+" (giờ Việt Nam).",e.disabled=!1,e.textContent="Quay lại Cài đặt"}}catch(l){i.textContent=l.code==="22023"?"Tên chưa hợp lệ. Hãy nhập tên khác.":"Chưa thể xác nhận tên. Hãy thử lại.",r=!s,t.disabled=r,e.disabled=!1,e.textContent=s?"Lưu thay đổi":"Thử lại"}}n.onsubmit=s=>{if(s.preventDefault(),!e.disabled){if(r)return e.textContent="Lưu thay đổi",c(null);if(t.disabled)return Aa();o(),e.disabled||c(a())}},c(null)}let dt;function Aa(){const n=dt;Cn("im_avatar").then(e=>{if(dt!==n)return;dt=e.look;const i=S.querySelector("#profile-face");i&&e.look&&(i.innerHTML=mn(e.look))}).catch(()=>{});const t=[["system",fh,"Theo thiết bị"],["light",qi,"Sáng"],["dark",Si,"Tối"]];jn("Cài đặt",`<h3>Tài khoản</h3>
+ <button class="name-row" data-action="avatar"><i id="profile-face">${mn(dt,"☺")}</i><span><strong>Ảnh đại diện</strong><small>Ảnh và khung viền</small></span><b>Chọn</b></button>
+ <button class="name-row" data-action="rename"><i>${T(Ca(Qt))}</i><span><small>Tên hiển thị</small><strong>${T(Qt)}</strong></span><b>Đổi tên</b></button>
+ <button class="option" data-action="logout">Đăng xuất</button>
+ <button class="option" data-action="changePassword">${b(Wa,21)} Đổi mật khẩu</button>
+ ${Zn?`<button class="option" data-action="members">${b(ci,21)} Quản lý thành viên</button>`:""}
+ ${Zn?`<button class="option" data-action="eventAdmin">${b(ie,21)} Quản lý sự kiện</button>`:""}
+ <p id="sync-state"  role="status">Đang kiểm tra đồng bộ…</p>
+ <h3>Giao diện</h3>${t.map(([e,i,a])=>`<button class="option" data-theme-choice="${e}" aria-pressed="${e===g.theme}">${b(i,21)}${a}${e===g.theme?b(Jn,21):""}</button>`).join("")}
+  <h3>Cộng đồng</h3><a id="group" class="option" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/share/g/18RyypheVy/?mibextid=wwXIfr">${b(ci,22)}<span>Group Dự án<small>Mở nhóm trên Facebook</small></span>${b(sh,17)}</a>
+  <h3>Ứng dụng</h3>
+  <button class="option" data-action="installGuide" style="text-align:left">${b(Za,21)}${Ra}</button>
+  <p>Bản nội bộ · Không chia sẻ công khai. Tên tổ chức và quy định có thể đã thay đổi.</p>
+  ${location.protocol==="file:"?"":`<button class="option" data-action="update">${b(Xt,21)} Cập nhật</button>
+  <p id="update-status" role="status"></p>`}
+  <button class="option" data-action="reset" ${g.recent.length?"":"disabled"}>${b($h,21)} Xóa lịch sử tra cứu</button>
+  <p>Từ đã lưu, ghi chú, danh sách riêng và tiến độ Flashcard được đồng bộ theo tài khoản.</p>`),Ai()}function as(){const n=wn();jn("Ghi chú · "+n.en,`<textarea aria-label="Ghi chú cá nhân" maxlength="1500" placeholder="Nhập ghi chú…">${T(g.notes[n.id]||"")}</textarea>
+  <button class="primary wide" data-action="saveNote">Lưu ghi chú</button>`),S.querySelector("textarea").focus({preventScroll:!0})}S.addEventListener("click",n=>{if(n.target!==S)return;const t=S.getBoundingClientRect();(n.clientX<t.left||n.clientX>t.right||n.clientY<t.top||n.clientY>t.bottom)&&S.close()});let te;function Et(){te?.classList.remove("playing"),te=null}function qa(n){_t(),Et(),te=n,n.classList.add("playing"),n.matches(".sound-prompt")&&(n.querySelector(".go-card span").textContent="Nghe lại");const t=n.dataset.say;Ga(t,Et).catch(i=>{i.name!=="AbortError"&&(Et(),kn("Chưa thể phát âm thanh. Hãy thử lại."))})}$.addEventListener("change",n=>{n.target.id==="job-city"&&Un(!1,{city:n.target.value})});function Un(n,t={}){history.replaceState({...history.state,...t,analysis:n,limit:20},""),$.querySelector(".news").outerHTML=kt(T)}const At=lo(g,T,b,he,tn),Rt=ho({escape:T,icon:b,home:()=>G()==="lookup"&&!R()&&!wn()});function Ii(n,t){_n(n)!==t&&(g.saved=t?[n,...g.saved]:g.saved.filter(e=>e!==n),tn())}const le={avatar:()=>Ph(n=>{dt=n;const t=S.querySelector("#profile-face");t&&(t.innerHTML=mn(n))}),rename:is,skipTyped:()=>Ue(!0),retryPractice:()=>Jt(L.mode,L.missed),moreTerms:()=>Ze(),nextPractice:()=>{L.items[L.index]?.correct!==void 0&&(L.index++,V(),$.querySelector("#typed")?.focus({preventScroll:!0}))},arcade:()=>Sh(le),chamber:async()=>{_t();try{const{openChamber:n}=await Kt(async()=>{const{openChamber:t}=await import("./chamber-_CejhZrN.js");return{openChamber:t}},__vite__mapDeps([0,1,2]),import.meta.url);n({rpc:Cn,storeKey:Pn,face:mn,icon:b,escape:T,terms:Z,saved:_n,saveGameTerm:Ii})}catch{alert("Chưa tải được Dead Chamber. Kiểm tra kết nối rồi thử lại.")}},penalty:()=>{_t(),Jh(Z,_n,Ii)},dailyQuiz:()=>Rt.launch("daily"),events:()=>Rt.launch("events"),eventAdmin:()=>{Zn&&(S.close(),Rt.launch("admin"))},changePassword:es,logout:Pa,ranking:At.open,newList:()=>da(),topics:()=>Se(!1),myLists:()=>Se(!0),analysisNews:()=>Un(!0),areavn:()=>Un(!1,{area:"vn"}),areaworld:()=>Un(!1,{area:"world"}),areajobs:()=>Un(!1,{area:"jobs"}),allNews:()=>Un(!1),streak:()=>In({tab:"lookup",view:"streak"}),news:()=>In({tab:"lookup",view:"news"}),moreNews:()=>{history.replaceState({...history.state,limit:(history.state.limit||20)+20},""),$.querySelector(".news").outerHTML=kt(T)},wording:()=>{yt=!1,cn="",In({tab:"lookup",view:"wording"})},async pasteText(){const n=$.querySelector("#clause");try{const t=await navigator.clipboard.readText();n.isConnected&&t&&(n.value=t,cn=t)}catch{n.focus({preventScroll:!0}),kn("Nhấn giữ trong ô và chọn Dán.")}},eraseText(){cn="",$.querySelector("#clause").value=""},detectWords(){if(cn=$.querySelector("#clause").value,!cn.trim()){kn("Hãy nhập điều khoản cần tra.");return}yt=!0,V()},editWords(){yt=!1,V()},update:ts,settings:Aa,installGuide:()=>Ka(document.documentElement.dataset.theme==="dark"),members:()=>oo(S,jn,T),note:as,close:()=>S.close(),back:()=>history.state?.fromApp?history.back():Ta("lookup"),clear:()=>{const n=$.querySelector("#query");n&&(F[G()]=n.value="",n.focus({preventScroll:!0}),re())},search:()=>{F.lookup="",In({tab:"lookup",view:"search",filters:{lang:"en",count:0}}),$.querySelector("input").focus({preventScroll:!0})},count:()=>{const n=$.querySelector("#length-options");n.hidden=!n.hidden,$.querySelector(".filter").setAttribute("aria-expanded",String(!n.hidden))},moreRecent:()=>{history.replaceState({...history.state,moreRecent:!history.state?.moreRecent},""),V(window.scrollY)},mixed:()=>Jt("smart",null,{pool:Z.map(n=>n.id),source:"mixed",label:"Tất cả chủ đề"}),otherModes:()=>xe("mixed"),revealMini:()=>{L.items[L.index].shown=!0,V()},insights:()=>In({tab:"learn",view:"insights"}),study:()=>xe(history.state.group),review:()=>xe(pn()||"saved"),preferences:Zo,applyCards:()=>{const n=g.options;g.options=xa();const t=g.study;if(t&&(t.roundSize=t.index?t.roundSize??n.size:g.options.size),Object.keys(Oe).some(e=>n[e]!==g.options[e])){t&&So(t,g.options);const e=An(g.options);L?.items.some(i=>!e(i.t.id)||i.options?.some(a=>!e(a.id)))&&(L=void 0)}else if(t&&(R()==="study"||Fe(history.state.source,history.state.pool))&&!t.index&&!t.retry&&(n.size!==g.options.size||n.shuffle!==g.options.shuffle)){const e=En(t.pool,t.source,g.options,t.seen);e.length&&!t.retry&&(t.ids=e),t.revealed=!1}tn(),S.close(),V(),Tt()},flip:()=>{g.study.revealed=!g.study.revealed,tn(!1),V(),g.options.animate&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&$.querySelector(".cardface").animate([{transform:"perspective(900px) rotateY(-75deg)",opacity:.55},{transform:"perspective(900px) rotateY(0)",opacity:1}],{duration:230,easing:"ease-out"})},miss:()=>Vt("miss"),hard:()=>Vt("hard"),know:()=>Vt("know"),again:()=>{const n=g.study;Ye(n.again.filter(An(g.options)),n.source,n.pool,[...n.seen||[],...n.ids]),g.study.retry=!0,tn(),V(),Tt()},next:ns,reset:()=>{g.recent=[],tn(!1),S.close(),V(),kn("Đã xóa lịch sử tra cứu")},saveNote:()=>{g.notes[wn().id]=S.querySelector("textarea").value.trim(),tn(),S.close(),V(window.scrollY)}};document.addEventListener("click",n=>{const t=n.target.closest("button");if(!t)return;if(t.dataset.focus&&$.contains(t)){const c=ln[t.dataset.focus];return Jt("smart",null,{pool:c.terms.map(s=>s.id),source:"focus",label:c.name})}if(t.dataset.self&&$.contains(t)){const c=L.items[L.index];c.shown&&c.correct===void 0&&We(c,t.dataset.self==="know",t.dataset.self);return}if(t.dataset.mode&&$.contains(t))return Jt(t.dataset.mode);if(t.dataset.answer!==void 0&&R()==="practice"&&$.contains(t))return Qo(+t.dataset.answer);const{tab:e,action:i,open:a,save:h,say:o,themeChoice:r}=t.dataset;if(t.hasAttribute("data-grade")){history.replaceState({...history.state,grade:t.dataset.grade},""),V();return}if(t.dataset.list){Kn(),F.saved="",history.pushState({tab:"saved",review:t.dataset.list,queries:F,fromApp:!0},"",location.pathname+location.search),V();return}if(t.dataset.editList)return da(g.lists.find(c=>c.id===t.dataset.editList));if(t.dataset.group&&(Kn(),F.learn="",history.pushState({tab:"learn",group:t.dataset.group,queries:F,fromApp:!0},""),V()),t.hasAttribute("data-count")&&($i({count:Number(t.dataset.count)}),$.querySelector(".filter").focus({preventScroll:!0})),t.dataset.lang&&$i({lang:t.dataset.lang}),t.dataset.ipa){const c=nt.get(t.dataset.ipa);jn(c.en,`<h3>Phiên âm IPA · Anh Mỹ</h3><div class="phonetic">/${c.ipa}/</div><p>${c.vi}</p>`)}if(e&&Ta(e),i&&le[i](),a&&Ia(a),o&&qa(t),h){const c=!_n(h);if(g.saved=c?[h,...g.saved]:g.saved.filter(s=>s!==h),tn(),!wn()&&G()==="saved"){const s=window.scrollY;Kn(),V(s)}else t.outerHTML=et(nt.get(h));c&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&$.querySelector('[data-save="'+h+'"] svg')?.animate([{transform:"scale(.8)"},{transform:"scale(1.25)"},{transform:"scale(1)"}],280),(R()!=="practice"||wn())&&kn(c?"Đã lưu từ":"Đã bỏ lưu")}r&&(g.theme=r,he(),tn(!1),S.close())});V();oe();document.addEventListener("error",n=>{n.target.matches?.(".thumb img")&&n.target.remove()},!0);document.addEventListener("visibilitychange",()=>_e(T));window.addEventListener("online",()=>_e(T));setInterval(()=>_e(T),6e4);const os=Object.freeze(Object.defineProperty({__proto__:null},Symbol.toStringTag,{value:"Module"}));export{bn as B,Di as C,uh as H,De as S,Mh as T,ci as U,ie as a,Ni as b,os as m};
